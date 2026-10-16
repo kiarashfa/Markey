@@ -618,3 +618,23 @@
     }
   }
 }
+
+/*
+ * The homepage spotlight while it moves to the reader's day. The build renders
+ * its own day's cars; when the reader's differ, the inline script marks the
+ * spotlight pending and the carousel clears the mark once it shows the right
+ * ones. Hidden rather than removed, so the band keeps its height and nothing
+ * below it moves. Should the carousel never start, the build's cars appear
+ * after a few seconds rather than an empty band.
+ */
+@layer components {
+  [data-featured-pending] > :not(script) {
+    visibility: hidden;
+    animation: featured-reveal 0s 3s forwards;
+  }
+  @keyframes featured-reveal {
+    to {
+      visibility: visible;
+    }
+  }
+}

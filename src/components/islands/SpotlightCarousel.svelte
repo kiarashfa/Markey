@@ -30,12 +30,18 @@
    * Deliberately does **not** auto-advance: an unattended auto-rotating hero
    * steals control from the reader and is a known accessibility problem.
    *
-   * **A fixed, small set.** The homepage passes five cars, picked weekly from
-   * the ones flagged for the spotlight, never the whole flagged list: a
-   * carousel whose length grows with the catalogue is a carousel nobody reaches
-   * the end of. Five also lets every slide be named in the controls, so the
-   * row under the hero is a set of labelled tabs rather than a string of dots
-   * that says only "there are more".
+   * **A fixed, small set.** It shows five cars a day from the ones flagged for
+   * the spotlight, never the whole flagged list: a carousel whose length grows
+   * with the catalogue is a carousel nobody reaches the end of. Five also lets
+   * every slide be named in the controls, so the row under the hero is a set of
+   * labelled tabs rather than a string of dots that says only "there are more".
+   *
+   * **The reader's day.** The homepage passes the whole pool in its fixed order
+   * and where the build's own day starts in it, so the server render and the
+   * hydration agree. The inline script beside the island records where the
+   * reader's day starts on the element marked `data-featured`; when that
+   * differs, the carousel moves to it on mount and clears the pending mark
+   * that kept the build's cars from being seen.
    */
 
   import {
@@ -43,6 +49,7 @@
     snapTarget,
     velocityFrom,
   } from '../../lib/motion/gesture.ts';
+  import { featuredSlice } from '../../lib/showcase.ts';
 
   interface SpotlightStat {
     label: string;
@@ -64,8 +71,13 @@
     stats: SpotlightStat[];
   }
 
-  let { cars }: { cars: SpotlightCar[] } = $props();
+  let { pool, count, start }: { pool: SpotlightCar[]; count: number; start: number } = $props();
 
+  /** The reader's start in the pool, once the page has told us; until then the build's. */
+  let shift = $state<number | null>(null);
+  const cars = $derived(featuredSlice(pool, count, shift ?? start));
+
+  let root = $state<HTMLElement | null>(null);
   let index = $state(0);
   let viewport = $state<HTMLDivElement | null>(null);
   let track = $state<HTMLDivElement | null>(null);
@@ -255,14 +267,24 @@
       if (frame) cancelAnimationFrame(frame);
     };
   });
+
+  $effect(() => {
+    const host = root?.closest<HTMLElement>('[data-featured-pending]');
+    if (!host) return;
+    const next = Number(host.dataset.featuredStart);
+    if (Number.isInteger(next) && next !== start) shift = next;
+    // The new slides are in the DOM by the next frame, before it is painted.
+    requestAnimationFrame(() => host.removeAttribute('data-featured-pending'));
+  });
 </script>
 
 {#if cars.length > 0}
   <section
+    bind:this={root}
     class="relative isolate overflow-hidden border-b border-line"
     style={`--brand-accent: ${cars[index]?.accentColor ?? 'currentColor'};`}
     aria-roledescription="carousel"
-    aria-label="Featured cars"
+    aria-label="Today's featured cars"
   >
     <!--
       One wash layer per car, cross-faded by opacity.

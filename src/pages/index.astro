@@ -3,7 +3,7 @@
  * Homepage: the spotlight as the one moment of spectacle, then the ways in.
  *
  * It holds a fixed amount however large the catalog grows: five spotlight cars
- * picked weekly from the ones flagged for it, the browse axes, the busiest
+ * a day from the ones flagged for it, the browse axes, the busiest
  * brands, and the door to the full catalog at `/cars/`. It used to carry the
  * whole catalog as a table, which made it the heaviest page on the site and
  * would have made it unusable at a few thousand entries.
@@ -17,20 +17,18 @@ import { brandHref, carHref, href, imageSrc, taxonomyHref } from '../lib/content
 import { srcsetFor } from '../lib/content/srcset.ts';
 import { AXES, buildTermViews } from '../lib/content/taxonomy-views.ts';
 import { formatYears } from '../lib/render/format.ts';
-import { weeklyPick } from '../lib/showcase.ts';
+import { FEATURED_SCRIPT, featured, featuredAttributes } from '../lib/showcase.ts';
 
 const [cars, brands, catalogue] = await Promise.all([getCars(), getBrands(), buildCatalogue()]);
 const brandsById = new Map(brands.map((b) => [b.id, b]));
 
 /**
- * The spotlight: five cars a week from those flagged `spotlight` in their data
+ * The spotlight: five cars a day from those flagged `spotlight` in their data
  * file, never an automatic "most recent". Only flagged cars with a photograph,
- * because a spotlight without one is a headline over empty space.
+ * because a spotlight without one is a headline over empty space. Spread by
+ * brand, so a day's five are not three of one maker.
  */
-const spotlight = weeklyPick(
-  cars.filter((car) => car.data.spotlight && car.data.hero),
-  5,
-).map((car) => {
+const candidates = cars.filter((car) => car.data.spotlight && car.data.hero).map((car) => {
   const brand = brandsById.get(car.data.brandRef)!;
   const stats: { label: string; value: string }[] = [
     { label: 'Produced', value: formatYears(car.data.productionYears) },
@@ -53,6 +51,7 @@ const spotlight = weeklyPick(
     stats,
   };
 });
+const spotlight = featured(candidates, { count: 5, id: (car) => car.id, group: (car) => car.brandName });
 
 /** Browse entry points, each showing how much is actually behind it. */
 const browseAxes = AXES.map((axis) => ({
@@ -85,17 +84,25 @@ const nameplates = cars.filter((c) => c.data.kind === 'model').length;
     that names it, so it lives here.
   */}
   {
-    spotlight.length > 0 && (
+    spotlight.count > 0 && (
       <>
         <h1 class="sr-only">Markey, an encyclopedia of production cars</h1>
-        <SpotlightCarousel client:load cars={spotlight} />
+        <div {...featuredAttributes(spotlight)}>
+          <SpotlightCarousel
+            client:load
+            pool={spotlight.pool}
+            count={spotlight.count}
+            start={spotlight.start}
+          />
+          <script is:inline set:html={FEATURED_SCRIPT} />
+        </div>
       </>
     )
   }
 
   <div class="mx-auto w-full max-w-(--layout-max) px-(--layout-gutter) py-10 sm:py-14">
     {
-      spotlight.length === 0 && (
+      spotlight.count === 0 && (
         <header class="mb-10">
           <h1 class="type-display text-[clamp(2rem,7vw,3.5rem)]">Markey</h1>
           <p class="type-body mt-4 text-lg text-ink-secondary">
