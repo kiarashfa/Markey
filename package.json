@@ -20,7 +20,8 @@
     "postbuild:index": "pagefind --site dist",
     "astro": "astro",
     "check:assets": "node scripts/integrity/check-assets.mjs",
-    "brand": "node scripts/brand/build.mjs",
+    "brand": "node scripts/brand/brand.ts",
+    "brand:icons": "node scripts/brand/icons.mjs",
     "check:layout": "node scripts/integrity/layout.mjs"
   },
   "dependencies": {

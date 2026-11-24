@@ -1,17 +1,16 @@
 /**
- * Markey's brand assets: what `build.mjs` draws. Everything site-specific
- * lives here; the layout it is poured into is `build.mjs`.
+ * Markey's app icons: what `icons.mjs` draws. Everything site-specific
+ * lives here; the layout it is poured into is `icons.mjs`.
  *
  * Colours are the light theme's tokens from `src/styles/global.css`, converted
- * from oklch to hex because the card is rendered outside the browser. Re-run
- * `npm run brand` after changing any of them.
+ * from oklch to hex because the icons are rendered outside the browser. Re-run
+ * `npm run brand:icons` after changing any of them. The social image has its
+ * own config, `brand.config.ts`.
  */
 const fontsource = (pkg, file) => `node_modules/@fontsource/${pkg}/files/${file}`;
 
 export default {
   name: 'Markey',
-  url: 'kiarashfa.github.io/Markey',
-  tagline: 'An encyclopedia of production cars where every figure is sourced and every gap is shown.',
 
   wordmark: [{ text: 'Markey', weight: 700 }],
 

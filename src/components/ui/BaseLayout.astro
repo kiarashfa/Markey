@@ -54,7 +54,7 @@ const GA_ID = 'G-HVVP7F7NRF';
  * type. One card for every page: entry photographs carry attribution terms a
  * preview on another platform would drop.
  */
-const ogImage = absoluteHref(Astro.site, assetHref('og.png'));
+const ogImage = absoluteHref(Astro.site, assetHref('og-image.jpg'));
 const ogDescription =
   description ?? 'A free encyclopedia of production cars where every figure is sourced and every gap is shown.';
 
@@ -95,8 +95,9 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <meta property="og:description" content={ogDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:alt" content="Markey, an encyclopedia of production cars" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
