@@ -90,13 +90,15 @@ export function axisConfig(axis: string): AxisConfig | undefined {
 
 /** Country names become slugs; nothing else derives Origin term ids. */
 export function countrySlug(country: string): string {
-  return country
-    .toLowerCase()
-    .normalize('NFD')
-    // Strip combining marks so "Côte d'Ivoire" and "Cote d'Ivoire" slug alike.
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
+  return (
+    country
+      .toLowerCase()
+      .normalize('NFD')
+      // Strip combining marks so "Côte d'Ivoire" and "Cote d'Ivoire" slug alike.
+      .replace(/[̀-ͯ]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+  );
 }
 
 /** The entries a taxonomy view is allowed to list. */
@@ -160,11 +162,7 @@ const AUTHORED_TERMS: Record<string, VocabTerm[]> = {
  * site *could* classify, and an axis page listing thirteen segments where
  * eleven lead nowhere is a worse page than one listing the two that exist.
  */
-export function buildTermViews(
-  axis: string,
-  cars: JoinedCar[],
-  brands: JoinedBrand[],
-): TermView[] {
+export function buildTermViews(axis: string, cars: JoinedCar[], brands: JoinedBrand[]): TermView[] {
   const candidates = taxonomyCandidates(cars);
   const brandsById = new Map(brands.map((b) => [b.id, b]));
 

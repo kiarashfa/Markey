@@ -65,13 +65,7 @@ export const engineSpec = z.object({
   cylinders: z.number().int().positive().optional(),
   displacement: propertyValue('cc').optional(),
   aspiration: z
-    .enum([
-      'naturally-aspirated',
-      'turbocharged',
-      'supercharged',
-      'twincharged',
-      'electric',
-    ])
+    .enum(['naturally-aspirated', 'turbocharged', 'supercharged', 'twincharged', 'electric'])
     .optional(),
 });
 export type EngineSpec = z.infer<typeof engineSpec>;

@@ -93,12 +93,14 @@ export function applyDealbreakers(
     );
 
     if (dealbreakers.maxPrice !== undefined) {
-      if (candidate.price === null || candidate.price === undefined) failedOn.push('price (unknown)');
+      if (candidate.price === null || candidate.price === undefined)
+        failedOn.push('price (unknown)');
       else if (candidate.price > dealbreakers.maxPrice) failedOn.push('price');
     }
 
     if (dealbreakers.minSeats !== undefined) {
-      if (candidate.seats === null || candidate.seats === undefined) failedOn.push('seats (unknown)');
+      if (candidate.seats === null || candidate.seats === undefined)
+        failedOn.push('seats (unknown)');
       else if (candidate.seats < dealbreakers.minSeats) failedOn.push('seats');
     }
 
@@ -123,10 +125,7 @@ export function applyDealbreakers(
 }
 
 /** Guided Browse: the survivors, nothing more. */
-export function filterCandidates(
-  candidates: Candidate[],
-  dealbreakers: Dealbreakers,
-): Candidate[] {
+export function filterCandidates(candidates: Candidate[], dealbreakers: Dealbreakers): Candidate[] {
   return applyDealbreakers(candidates, dealbreakers)
     .filter((outcome) => outcome.passed)
     .map((outcome) => outcome.candidate);
@@ -190,10 +189,7 @@ function normalise(value: number, low: number, high: number): number {
  * is the question actually being asked, and a fixed scale would tell every
  * budget-constrained visitor that all their options are mediocre.
  */
-export function rankByPreference(
-  candidates: Candidate[],
-  preferences: Preferences,
-): RankedMatch[] {
+export function rankByPreference(candidates: Candidate[], preferences: Preferences): RankedMatch[] {
   if (candidates.length === 0) return [];
 
   const range = (pick: (c: Candidate) => number | null | undefined) => {
@@ -250,7 +246,10 @@ export function rankByPreference(
         unscored,
       };
     })
-    .sort((a, b) => b.matchPercent - a.matchPercent || a.candidate.label.localeCompare(b.candidate.label));
+    .sort(
+      (a, b) =>
+        b.matchPercent - a.matchPercent || a.candidate.label.localeCompare(b.candidate.label),
+    );
 }
 
 /**
@@ -263,7 +262,11 @@ export function matchmake(
   candidates: Candidate[],
   dealbreakers: Dealbreakers,
   preferences: Preferences,
-): { ranked: RankedMatch[]; outcomes: FilterOutcome[]; blocking: { constraint: string; blocks: number }[] } {
+): {
+  ranked: RankedMatch[];
+  outcomes: FilterOutcome[];
+  blocking: { constraint: string; blocks: number }[];
+} {
   const outcomes = applyDealbreakers(candidates, dealbreakers);
   const survivors = outcomes.filter((o) => o.passed).map((o) => o.candidate);
   return {

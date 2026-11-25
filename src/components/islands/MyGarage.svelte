@@ -50,7 +50,9 @@
 
   /** The bay picker: brand, then name, narrowed by a search box. */
   let query = $state('');
-  const sorted = [...cars].sort((a, b) => a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name));
+  const sorted = [...cars].sort(
+    (a, b) => a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name),
+  );
   const pickable = $derived.by(() => {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
     if (words.length === 0) return sorted;
@@ -215,14 +217,15 @@
       now,
       ageYears,
       path: curve
-        .map((p, i) => `${i === 0 ? 'M' : 'L'}${px(p.ageYears).toFixed(1)},${py(p.value).toFixed(1)}`)
+        .map(
+          (p, i) => `${i === 0 ? 'M' : 'L'}${px(p.ageYears).toFixed(1)},${py(p.value).toFixed(1)}`,
+        )
         .join(' '),
       nowPoint: { x: px(ageYears), y: py(now.value) },
       anchorPoints: anchors
         .map((anchor) => {
           const age =
-            (new Date(anchor.date).getTime() - purchased.getTime()) /
-            (365.25 * 24 * 3600 * 1000);
+            (new Date(anchor.date).getTime() - purchased.getTime()) / (365.25 * 24 * 3600 * 1000);
           return { date: anchor.date, age, x: px(age), y: py(anchor.value) };
         })
         .filter((p) => p.age >= 0 && p.age <= maxAge),
@@ -233,9 +236,7 @@
   const serviceDue = $derived.by(() => {
     const ownership = selected?.ownership;
     if (!ownership) return null;
-    const last = ownership.serviceLog
-      .slice()
-      .sort((a, b) => b.date.localeCompare(a.date))[0];
+    const last = ownership.serviceLog.slice().sort((a, b) => b.date.localeCompare(a.date))[0];
     if (!last) return { reason: 'No service recorded yet.', overdue: false };
 
     const monthsSince = (Date.now() - new Date(last.date).getTime()) / (30.44 * 24 * 3600 * 1000);
@@ -247,12 +248,13 @@
     const overdueByTime = monthsSince >= 12;
     const overdueByDistance = kmSince !== null && kmSince >= 15000;
     return {
-      reason: [
-        `Last service ${Math.floor(monthsSince)} month${Math.floor(monthsSince) === 1 ? '' : 's'} ago`,
-        kmSince !== null ? `${kmSince.toLocaleString('en-GB')} km ago` : null,
-      ]
-        .filter(Boolean)
-        .join(', ') + '.',
+      reason:
+        [
+          `Last service ${Math.floor(monthsSince)} month${Math.floor(monthsSince) === 1 ? '' : 's'} ago`,
+          kmSince !== null ? `${kmSince.toLocaleString('en-GB')} km ago` : null,
+        ]
+          .filter(Boolean)
+          .join(', ') + '.',
       overdue: overdueByTime || overdueByDistance,
     };
   });
@@ -291,7 +293,10 @@
 
 <div class="flex flex-col gap-6">
   {#if notice}
-    <p class="rounded-lg border border-status-estimated/40 bg-status-estimated/10 p-3 text-sm" role="status">
+    <p
+      class="rounded-lg border border-status-estimated/40 bg-status-estimated/10 p-3 text-sm"
+      role="status"
+    >
       {notice}
     </p>
   {/if}
@@ -361,7 +366,9 @@
         {#if pickable.length === 0}
           <p class="mt-4 px-2 text-sm text-ink-muted">No car matches "{query}".</p>
         {/if}
-        <ul class="mt-3 grid max-h-[26rem] gap-1 overflow-y-auto overscroll-contain pr-1 sm:grid-cols-2">
+        <ul
+          class="mt-3 grid max-h-[26rem] gap-1 overflow-y-auto overscroll-contain pr-1 sm:grid-cols-2"
+        >
           {#each pickable as car (car.id)}
             <li>
               <button
@@ -383,7 +390,10 @@
   <!-- Detail panel for the selected bay -->
   {#if selected}
     {@const car = carsById.get(selected.carRef)}
-    <section class="rounded-lg border border-line bg-surface-1 p-5" style={`--brand-accent: ${car?.accentColor ?? 'currentColor'};`}>
+    <section
+      class="rounded-lg border border-line bg-surface-1 p-5"
+      style={`--brand-accent: ${car?.accentColor ?? 'currentColor'};`}
+    >
       <div class="flex flex-wrap items-start justify-between gap-3">
         <div class="min-w-0">
           <h2 class="type-heading text-lg">
@@ -409,7 +419,11 @@
           value={selected.nickname ?? ''}
           placeholder="optional"
           oninput={(e) =>
-            persist(updateEntry(garage, selected.uid, { nickname: (e.currentTarget as HTMLInputElement).value || undefined }))}
+            persist(
+              updateEntry(garage, selected.uid, {
+                nickname: (e.currentTarget as HTMLInputElement).value || undefined,
+              }),
+            )}
           class="mt-1.5 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 text-sm focus:border-line-strong focus:outline-none"
         />
       </label>
@@ -428,8 +442,8 @@
         {@const ownership = selected.ownership}
         <div class="mt-4 border-t border-line pt-4">
           <p class="text-xs leading-relaxed text-ink-muted">
-            These details stay on this device. They are included in a full
-            backup, and never in a share.
+            These details stay on this device. They are included in a full backup, and never in a
+            share.
           </p>
 
           <div class="mt-3 grid gap-3 sm:grid-cols-2">
@@ -438,7 +452,12 @@
               <input
                 type="date"
                 value={ownership.purchaseDate ?? ''}
-                oninput={(e) => persist(updateOwnership(garage, selected.uid, { purchaseDate: (e.currentTarget as HTMLInputElement).value || undefined }))}
+                oninput={(e) =>
+                  persist(
+                    updateOwnership(garage, selected.uid, {
+                      purchaseDate: (e.currentTarget as HTMLInputElement).value || undefined,
+                    }),
+                  )}
                 class="mt-1 w-full rounded-md border border-line bg-surface-2 px-2.5 py-1.5 text-sm focus:border-line-strong focus:outline-none"
               />
             </label>
@@ -447,7 +466,13 @@
               <input
                 type="number"
                 value={ownership.purchasePrice ?? ''}
-                oninput={(e) => persist(updateOwnership(garage, selected.uid, { purchasePrice: Number((e.currentTarget as HTMLInputElement).value) || undefined }))}
+                oninput={(e) =>
+                  persist(
+                    updateOwnership(garage, selected.uid, {
+                      purchasePrice:
+                        Number((e.currentTarget as HTMLInputElement).value) || undefined,
+                    }),
+                  )}
                 class="type-data mt-1 w-full rounded-md border border-line bg-surface-2 px-2.5 py-1.5 text-sm tabular-nums focus:border-line-strong focus:outline-none"
               />
             </label>
@@ -456,7 +481,13 @@
               <input
                 type="number"
                 value={ownership.currentMileage ?? ''}
-                oninput={(e) => persist(updateOwnership(garage, selected.uid, { currentMileage: Number((e.currentTarget as HTMLInputElement).value) || undefined }))}
+                oninput={(e) =>
+                  persist(
+                    updateOwnership(garage, selected.uid, {
+                      currentMileage:
+                        Number((e.currentTarget as HTMLInputElement).value) || undefined,
+                    }),
+                  )}
                 class="type-data mt-1 w-full rounded-md border border-line bg-surface-2 px-2.5 py-1.5 text-sm tabular-nums focus:border-line-strong focus:outline-none"
               />
             </label>
@@ -465,7 +496,12 @@
               <input
                 type="text"
                 value={ownership.plate ?? ''}
-                oninput={(e) => persist(updateOwnership(garage, selected.uid, { plate: (e.currentTarget as HTMLInputElement).value || undefined }))}
+                oninput={(e) =>
+                  persist(
+                    updateOwnership(garage, selected.uid, {
+                      plate: (e.currentTarget as HTMLInputElement).value || undefined,
+                    }),
+                  )}
                 class="mt-1 w-full rounded-md border border-line bg-surface-2 px-2.5 py-1.5 text-sm focus:border-line-strong focus:outline-none"
               />
             </label>
@@ -477,7 +513,9 @@
               class:border-status-estimated={serviceDue.overdue}
               class:border-line={!serviceDue.overdue}
             >
-              <span class="font-medium">{serviceDue.overdue ? 'Service likely due.' : 'Service.'}</span>
+              <span class="font-medium"
+                >{serviceDue.overdue ? 'Service likely due.' : 'Service.'}</span
+              >
               <span class="text-ink-secondary"> {serviceDue.reason}</span>
             </p>
           {/if}
@@ -490,19 +528,33 @@
                   {money(valueProjection.now.value)}
                 </span>
               </p>
-              <svg viewBox="0 0 600 140" class="mt-2 w-full" role="img" aria-label={`Projected value falling from ${money(valueProjection.now.value)} today.`}>
-                <path d={valueProjection.path} fill="none" stroke="var(--brand-accent)" stroke-width="2" />
+              <svg
+                viewBox="0 0 600 140"
+                class="mt-2 w-full"
+                role="img"
+                aria-label={`Projected value falling from ${money(valueProjection.now.value)} today.`}
+              >
+                <path
+                  d={valueProjection.path}
+                  fill="none"
+                  stroke="var(--brand-accent)"
+                  stroke-width="2"
+                />
                 {#each valueProjection.anchorPoints as anchor (anchor.date)}
                   <circle cx={anchor.x} cy={anchor.y} r="4" fill="var(--color-status-verified)" />
                 {/each}
-                <circle cx={valueProjection.nowPoint.x} cy={valueProjection.nowPoint.y} r="4" fill="var(--brand-accent)" />
+                <circle
+                  cx={valueProjection.nowPoint.x}
+                  cy={valueProjection.nowPoint.y}
+                  r="4"
+                  fill="var(--brand-accent)"
+                />
               </svg>
               <p class="mt-1 text-xs leading-relaxed text-ink-muted">
-                The line is the projection from the published formula; the green
-                dots are real valuations you logged. The curve is deliberately
-                not refitted to them: where they diverge is the interesting
-                part, and hiding that would throw away the only real market data
-                this site ever sees.
+                The line is the projection from the published formula; the green dots are real
+                valuations you logged. The curve is deliberately not refitted to them: where they
+                diverge is the interesting part, and hiding that would throw away the only real
+                market data this site ever sees.
               </p>
             </div>
           {/if}
@@ -519,22 +571,36 @@
       <div class="rounded-lg border border-line bg-surface-2 p-4">
         <h3 class="text-sm font-semibold">Share</h3>
         <p class="mt-1 text-xs leading-relaxed text-ink-muted">
-          A link or file with <strong class="text-ink-secondary">only which cars are in which bays</strong>.
-          No mileage, no purchase price, no registration, no service history:
-          a shared garage is a top-ten list, not a personal record.
+          A link or file with <strong class="text-ink-secondary"
+            >only which cars are in which bays</strong
+          >. No mileage, no purchase price, no registration, no service history: a shared garage is
+          a top-ten list, not a personal record.
         </p>
         <div class="mt-3 flex flex-wrap gap-2">
-          <button type="button" class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium" onclick={copyShareLink}>
+          <button
+            type="button"
+            class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium"
+            onclick={copyShareLink}
+          >
             Copy link
           </button>
-          <button type="button" class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium" onclick={() => download('markey-garage-share.json', toShareFile(garage))}>
+          <button
+            type="button"
+            class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium"
+            onclick={() => download('markey-garage-share.json', toShareFile(garage))}
+          >
             Download share file
           </button>
         </div>
         {#if shareLink}
           <label class="mt-3 block">
             <span class="sr-only">Share link</span>
-            <input readonly value={shareLink} onfocus={(e) => (e.currentTarget as HTMLInputElement).select()} class="w-full rounded border border-line bg-surface-1 px-2 py-1 text-xs" />
+            <input
+              readonly
+              value={shareLink}
+              onfocus={(e) => (e.currentTarget as HTMLInputElement).select()}
+              class="w-full rounded border border-line bg-surface-1 px-2 py-1 text-xs"
+            />
           </label>
         {/if}
       </div>
@@ -542,16 +608,27 @@
       <div class="rounded-lg border border-line bg-surface-2 p-4">
         <h3 class="text-sm font-semibold">Full backup</h3>
         <p class="mt-1 text-xs leading-relaxed text-ink-muted">
-          A file that <strong class="text-ink-secondary">does include your ownership details</strong>,
-          for moving to another of your own devices. Do not post this one.
+          A file that <strong class="text-ink-secondary">does include your ownership details</strong
+          >, for moving to another of your own devices. Do not post this one.
         </p>
         <div class="mt-3 flex flex-wrap gap-2">
-          <button type="button" class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium" onclick={() => download('markey-garage-backup.json', toBackupFile(garage))}>
+          <button
+            type="button"
+            class="pressable rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium"
+            onclick={() => download('markey-garage-backup.json', toBackupFile(garage))}
+          >
             Download backup
           </button>
-          <label class="pressable cursor-pointer rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium">
+          <label
+            class="pressable cursor-pointer rounded-md border border-line bg-surface-1 px-3 py-1.5 text-sm font-medium"
+          >
             Restore from file
-            <input type="file" accept="application/json,.json" class="sr-only" onchange={importFile} />
+            <input
+              type="file"
+              accept="application/json,.json"
+              class="sr-only"
+              onchange={importFile}
+            />
           </label>
         </div>
       </div>

@@ -344,9 +344,7 @@
   }
 
   function toggleFan(id: string) {
-    activeFans = activeFans.includes(id)
-      ? activeFans.filter((f) => f !== id)
-      : [...activeFans, id];
+    activeFans = activeFans.includes(id) ? activeFans.filter((f) => f !== id) : [...activeFans, id];
     apply({ fans: activeFans });
   }
 
@@ -463,9 +461,9 @@
   <div class="rounded-lg border border-dashed border-line bg-surface-1 p-6">
     <h3 class="type-heading text-base">The wind tunnel can't run on this device</h3>
     <p class="mt-2 text-sm text-ink-secondary">
-      It needs WebGL2 with floating-point render targets, which this browser
-      doesn't provide. Nothing else on the page depends on it: the instrumented
-      readout is the baseline and is unaffected.
+      It needs WebGL2 with floating-point render targets, which this browser doesn't provide.
+      Nothing else on the page depends on it: the instrumented readout is the baseline and is
+      unaffected.
     </p>
   </div>
 {:else if !canModel}
@@ -612,8 +610,8 @@
             </p>
             {#if modelSubstituted}
               <p class="mt-1.5 text-[0.6875rem] leading-relaxed text-status-estimated">
-                There is no model for this car's body style yet, so the nearest
-                shape is standing in.
+                There is no model for this car's body style yet, so the nearest shape is standing
+                in.
               </p>
             {/if}
 
@@ -634,16 +632,15 @@
               />
             </label>
             <p class="mt-1 text-[0.6875rem] text-ink-muted">
-              Turning the car re-rasterises the body the fluid sees, so the wake
-              restarts.
+              Turning the car re-rasterises the body the fluid sees, so the wake restarts.
             </p>
           {/snippet}
           {@render section('Body', true, bodyBody)}
 
           {#snippet fansBody()}
             <p class="mb-2 text-[0.6875rem] leading-relaxed text-ink-muted">
-              Extra flows, added to the solve as a real body force. A drag figure
-              measured with one running describes the car in that disturbed air.
+              Extra flows, added to the solve as a real body force. A drag figure measured with one
+              running describes the car in that disturbed air.
             </p>
             <div class="flex flex-col gap-1.5">
               {#each fanPresets as f (f.id)}
@@ -743,8 +740,8 @@
               />
             </label>
             <p class="mt-1.5 text-[0.6875rem] leading-relaxed text-ink-muted">
-              Lattice steps per frame. It changes how fast the solution advances,
-              not how hard the wind blows.
+              Lattice steps per frame. It changes how fast the solution advances, not how hard the
+              wind blows.
             </p>
             <button
               type="button"
@@ -839,7 +836,9 @@
         {running ? 'Pause' : started ? 'Resume' : 'Start'}
       </button>
       {#if disturbed}
-        <span class="rounded-md border border-status-estimated/40 bg-status-estimated/10 px-2.5 py-1.5 text-xs">
+        <span
+          class="rounded-md border border-status-estimated/40 bg-status-estimated/10 px-2.5 py-1.5 text-xs"
+        >
           A fan is running, so the drag below is for this disturbed flow.
         </span>
       {/if}
@@ -860,7 +859,9 @@
     </div>
 
     {#if error}
-      <p class="rounded-lg border border-status-conflicting/40 bg-status-conflicting/10 p-3 text-sm">
+      <p
+        class="rounded-lg border border-status-conflicting/40 bg-status-conflicting/10 p-3 text-sm"
+      >
         {error}
       </p>
     {/if}
@@ -869,10 +870,9 @@
       <p
         class="rounded-lg border border-status-conflicting/40 bg-status-conflicting/10 p-3 text-sm leading-relaxed"
       >
-        <strong>The solve went unstable and has been stopped.</strong> A
-        lattice-Boltzmann run can go non-finite, and when it does everything
-        downstream of it is meaningless, so the drag figure is withdrawn rather
-        than left on screen. Reload the page to start a fresh run.
+        <strong>The solve went unstable and has been stopped.</strong> A lattice-Boltzmann run can go
+        non-finite, and when it does everything downstream of it is meaningless, so the drag figure is
+        withdrawn rather than left on screen. Reload the page to start a fresh run.
       </p>
     {/if}
 
@@ -893,7 +893,9 @@
       </div>
       <div class="min-w-0 rounded-lg border border-line bg-surface-1 p-4">
         <p class="text-xs uppercase tracking-wide text-ink-muted">This solver, on a fitted shape</p>
-        <p class="type-data mt-1 flex flex-wrap items-baseline gap-x-3 text-2xl font-semibold tabular-nums">
+        <p
+          class="type-data mt-1 flex flex-wrap items-baseline gap-x-3 text-2xl font-semibold tabular-nums"
+        >
           <span>{solverCd !== null ? solverCd.toFixed(2) : '—'}</span>
           {#if solverAreaM2 !== null && solverAreaM2 > 0}
             <span class="text-sm font-normal text-ink-muted">
@@ -903,13 +905,12 @@
         </p>
         <p class="mt-2 text-xs leading-relaxed text-ink-muted">
           {#if variant === 'build'}
-            Measured on a {modelLabel || 'representative shape'} fitted to the
-            dimensions you set. Nobody has published a Cd for a shape you just
-            invented, so there is nothing to validate it against and none is
-            claimed. It is what this solver, at this resolution, measured.
+            Measured on a {modelLabel || 'representative shape'} fitted to the dimensions you set. Nobody
+            has published a Cd for a shape you just invented, so there is nothing to validate it against
+            and none is claimed. It is what this solver, at this resolution, measured.
           {:else}
-            Measured on a {modelLabel || 'representative shape'}, not on {carName}.
-            Not comparable with the figure on the left.
+            Measured on a {modelLabel || 'representative shape'}, not on {carName}. Not comparable
+            with the figure on the left.
           {/if}
         </p>
 
@@ -940,21 +941,21 @@
           </button>
           {#if handedOff}
             <p class="mt-2 text-xs leading-relaxed text-status-verified">
-              Applied. Every figure below the tunnel is now computed from the
-              shape rather than from a typed coefficient.
+              Applied. Every figure below the tunnel is now computed from the shape rather than from
+              a typed coefficient.
             </p>
           {/if}
           {#if disturbed}
             <p class="mt-2 text-xs leading-relaxed text-ink-muted">
-              Turn the fans off first: drag measured in disturbed air describes
-              the shape in that air, not on a road.
+              Turn the fans off first: drag measured in disturbed air describes the shape in that
+              air, not on a road.
             </p>
           {:else if started && !settled && !diverged}
             <p class="mt-2 text-xs leading-relaxed text-ink-muted">
               Still settling: {steps.toLocaleString('en-GB')} of about {SETTLED_STEPS.toLocaleString(
                 'en-GB',
-              )} steps. The reading above is live and still moving; it can be
-              handed to the build once the wake has developed.
+              )} steps. The reading above is live and still moving; it can be handed to the build once
+              the wake has developed.
             </p>
           {/if}
         {/if}
@@ -964,17 +965,17 @@
     <div class="rounded-lg border border-line bg-surface-2 p-4">
       <p class="text-xs leading-relaxed text-ink-secondary">
         <strong class="text-ink">What you are looking at, stated plainly.</strong>
-        A real lattice-Boltzmann solver running on your GPU. The smoke is carried
-        by the velocity field it computes, not a decorative particle effect, and
-        turning the car re-rasterises the body the fluid sees. But the body is a
+        A real lattice-Boltzmann solver running on your GPU. The smoke is carried by the velocity field
+        it computes, not a decorative particle effect, and turning the car re-rasterises the body the
+        fluid sees. But the body is a
         <strong class="text-ink">{modelLabel || 'representative shape'}</strong>
         stretched onto {variant === 'build'
           ? 'the dimensions you set'
           : `${carName}'s published dimensions`}, not a scan of a car. At
-        {cellSizeMm || '—'} mm per cell it resolves large-scale separation and the shape
-        of the wake; it does not resolve the near-wall boundary layer, the gap between
-        tyre and arch, or absolute drag to engineering tolerance. Treat the number
-        above as a property of the shape at this scale, not of a car.
+        {cellSizeMm || '—'} mm per cell it resolves large-scale separation and the shape of the wake;
+        it does not resolve the near-wall boundary layer, the gap between tyre and arch, or absolute drag
+        to engineering tolerance. Treat the number above as a property of the shape at this scale, not
+        of a car.
       </p>
     </div>
   </div>

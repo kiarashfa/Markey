@@ -51,7 +51,6 @@ const FATE_LABELS: Record<string, string> = {
   destroyed: 'Destroyed',
   unknown: 'Fate unknown',
 };
-
 ---
 
 <BaseLayout
@@ -111,15 +110,13 @@ const FATE_LABELS: Record<string, string> = {
       <FactRow label="Unveiled at" values={[`${data.unveiledAt}, ${data.unveiledYear}`]} />
       {data.designer && <FactRow label="Designer" values={[data.designer]} />}
       <FactRow label="Fate" values={[FATE_LABELS[data.fate] ?? data.fate]} />
-      {
-        relatedCar && (
-          <FactRow label="Led to">
-            <a class="underline decoration-line underline-offset-2" href={carHref(relatedCar.id)}>
-              {relatedCar.data.name}
-            </a>
-          </FactRow>
-        )
-      }
+      {relatedCar && (
+        <FactRow label="Led to">
+          <a class="underline decoration-line underline-offset-2" href={carHref(relatedCar.id)}>
+            {relatedCar.data.name}
+          </a>
+        </FactRow>
+      )}
     </Section>
 
     <Section
@@ -135,18 +132,16 @@ const FATE_LABELS: Record<string, string> = {
       <SpecRow label="Drag coefficient" value={data.dragCoefficient} citations={citationNumbers} />
     </Section>
 
-    {
-      data.gallery.length > 0 && (
-        <Section
-          title="Gallery"
-          lede="Select a photograph to open it full screen. Each one carries its own credit and licence."
-        >
-          <div class="-mx-4 px-4 py-4 sm:-mx-5 sm:px-5">
-            <Gallery client:visible images={toGalleryImages(data.gallery)} />
-          </div>
-        </Section>
-      )
-    }
+    {data.gallery.length > 0 && (
+      <Section
+        title="Gallery"
+        lede="Select a photograph to open it full screen. Each one carries its own credit and licence."
+      >
+        <div class="-mx-4 px-4 py-4 sm:-mx-5 sm:px-5">
+          <Gallery client:visible images={toGalleryImages(data.gallery)} />
+        </div>
+      </Section>
+    )}
     <References references={references} />
   </div>
 </BaseLayout>

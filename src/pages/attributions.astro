@@ -40,26 +40,28 @@ import BaseLayout from '../components/ui/BaseLayout.astro';
           class="underline decoration-line underline-offset-2 hover:text-ink"
           href="https://creativecommons.org/licenses/by-sa/4.0/"
           rel="nofollow noopener"
-          target="_blank">CC BY-SA 4.0</a
-        >. Entity identifiers and image resolution come from Wikidata (CC0).
-        Photography comes from Wikimedia Commons, licensed per file and credited
-        on the page it appears on.
+          target="_blank"
+        >
+          CC BY-SA 4.0
+        </a>
+        . Entity identifiers and image resolution come from Wikidata (CC0). Photography comes from
+        Wikimedia Commons, licensed per file and credited on the page it appears on.
       </p>
       <p>
-        <strong class="text-ink">Photography is credited on the photograph
-        itself</strong>, not listed here. Every image carries a small
-        <span class="mx-0.5 inline-flex size-4 items-center justify-center rounded-full border border-line align-[-2px] text-[0.5625rem] font-semibold">i</span>
-        button giving its author, licence and source page. That is deliberate:
-        a single list of every image on the site would run to many thousands of
-        rows and separate each credit from the picture it belongs to, which
-        serves neither the reader nor the photographer. This page stays for the
-        source works the site's <em>data</em> is drawn from.
+        <strong class="text-ink">Photography is credited on the photograph itself</strong>, not
+        listed here. Every image carries a small
+        <span class="mx-0.5 inline-flex size-4 items-center justify-center rounded-full border border-line align-[-2px] text-[0.5625rem] font-semibold">
+          i
+        </span>
+        button giving its author, licence and source page. That is deliberate: a single list of
+        every image on the site would run to many thousands of rows and separate each credit from
+        the picture it belongs to, which serves neither the reader nor the photographer. This page
+        stays for the source works the site's <em>data</em> is drawn from.
       </p>
       <p>
-        Manufacturer names, model names and logos are the trademarks of their
-        respective owners. They appear here only to identify those
-        manufacturers' vehicles, unmodified, and nothing on this site implies
-        any endorsement, partnership or affiliation.
+        Manufacturer names, model names and logos are the trademarks of their respective owners.
+        They appear here only to identify those manufacturers' vehicles, unmodified, and nothing on
+        this site implies any endorsement, partnership or affiliation.
       </p>
     </div>
   </Section>
@@ -70,29 +72,25 @@ import BaseLayout from '../components/ui/BaseLayout.astro';
   >
     <div class="type-body flex flex-col gap-3 py-5 text-sm text-ink-secondary">
       <p>
-        Markey's wind tunnel is our own implementation, but its structure
-        follows <strong class="text-ink">Aeolus T-1</strong>, a browser
-        lattice-Boltzmann solver whose author gave permission to use or modify
-        it. The arrangement of the D3Q19 velocity set with opposite pairs
-        adjacent, the deviation-form storage that keeps a float32 texture
-        viable, the packing of nineteen distributions into five render targets,
-        and the discipline of generating the GPU shaders from the same table the
-        CPU reference uses: all of that is theirs.
+        Markey's wind tunnel is our own implementation, but its structure follows{' '}
+        <strong class="text-ink">Aeolus T-1</strong>, a browser lattice-Boltzmann solver whose
+        author gave permission to use or modify it. The arrangement of the D3Q19 velocity set with
+        opposite pairs adjacent, the deviation-form storage that keeps a float32 texture viable, the
+        packing of nineteen distributions into five render targets, and the discipline of generating
+        the GPU shaders from the same table the CPU reference uses: all of that is theirs.
       </p>
       <p>
-        So is a warning that saved a day of work: holding the TRT magic
-        parameter fixed while lowering viscosity to raise the Reynolds number
-        drives the antisymmetric relaxation rate toward zero, and the solver
-        quietly diverges. It is documented in our
-        <code class="text-ink">lattice.ts</code> with credit, because the next
-        person to touch it will need it.
+        So is a warning that saved a day of work: holding the TRT magic parameter fixed while
+        lowering viscosity to raise the Reynolds number drives the antisymmetric relaxation rate
+        toward zero, and the solver quietly diverges. It is documented in our
+        <code class="text-ink">lattice.ts</code> with credit, because the next person to touch it
+        will need it.
       </p>
       <p>
-        The underlying methods (Qian–d'Humières–Lallemand D3Q19,
-        Ginzburg–Adler two-relaxation-time collision, Smagorinsky subgrid
-        viscosity, momentum-exchange force integration, and the Clift–Gauvin
-        drag correlation used to validate against) are published science and
-        belong to no one.
+        The underlying methods (Qian–d'Humières–Lallemand D3Q19, Ginzburg–Adler two-relaxation-time
+        collision, Smagorinsky subgrid viscosity, momentum-exchange force integration, and the
+        Clift–Gauvin drag correlation used to validate against) are published science and belong to
+        no one.
       </p>
     </div>
   </Section>
@@ -103,28 +101,26 @@ import BaseLayout from '../components/ui/BaseLayout.astro';
   >
     <div class="type-body flex flex-col gap-3 py-5 text-sm text-ink-secondary">
       <p>
-        A single site-wide bibliography was the first thing built here, and it
-        was the wrong shape. With four cars it held eight entries; at a thousand
-        cars it would hold thousands, and a reader checking one figure on one
-        car page would have to search the whole list to find the two documents
-        that page actually depends on.
+        A single site-wide bibliography was the first thing built here, and it was the wrong shape.
+        With four cars it held eight entries; at a thousand cars it would hold thousands, and a
+        reader checking one figure on one car page would have to search the whole list to find the
+        two documents that page actually depends on.
       </p>
       <p>
-        So citations work the way they do in print. A claim in the prose carries
-        a number, <span class="citation-ref"><span class="text-ink">[1]</span></span>,
-        and so does every sourced figure in the specification tables. Both point
-        at a <strong class="text-ink">References</strong> section at the foot of
-        that page, listing only what that page cites, with the revision and the
-        date each source was read at. It is the same reasoning that puts a
-        photograph's credit on the photograph.
+        So citations work the way they do in print. A claim in the prose carries a number,{' '}
+        <span class="citation-ref">
+          <span class="text-ink">[1]</span>
+        </span>
+        , and so does every sourced figure in the specification tables. Both point at a{' '}
+        <strong class="text-ink">References</strong> section at the foot of that page, listing only
+        what that page cites, with the revision and the date each source was read at. It is the same
+        reasoning that puts a photograph's credit on the photograph.
       </p>
       <p>
         The bibliography those numbers resolve into is a single checked file,
-        <code class="text-ink">src/data/references.json</code>. A citation
-        pointing at a key that is not in it fails the build rather than
-        rendering a number with nothing behind it.
+        <code class="text-ink">src/data/references.json</code>. A citation pointing at a key that is
+        not in it fails the build rather than rendering a number with nothing behind it.
       </p>
     </div>
   </Section>
-
 </BaseLayout>

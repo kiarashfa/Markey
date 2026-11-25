@@ -34,14 +34,7 @@ interface Props {
   searchKind?: string;
 }
 
-const {
-  title,
-  description,
-  noindex = false,
-  accentColor,
-  bleed = false,
-  searchKind,
-} = Astro.props;
+const { title, description, noindex = false, accentColor, bleed = false, searchKind } = Astro.props;
 
 const canonical = absoluteHref(Astro.site, Astro.url.pathname);
 const fullTitle = title === 'Markey' ? 'Markey · Car encyclopedia' : `${title} · Markey`;
@@ -56,7 +49,8 @@ const GA_ID = 'G-HVVP7F7NRF';
  */
 const ogImage = absoluteHref(Astro.site, assetHref('og-image.jpg'));
 const ogDescription =
-  description ?? 'A free encyclopedia of production cars where every figure is sourced and every gap is shown.';
+  description ??
+  'A free encyclopedia of production cars where every figure is sourced and every gap is shown.';
 
 /*
  * `theme-color` follows the theme the page actually resolved to. On "system"
@@ -104,18 +98,16 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <meta name="twitter:description" content={ogDescription} />
     <meta name="twitter:image" content={ogImage} />
 
-    {
-      import.meta.env.PROD && (
-        <>
-          <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
-          {/* The path only: a query string or hash can carry what a reader shared, and it stays theirs. */}
-          <script
-            is:inline
-            set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_ID)},{page_location:location.origin+location.pathname});`}
-          />
-        </>
-      )
-    }
+    {import.meta.env.PROD && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
+        {/* The path only: a query string or hash can carry what a reader shared, and it stays theirs. */}
+        <script
+          is:inline
+          set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_ID)},{page_location:location.origin+location.pathname});`}
+        />
+      </>
+    )}
     {/* Structured data. A named slot so it lands in <head>. */}
     <slot name="jsonld" />
     <slot name="head" />
@@ -144,15 +136,13 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
       data-pagefind-body={noindex ? undefined : true}
       data-pagefind-filter={searchKind ? `section:${searchKind}` : undefined}
     >
-      {
-        bleed ? (
+      {bleed ? (
+        <slot />
+      ) : (
+        <div class="mx-auto w-full max-w-(--layout-max) px-(--layout-gutter) py-10 sm:py-14">
           <slot />
-        ) : (
-          <div class="mx-auto w-full max-w-(--layout-max) px-(--layout-gutter) py-10 sm:py-14">
-            <slot />
-          </div>
-        )
-      }
+        </div>
+      )}
     </main>
     <Footer />
   </body>

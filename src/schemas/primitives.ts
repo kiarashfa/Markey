@@ -23,9 +23,7 @@ export const slug = z
   );
 
 /** ISO calendar date, `YYYY-MM-DD`. */
-export const isoDate = z
-  .string()
-  .regex(/^\d{4}-\d{2}-\d{2}$/, 'must be an ISO date, YYYY-MM-DD');
+export const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'must be an ISO date, YYYY-MM-DD');
 
 /**
  * A key into the bibliography at `src/data/references.json`. Resolution is a
@@ -51,12 +49,7 @@ export const yearRange = z
 // PropertyValue
 // ---------------------------------------------------------------------------
 
-export const valueStatus = z.enum([
-  'verified',
-  'estimated',
-  'placeholder',
-  'conflicting-sources',
-]);
+export const valueStatus = z.enum(['verified', 'estimated', 'placeholder', 'conflicting-sources']);
 export type ValueStatus = z.infer<typeof valueStatus>;
 
 /**
@@ -118,26 +111,19 @@ function propertyValueRules<T extends z.ZodType<PropertyValueShape>>(schema: T) 
     if (v.status === 'estimated' && !v.sourceNote) {
       ctx.addIssue({
         code: 'custom',
-        message:
-          "status 'estimated' requires a `sourceNote` stating how it was estimated",
+        message: "status 'estimated' requires a `sourceNote` stating how it was estimated",
       });
     }
     if (v.status === 'conflicting-sources' && !v.sourceNote) {
       ctx.addIssue({
         code: 'custom',
-        message:
-          "status 'conflicting-sources' requires a `sourceNote` describing the conflict",
+        message: "status 'conflicting-sources' requires a `sourceNote` describing the conflict",
       });
     }
-    if (
-      v.value === null &&
-      v.status !== 'placeholder' &&
-      v.status !== 'conflicting-sources'
-    ) {
+    if (v.value === null && v.status !== 'placeholder' && v.status !== 'conflicting-sources') {
       ctx.addIssue({
         code: 'custom',
-        message:
-          "a null value must be status 'placeholder' or 'conflicting-sources'",
+        message: "a null value must be status 'placeholder' or 'conflicting-sources'",
       });
     }
   });
@@ -169,9 +155,7 @@ const propertyValueBase = {
  * exact field, not a silently wrong number flowing into `lib/math`.
  */
 export function propertyValue<U extends SiUnit>(unit: U) {
-  return propertyValueRules(
-    z.object({ ...propertyValueBase, unit: z.literal(unit) }),
-  );
+  return propertyValueRules(z.object({ ...propertyValueBase, unit: z.literal(unit) }));
 }
 
 /** A `PropertyValue` in any SI unit — for generic rendering helpers. */
@@ -245,7 +229,7 @@ export const imageCredit = z
         code: 'custom',
         path: ['licenseNote'],
         message:
-          "fair-use-editorial requires a `licenseNote` — fair use is a contestable defence, not a licence, and it must be justified per file",
+          'fair-use-editorial requires a `licenseNote` — fair use is a contestable defence, not a licence, and it must be justified per file',
       });
     }
     if (c.licenseType === 'manufacturer-press-grant' && !c.licenseNote) {
@@ -274,12 +258,7 @@ export type ImageRef = z.infer<typeof imageRef>;
 // Entry-level trust fields
 // ---------------------------------------------------------------------------
 
-export const reviewStatus = z.enum([
-  'draft',
-  'agent-populated',
-  'spot-checked',
-  'verified',
-]);
+export const reviewStatus = z.enum(['draft', 'agent-populated', 'spot-checked', 'verified']);
 export type ReviewStatus = z.infer<typeof reviewStatus>;
 
 /**

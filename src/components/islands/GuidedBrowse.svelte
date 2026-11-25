@@ -120,9 +120,7 @@
     {#if step === 0}
       <fieldset>
         <legend class="type-heading text-base">What shape of car?</legend>
-        <p class="mt-1 text-sm text-ink-secondary">
-          Choose any number, or none to leave it open.
-        </p>
+        <p class="mt-1 text-sm text-ink-secondary">Choose any number, or none to leave it open.</p>
         <div class="mt-4 flex flex-wrap gap-2">
           {#each bodyStyleTerms as term (term.id)}
             <button
@@ -130,7 +128,9 @@
               class="pressable rounded-full border px-3 py-1.5 text-sm transition-colors duration-150"
               class:border-line-strong={bodyStyles.includes(term.id)}
               class:border-line={!bodyStyles.includes(term.id)}
-              style={bodyStyles.includes(term.id) ? 'background-color: var(--color-surface-3);' : ''}
+              style={bodyStyles.includes(term.id)
+                ? 'background-color: var(--color-surface-3);'
+                : ''}
               aria-pressed={bodyStyles.includes(term.id)}
               onclick={() => (bodyStyles = toggle(bodyStyles, term.id))}
             >
@@ -149,7 +149,9 @@
               class="pressable rounded-full border px-3 py-1.5 text-sm transition-colors duration-150"
               class:border-line-strong={powertrains.includes(term.id)}
               class:border-line={!powertrains.includes(term.id)}
-              style={powertrains.includes(term.id) ? 'background-color: var(--color-surface-3);' : ''}
+              style={powertrains.includes(term.id)
+                ? 'background-color: var(--color-surface-3);'
+                : ''}
               aria-pressed={powertrains.includes(term.id)}
               onclick={() => (powertrains = toggle(powertrains, term.id))}
             >
@@ -168,7 +170,9 @@
               class="pressable rounded-full border px-3 py-1.5 text-sm transition-colors duration-150"
               class:border-line-strong={drivetrains.includes(term.id)}
               class:border-line={!drivetrains.includes(term.id)}
-              style={drivetrains.includes(term.id) ? 'background-color: var(--color-surface-3);' : ''}
+              style={drivetrains.includes(term.id)
+                ? 'background-color: var(--color-surface-3);'
+                : ''}
               aria-pressed={drivetrains.includes(term.id)}
               onclick={() => (drivetrains = toggle(drivetrains, term.id))}
             >
@@ -187,7 +191,9 @@
               class="pressable rounded-full border px-3 py-1.5 text-sm transition-colors duration-150"
               class:border-line-strong={producedAfter === choice.value}
               class:border-line={producedAfter !== choice.value}
-              style={producedAfter === choice.value ? 'background-color: var(--color-surface-3);' : ''}
+              style={producedAfter === choice.value
+                ? 'background-color: var(--color-surface-3);'
+                : ''}
               aria-pressed={producedAfter === choice.value}
               onclick={() => (producedAfter = choice.value)}
             >
@@ -203,8 +209,8 @@
           {survivors.length === 1 ? 'car matches' : 'cars match'}
         </h2>
         <p class="mt-1 text-sm text-ink-secondary">
-          No ranking here: these all meet what you asked for equally. Use
-          Matchmaker if you want them ordered by preference.
+          No ranking here: these all meet what you asked for equally. Use Matchmaker if you want
+          them ordered by preference.
         </p>
 
         {#if survivors.length === 0}
@@ -213,8 +219,8 @@
             {#if blocking.length > 0}
               <p class="mt-2 text-sm text-ink-secondary">
                 The condition ruling out the most cars on its own is
-                <strong class="text-ink">{blocking[0]!.constraint}</strong>;
-                relaxing it would bring back {blocking[0]!.blocks}
+                <strong class="text-ink">{blocking[0]!.constraint}</strong>; relaxing it would bring
+                back {blocking[0]!.blocks}
                 {blocking[0]!.blocks === 1 ? 'car' : 'cars'}.
               </p>
             {/if}

@@ -107,7 +107,10 @@ function parseFrontmatter(
     }
     const match = /^([A-Za-z_][A-Za-z0-9_-]*):\s*(.*)$/.exec(line);
     if (!match) {
-      return { ok: false, error: `frontmatter line ${i + 1} is not a \`key: value\` pair: ${line}` };
+      return {
+        ok: false,
+        error: `frontmatter line ${i + 1} is not a \`key: value\` pair: ${line}`,
+      };
     }
     const key = match[1]!;
     const rawValue = match[2]!.trim();
@@ -162,7 +165,8 @@ function collectAssumedVerified(
     const record = value as AnyRecord;
     if (record.status === 'verified' && typeof record.sourceNote === 'string') {
       const affirmed = record.sourceNote.replace(NEGATED, ' ');
-      if (ADMITS_ASSUMPTION.test(affirmed)) found.push({ at: at || '(root)', note: record.sourceNote });
+      if (ADMITS_ASSUMPTION.test(affirmed))
+        found.push({ at: at || '(root)', note: record.sourceNote });
     }
     for (const [key, child] of Object.entries(record)) {
       collectAssumedVerified(child, at ? `${at}.${key}` : key, found);
@@ -220,12 +224,7 @@ interface ZodLike {
   safeParse(value: unknown): ZodLikeResult;
 }
 
-function validate(
-  schema: ZodLike,
-  value: unknown,
-  file: string,
-  violations: Violation[],
-): void {
+function validate(schema: ZodLike, value: unknown, file: string, violations: Violation[]): void {
   const result = schema.safeParse(value);
   if (result.success) return;
   for (const issue of result.error?.issues ?? []) {
@@ -491,8 +490,8 @@ export async function runIntegrityChecks(options: IntegrityOptions): Promise<Vio
   // even for a nameplate that only ever had one version, so templates never
   // have to special-case a childless hub.
   const generationParents = new Set(
-    datas.car!
-      .filter((c) => c.data.kind === 'generation' && typeof c.data.parent === 'string')
+    datas
+      .car!.filter((c) => c.data.kind === 'generation' && typeof c.data.parent === 'string')
       .map((c) => String(c.data.parent)),
   );
   for (const car of datas.car!) {
@@ -579,16 +578,10 @@ export async function runIntegrityChecks(options: IntegrityOptions): Promise<Vio
     }
   }
 
-  return violations.sort(
-    (a, b) => a.file.localeCompare(b.file) || a.rule.localeCompare(b.rule),
-  );
+  return violations.sort((a, b) => a.file.localeCompare(b.file) || a.rule.localeCompare(b.rule));
 }
 
-async function readJson(
-  full: string,
-  display: string,
-  violations: Violation[],
-): Promise<unknown> {
+async function readJson(full: string, display: string, violations: Violation[]): Promise<unknown> {
   try {
     return JSON.parse(await readFile(full, 'utf8'));
   } catch (error) {

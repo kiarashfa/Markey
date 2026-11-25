@@ -31,7 +31,10 @@ describe('Clift–Gauvin correlation', () => {
     let previous = Infinity;
     for (const re of [1, 10, 100, 1000]) {
       const cd = cliftGauvinSphereCd(re);
-      assert.ok(cd < previous, `Cd should fall with Re through the viscous range: ${cd} at Re ${re}`);
+      assert.ok(
+        cd < previous,
+        `Cd should fall with Re through the viscous range: ${cd} at Re ${re}`,
+      );
       previous = cd;
     }
     // Past the minimum it is essentially flat — within the plateau band.
@@ -106,7 +109,10 @@ describe('the solver behaves like fluid', () => {
     const fast = solve(shape.sdf, { ...CI_GRID, velocity: 0.06 }, 250);
     assert.ok(!slow.diverged && !fast.diverged);
     const forceRatio = fast.force / slow.force;
-    assert.ok(forceRatio > 2.5 && forceRatio < 6, `force ratio ${forceRatio.toFixed(2)}, expected ≈4`);
+    assert.ok(
+      forceRatio > 2.5 && forceRatio < 6,
+      `force ratio ${forceRatio.toFixed(2)}, expected ≈4`,
+    );
   });
 
   it('gives a streamlined body less drag than a bluff one', () => {

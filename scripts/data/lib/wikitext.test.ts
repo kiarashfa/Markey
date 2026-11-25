@@ -124,14 +124,15 @@ describe('fieldValues', () => {
   });
 
   it('splits an {{unbulleted list}}', () => {
-    assert.deepEqual(fieldValues('{{unbulleted list\n | 2003–2012 (Japan)\n | 2005–2009 (China)\n }}'), [
-      '2003–2012 (Japan)',
-      '2005–2009 (China)',
-    ]);
+    assert.deepEqual(
+      fieldValues('{{unbulleted list\n | 2003–2012 (Japan)\n | 2005–2009 (China)\n }}'),
+      ['2003–2012 (Japan)', '2005–2009 (China)'],
+    );
   });
 
   it('splits <br />-separated values — the Golf length case', () => {
-    const raw = '{{cvt|3705|mm|in|1}},<br />later {{cvt|3815|mm|in|1}},<br />USA {{cvt|155.3|in|mm|0}}';
+    const raw =
+      '{{cvt|3705|mm|in|1}},<br />later {{cvt|3815|mm|in|1}},<br />USA {{cvt|155.3|in|mm|0}}';
     const parts = fieldValues(raw);
     assert.equal(parts.length, 3);
     assert.match(parts[0], /3705/);
@@ -197,7 +198,10 @@ describe('readField', () => {
 
 describe('plain', () => {
   it('unwraps links and strips markup', () => {
-    assert.equal(plain("[[Giorgetto Giugiaro]] at '''[[Italdesign]]'''"), 'Giorgetto Giugiaro at Italdesign');
+    assert.equal(
+      plain("[[Giorgetto Giugiaro]] at '''[[Italdesign]]'''"),
+      'Giorgetto Giugiaro at Italdesign',
+    );
   });
 
   it('drops sfnp and efn noise', () => {

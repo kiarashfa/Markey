@@ -143,8 +143,7 @@ function makeUid(): string {
 }
 
 export type ParkResult =
-  | { ok: true; garage: Garage; entry: GarageEntry }
-  | { ok: false; reason: 'full' };
+  { ok: true; garage: Garage; entry: GarageEntry } | { ok: false; reason: 'full' };
 
 export function park(
   garage: Garage,
@@ -224,11 +223,7 @@ export function setOwned(garage: Garage, uid: string, owned: boolean): Garage {
   };
 }
 
-export function updateOwnership(
-  garage: Garage,
-  uid: string,
-  patch: Partial<Ownership>,
-): Garage {
+export function updateOwnership(garage: Garage, uid: string, patch: Partial<Ownership>): Garage {
   return {
     ...garage,
     entries: garage.entries.map((e) =>
@@ -414,8 +409,7 @@ export function toShareFile(garage: Garage, now = new Date().toISOString()): Sha
 }
 
 export type ImportResult =
-  | { ok: true; garage: Garage; hadOwnership: boolean }
-  | { ok: false; reason: string };
+  { ok: true; garage: Garage; hadOwnership: boolean } | { ok: false; reason: string };
 
 /**
  * Reads either export format back.

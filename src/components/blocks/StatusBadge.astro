@@ -24,16 +24,14 @@ const tone: Record<string, string> = {
 };
 ---
 
-{
-  status !== 'verified' && (
-    <span
-      class:list={[
-        'inline-flex shrink-0 items-center rounded border px-1.5 py-0.5 text-[0.6875rem] font-medium leading-none',
-        tone[status],
-      ]}
-      title={note ? `${STATUS_EXPLANATIONS[status]} ${note}` : STATUS_EXPLANATIONS[status]}
-    >
-      {STATUS_LABELS[status]}
-    </span>
-  )
-}
+{status !== 'verified' && (
+  <span
+    class:list={[
+      'inline-flex shrink-0 items-center rounded border px-1.5 py-0.5 text-[0.6875rem] font-medium leading-none',
+      tone[status],
+    ]}
+    title={note ? `${STATUS_EXPLANATIONS[status]} ${note}` : STATUS_EXPLANATIONS[status]}
+  >
+    {STATUS_LABELS[status]}
+  </span>
+)}

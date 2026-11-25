@@ -47,12 +47,18 @@ const axes = [
   { file: 'powertrains.json', label: 'powertrain', of: (c) => c.powertrains ?? [] },
   { file: 'drivetrains.json', label: 'drivetrain', of: (c) => c.drivetrains ?? [] },
   { file: 'segments.json', label: 'segment', of: (c) => (c.segment ? [c.segment] : []) },
-  { file: 'positioning.json', label: 'positioning', of: (c) => (c.positioning ? [c.positioning] : []) },
+  {
+    file: 'positioning.json',
+    label: 'positioning',
+    of: (c) => (c.positioning ? [c.positioning] : []),
+  },
   { file: 'eras.json', label: 'era', of: erasOf },
 ];
 
 let gapCount = 0;
-console.log(`Content: ${cars.length} car entries (${generations.length} with specs), ${brands.length} brands.\n`);
+console.log(
+  `Content: ${cars.length} car entries (${generations.length} with specs), ${brands.length} brands.\n`,
+);
 
 for (const axis of axes) {
   const vocab = readJson(path.join(TAXONOMY_DIR, axis.file));
@@ -84,7 +90,9 @@ for (const car of generations) {
 console.log('origin       (computed from brand country, no fixed vocabulary)');
 console.log(`  have : ${[...countries].map(([c, n]) => `${c}(${n})`).join('  ')}\n`);
 
-const conceptCount = readdirSync('src/content/conceptData').filter((f) => f.endsWith('.json')).length;
+const conceptCount = readdirSync('src/content/conceptData').filter((f) =>
+  f.endsWith('.json'),
+).length;
 if (conceptCount === 0) {
   console.log('concepts     0 entries — the collection has never been exercised.');
   gapCount += 1;

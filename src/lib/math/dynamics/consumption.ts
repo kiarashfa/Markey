@@ -84,7 +84,8 @@ export function consumptionAtSpeed(
 
   const wheelPowerW = totalForce * v;
   const inputPowerW =
-    wheelPowerW / (drivetrainEfficiency(inputs.drivetrain) * powertrainEfficiency(inputs.powertrain));
+    wheelPowerW /
+    (drivetrainEfficiency(inputs.drivetrain) * powertrainEfficiency(inputs.powertrain));
 
   // Energy per 100 km = power × time to cover 100 km.
   const hoursPer100km = 100 / speedKmh;

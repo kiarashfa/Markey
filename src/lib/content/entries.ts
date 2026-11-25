@@ -59,10 +59,7 @@ function join<N extends { id: string }, D extends { id: string }>(
 }
 
 export async function getCars(): Promise<JoinedCar[]> {
-  const [narratives, datas] = await Promise.all([
-    getCollection('cars'),
-    getCollection('carData'),
-  ]);
+  const [narratives, datas] = await Promise.all([getCollection('cars'), getCollection('carData')]);
   return join(
     narratives,
     datas.map((d) => d.data),
@@ -129,14 +126,8 @@ export function rootModel(car: JoinedCar, all: Map<string, JoinedCar>): JoinedCa
   return chain[0]!;
 }
 
-export function childrenOf(
-  id: string,
-  all: JoinedCar[],
-  kind?: CarKind,
-): JoinedCar[] {
-  return all.filter(
-    (c) => c.data.parent === id && (kind === undefined || c.data.kind === kind),
-  );
+export function childrenOf(id: string, all: JoinedCar[], kind?: CarKind): JoinedCar[] {
+  return all.filter((c) => c.data.parent === id && (kind === undefined || c.data.kind === kind));
 }
 
 /** A hub's generations, oldest first — the list a model page renders. */
@@ -175,9 +166,7 @@ export function aggregateTags(
     };
   }
   const descendants = all.filter((c) => c.data.parent === car.id);
-  const union = (pick: (c: JoinedCar) => string[]) => [
-    ...new Set(descendants.flatMap(pick)),
-  ];
+  const union = (pick: (c: JoinedCar) => string[]) => [...new Set(descendants.flatMap(pick))];
   return {
     bodyStyles: union((c) => c.data.bodyStyles),
     powertrains: union((c) => c.data.powertrains),

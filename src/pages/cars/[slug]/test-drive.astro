@@ -24,17 +24,19 @@ export async function getStaticPaths() {
   const [cars, brands] = await Promise.all([getCars(), getBrands()]);
   const brandsById = new Map(brands.map((b) => [b.id, b]));
 
-  return cars
-    .filter((car) => car.data.kind !== 'model')
-    .map((car) => ({ car, testDrive: buildTestDriveData(car.data) }))
-    // Only cars the physics can model. `CarPage` gates its link on the same
-    // predicate, so a Test Drive page is never built without a route to it and
-    // a link never leads to a page of empty gaps.
-    .filter(({ testDrive }) => testDrive.inputs !== null)
-    .map(({ car, testDrive }) => ({
-      params: { slug: car.id },
-      props: { car, brand: brandsById.get(car.data.brandRef)!, testDrive },
-    }));
+  return (
+    cars
+      .filter((car) => car.data.kind !== 'model')
+      .map((car) => ({ car, testDrive: buildTestDriveData(car.data) }))
+      // Only cars the physics can model. `CarPage` gates its link on the same
+      // predicate, so a Test Drive page is never built without a route to it and
+      // a link never leads to a page of empty gaps.
+      .filter(({ testDrive }) => testDrive.inputs !== null)
+      .map(({ car, testDrive }) => ({
+        params: { slug: car.id },
+        props: { car, brand: brandsById.get(car.data.brandRef)!, testDrive },
+      }))
+  );
 }
 
 const { car, brand, testDrive } = Astro.props;
@@ -109,7 +111,10 @@ const publishedCd =
   </TestDriveTabs>
 
   <p class="mt-8 text-sm">
-    <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('methodology')}>
+    <a
+      class="underline decoration-line underline-offset-4 hover:text-ink"
+      href={href('methodology')}
+    >
       How these figures are calculated &rarr;
     </a>
   </p>

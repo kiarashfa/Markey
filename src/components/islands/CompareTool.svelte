@@ -63,7 +63,9 @@
    */
   let query = $state('');
   const sorted = $derived(
-    [...cars].sort((a, b) => a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name)),
+    [...cars].sort(
+      (a, b) => a.brandName.localeCompare(b.brandName) || a.name.localeCompare(b.name),
+    ),
   );
   const pickable = $derived.by(() => {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -132,8 +134,10 @@
   }
 
   /** Nothing about a build was produced or made by anyone, so those rows stay empty. */
-  const notForBuild = <T,>(fn: (car: CatalogueCar) => T) => (car: CatalogueCar) =>
-    car.id === BUILD_ID ? null : fn(car);
+  const notForBuild =
+    <T,>(fn: (car: CatalogueCar) => T) =>
+    (car: CatalogueCar) =>
+      car.id === BUILD_ID ? null : fn(car);
 
   const rows: Row[] = [
     { key: 'brand', label: 'Brand', get: notForBuild((c) => c.brandName) },
@@ -146,11 +150,37 @@
     },
     { key: 'power', label: 'Power', unit: 'kW', better: 'higher', get: (c) => c.powerKwMax },
     { key: 'torque', label: 'Torque', unit: 'N⋅m', better: 'higher', get: (c) => c.torqueNmMax },
-    { key: 'zero-to-hundred', label: '0–100 km/h', unit: 's', better: 'lower', decimals: 1, get: (c) => c.zeroToHundredMinS },
-    { key: 'top-speed', label: 'Top speed', unit: 'km/h', better: 'higher', get: (c) => c.topSpeedMaxKmh },
-    { key: 'consumption', label: 'Consumption', unit: 'L/100 km', better: 'lower', decimals: 1, get: (c) => c.consumptionMinL100km },
+    {
+      key: 'zero-to-hundred',
+      label: '0–100 km/h',
+      unit: 's',
+      better: 'lower',
+      decimals: 1,
+      get: (c) => c.zeroToHundredMinS,
+    },
+    {
+      key: 'top-speed',
+      label: 'Top speed',
+      unit: 'km/h',
+      better: 'higher',
+      get: (c) => c.topSpeedMaxKmh,
+    },
+    {
+      key: 'consumption',
+      label: 'Consumption',
+      unit: 'L/100 km',
+      better: 'lower',
+      decimals: 1,
+      get: (c) => c.consumptionMinL100km,
+    },
     { key: 'mass', label: 'Kerb weight', unit: 'kg', better: 'lower', get: (c) => c.massMinKg },
-    { key: 'cd', label: 'Drag coefficient', better: 'lower', decimals: 2, get: (c) => c.dragCoefficientMin },
+    {
+      key: 'cd',
+      label: 'Drag coefficient',
+      better: 'lower',
+      decimals: 2,
+      get: (c) => c.dragCoefficientMin,
+    },
     { key: 'length', label: 'Length', unit: 'mm', get: (c) => c.lengthMm },
     { key: 'width', label: 'Width', unit: 'mm', get: (c) => c.widthMm },
     { key: 'height', label: 'Height', unit: 'mm', get: (c) => c.heightMm },
@@ -273,7 +303,9 @@
       {#if pickable.length === 0}
         <p class="mt-4 px-2 text-sm text-ink-muted">No car matches "{query}".</p>
       {/if}
-      <ul class="mt-3 grid max-h-[26rem] gap-1 overflow-y-auto overscroll-contain pr-1 sm:grid-cols-2">
+      <ul
+        class="mt-3 grid max-h-[26rem] gap-1 overflow-y-auto overscroll-contain pr-1 sm:grid-cols-2"
+      >
         {#each pickable as car (car.id)}
           {@const isSelected = selected.includes(car.id)}
           <li>
@@ -301,12 +333,10 @@
 
   {#if chosen.length === 0}
     <div class="rounded-lg border border-dashed border-line bg-surface-1 p-8 text-center">
-      <p class="text-sm text-ink-secondary">
-        Pick two or more cars to compare them side by side.
-      </p>
+      <p class="text-sm text-ink-secondary">Pick two or more cars to compare them side by side.</p>
       <p class="mt-2 text-xs text-ink-muted">
-        Your selection goes into this page's address, so you can bookmark a
-        comparison or send it to someone. A car you
+        Your selection goes into this page's address, so you can bookmark a comparison or send it to
+        someone. A car you
         <a class="underline decoration-line underline-offset-4 hover:text-ink" href={buildUrl}>
           built yourself
         </a>
@@ -318,7 +348,10 @@
       <table class="type-data w-full border-collapse text-sm">
         <thead>
           <tr class="border-b border-line bg-surface-2">
-            <th scope="col" class="sticky left-0 z-10 bg-surface-2 px-3 py-2.5 text-left font-medium">
+            <th
+              scope="col"
+              class="sticky left-0 z-10 bg-surface-2 px-3 py-2.5 text-left font-medium"
+            >
               <span class="sr-only">Specification</span>
             </th>
             {#each chosen as car (car.id)}
@@ -352,7 +385,9 @@
                 >
                   {render(row, car)}
                   {#if modelled && raw !== null}
-                    <span class="ml-1 text-[0.625rem] uppercase tracking-wide text-status-estimated">
+                    <span
+                      class="ml-1 text-[0.625rem] uppercase tracking-wide text-status-estimated"
+                    >
                       modelled
                     </span>
                   {/if}
@@ -370,18 +405,16 @@
     </div>
 
     <p class="text-xs leading-relaxed text-ink-muted">
-      A dash (—) means we do not have that figure yet. It is not a zero, and a
-      car is never marked "best" on a row where it is the only one with data.
-      Figures are the best available across each entry's trims.
+      A dash (—) means we do not have that figure yet. It is not a zero, and a car is never marked
+      "best" on a row where it is the only one with data. Figures are the best available across each
+      entry's trims.
       {#if build}
-        A real car's performance figures are <strong class="text-ink-secondary"
-          >published</strong
-        >; your build's are <strong class="text-ink-secondary">modelled</strong>, so they
-        are marked and never win a row: a model that lands within about 20% of a
-        manufacturer's own claim cannot settle which car is quicker. Consumption is
-        blank for a build on purpose: the model can only give steady-state use at
-        a chosen speed, and a published figure is a drive cycle. The two are not
-        the same measurement.
+        A real car's performance figures are <strong class="text-ink-secondary">published</strong>;
+        your build's are <strong class="text-ink-secondary">modelled</strong>, so they are marked
+        and never win a row: a model that lands within about 20% of a manufacturer's own claim
+        cannot settle which car is quicker. Consumption is blank for a build on purpose: the model
+        can only give steady-state use at a chosen speed, and a published figure is a drive cycle.
+        The two are not the same measurement.
       {/if}
     </p>
   {/if}

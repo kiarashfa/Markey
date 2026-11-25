@@ -51,7 +51,8 @@ export const DECAY_BY_POSITIONING: Record<string, DecayRate> = {
   },
   premium: {
     rate: 0.2,
-    basis: 'Higher option content that does not survive resale, and dearer out-of-warranty maintenance.',
+    basis:
+      'Higher option content that does not survive resale, and dearer out-of-warranty maintenance.',
   },
   luxury: {
     rate: 0.24,

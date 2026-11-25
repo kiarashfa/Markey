@@ -36,30 +36,28 @@ const { axes } = Astro.props;
 const present = axes.filter((axis) => axis.terms.length > 0);
 ---
 
-{
-  present.length > 0 && (
-    <div class="overflow-hidden rounded-xl border border-line bg-line">
-      <div class="grid grid-cols-2 gap-px sm:grid-cols-4">
-        {present.map((axis) => (
-          <div class="min-w-0 bg-surface-1 px-4 py-3.5">
-            <p class="text-[0.6875rem] font-medium uppercase tracking-[0.1em] text-ink-muted">
-              {axis.label}
-            </p>
-            <ul class="mt-2 flex flex-wrap gap-1.5">
-              {axis.terms.map((term) => (
-                <li class="min-w-0">
-                  <a
-                    href={taxonomyHref(axis.axis, term.id)}
-                    class="pressable inline-block rounded-full border border-line bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink-secondary transition-colors duration-150 hover:border-line-strong hover:text-ink"
-                  >
-                    {term.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+{present.length > 0 && (
+  <div class="overflow-hidden rounded-xl border border-line bg-line">
+    <div class="grid grid-cols-2 gap-px sm:grid-cols-4">
+      {present.map((axis) => (
+        <div class="min-w-0 bg-surface-1 px-4 py-3.5">
+          <p class="text-[0.6875rem] font-medium uppercase tracking-[0.1em] text-ink-muted">
+            {axis.label}
+          </p>
+          <ul class="mt-2 flex flex-wrap gap-1.5">
+            {axis.terms.map((term) => (
+              <li class="min-w-0">
+                <a
+                  href={taxonomyHref(axis.axis, term.id)}
+                  class="pressable inline-block rounded-full border border-line bg-surface-2 px-2.5 py-1 text-xs font-medium text-ink-secondary transition-colors duration-150 hover:border-line-strong hover:text-ink"
+                >
+                  {term.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
-  )
-}
+  </div>
+)}

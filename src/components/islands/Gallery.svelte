@@ -323,18 +323,51 @@
             aria-pressed={isFullscreen}
           >
             {#if isFullscreen}
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 3v4a2 2 0 0 1-2 2H3M21 9h-4a2 2 0 0 1-2-2V3M3 15h4a2 2 0 0 1 2 2v4M15 21v-4a2 2 0 0 1 2-2h4" />
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9 3v4a2 2 0 0 1-2 2H3M21 9h-4a2 2 0 0 1-2-2V3M3 15h4a2 2 0 0 1 2 2v4M15 21v-4a2 2 0 0 1 2-2h4"
+                />
               </svg>
             {:else}
-              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 9V5a2 2 0 0 1 2-2h4M21 9V5a2 2 0 0 0-2-2h-4M3 15v4a2 2 0 0 0 2 2h4M21 15v4a2 2 0 0 1-2 2h-4" />
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M3 9V5a2 2 0 0 1 2-2h4M21 9V5a2 2 0 0 0-2-2h-4M3 15v4a2 2 0 0 0 2 2h4M21 15v4a2 2 0 0 1-2 2h-4"
+                />
               </svg>
             {/if}
           </button>
 
           <button type="button" class="lightbox-button" onclick={close} aria-label="Close gallery">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           </button>
@@ -378,7 +411,17 @@
             disabled={index === 0}
             aria-label="Previous image"
           >
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
               <path d="m15 18-6-6 6-6" />
             </svg>
           </button>
@@ -389,7 +432,17 @@
             disabled={index === count - 1}
             aria-label="Next image"
           >
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
               <path d="m9 18 6-6-6-6" />
             </svg>
           </button>
@@ -403,16 +456,28 @@
           {/if}
           <p class="mt-1.5 text-xs leading-relaxed text-white/55">
             {#if current.author}
-              <span class={current.attributionRequired ? 'text-white/75' : ''}>{current.author}</span>
+              <span class={current.attributionRequired ? 'text-white/75' : ''}
+                >{current.author}</span
+              >
               ·
             {/if}
             {#if current.licenseUrl}
-              <a class="underline underline-offset-2 hover:text-white" href={current.licenseUrl} rel="nofollow noopener" target="_blank">{current.licenseLabel}</a>
+              <a
+                class="underline underline-offset-2 hover:text-white"
+                href={current.licenseUrl}
+                rel="nofollow noopener"
+                target="_blank">{current.licenseLabel}</a
+              >
             {:else}
               {current.licenseLabel}
             {/if}
             ·
-            <a class="underline underline-offset-2 hover:text-white" href={current.sourceUrl} rel="nofollow noopener" target="_blank">Source</a>
+            <a
+              class="underline underline-offset-2 hover:text-white"
+              href={current.sourceUrl}
+              rel="nofollow noopener"
+              target="_blank">Source</a
+            >
           </p>
           {#if current.licenseNote}
             <p class="mt-1 text-xs leading-relaxed text-white/40">{current.licenseNote}</p>
@@ -433,7 +498,13 @@
                   class="block size-12 overflow-hidden rounded border transition-[opacity,border-color] duration-150 ease-out"
                   style={`opacity: ${i === index ? 1 : 0.45}; border-color: ${i === index ? '#fff' : 'rgba(255,255,255,0.25)'};`}
                 >
-                  <img src={image.src} alt="" loading="lazy" decoding="async" class="size-full object-cover" />
+                  <img
+                    src={image.src}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    class="size-full object-cover"
+                  />
                 </button>
               </li>
             {/each}

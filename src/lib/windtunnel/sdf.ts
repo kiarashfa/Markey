@@ -60,7 +60,10 @@ export function sdEllipsoid(rx: number, ry: number, rz: number): Sdf {
   };
 }
 
-export const union = (a: Sdf, b: Sdf): Sdf => (p) => Math.min(a(p), b(p));
+export const union =
+  (a: Sdf, b: Sdf): Sdf =>
+  (p) =>
+    Math.min(a(p), b(p));
 
 /** Smooth union — what makes a procedural car read as one body, not a pile. */
 export function smoothUnion(a: Sdf, b: Sdf, k: number): Sdf {
@@ -72,8 +75,10 @@ export function smoothUnion(a: Sdf, b: Sdf, k: number): Sdf {
   };
 }
 
-export const translate = (s: Sdf, dx: number, dy: number, dz: number): Sdf => (p) =>
-  s({ x: p.x - dx, y: p.y - dy, z: p.z - dz });
+export const translate =
+  (s: Sdf, dx: number, dy: number, dz: number): Sdf =>
+  (p) =>
+    s({ x: p.x - dx, y: p.y - dy, z: p.z - dz });
 
 /** Per-axis stretch. The operation that lets one body cover a whole segment. */
 export const scale = (s: Sdf, sx: number, sy: number, sz: number): Sdf => {
@@ -125,7 +130,7 @@ export const CALIBRATION_SHAPES: CalibrationShape[] = [
     publishedCd: 1.05,
     tolerance: 0.2,
     publishedNote: 'Cd ≈ 1.05 for a cube with a face normal to the flow.',
-    frontalArea: (2 * R) * (2 * R),
+    frontalArea: 2 * R * (2 * R),
     sdf: sdBox(R, R, R),
   },
   {
@@ -135,7 +140,7 @@ export const CALIBRATION_SHAPES: CalibrationShape[] = [
     tolerance: 0.25,
     publishedNote:
       'Cd ≈ 1.17 for a thin square plate held normal to the flow. The hardest of the four for a lattice method: a sharp edge at grid resolution is where separation is least well resolved.',
-    frontalArea: (2 * R) * (2 * R),
+    frontalArea: 2 * R * (2 * R),
     sdf: sdBox(0.02, R, R),
   },
   {

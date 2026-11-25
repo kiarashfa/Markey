@@ -55,7 +55,10 @@ export const referenceEntry = z
      * came from cannot be checked, and `en` cannot be assumed once the
      * catalogue sources from six languages.
      */
-    lang: z.string().regex(/^[a-z]{2,3}(-[a-z]+)?$/, 'a language code like en, de, ja').optional(),
+    lang: z
+      .string()
+      .regex(/^[a-z]{2,3}(-[a-z]+)?$/, 'a language code like en, de, ja')
+      .optional(),
     /** e.g. 'CC BY-SA 4.0', 'public domain'. */
     license: z.string().optional(),
     note: z.string().optional(),

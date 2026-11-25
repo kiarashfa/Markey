@@ -155,7 +155,9 @@ if (robots) {
       // An offer would make these encyclopedia pages claim to be listings.
       for (const forbidden of ['offers', 'price', 'aggregateRating']) {
         if (forbidden in parsed) {
-          failures.push(`${rel} JSON-LD claims "${forbidden}", which no page here can honestly do.`);
+          failures.push(
+            `${rel} JSON-LD claims "${forbidden}", which no page here can honestly do.`,
+          );
         }
       }
       if (parsed['@type'] === 'Car') withCar++;

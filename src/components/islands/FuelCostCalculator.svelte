@@ -74,7 +74,9 @@
           step="0.1"
           class="type-data w-full rounded-l-lg border border-r-0 border-line bg-surface-1 px-3 py-2.5 tabular-nums focus:border-line-strong focus:outline-none"
         />
-        <span class="inline-flex items-center rounded-r-lg border border-line bg-surface-2 px-3 text-xs text-ink-muted">
+        <span
+          class="inline-flex items-center rounded-r-lg border border-line bg-surface-2 px-3 text-xs text-ink-muted"
+        >
           L or kWh /100 km
         </span>
       </span>
@@ -112,7 +114,9 @@
           step="500"
           class="type-data w-full rounded-l-lg border border-r-0 border-line bg-surface-1 px-3 py-2.5 tabular-nums focus:border-line-strong focus:outline-none"
         />
-        <span class="inline-flex items-center rounded-r-lg border border-line bg-surface-2 px-3 text-xs text-ink-muted">
+        <span
+          class="inline-flex items-center rounded-r-lg border border-line bg-surface-2 px-3 text-xs text-ink-muted"
+        >
           km
         </span>
       </span>
@@ -127,7 +131,9 @@
       </div>
       <div>
         <dt class="text-xs text-ink-muted">Per 100 km</dt>
-        <dd class="type-data mt-1 text-xl font-semibold tabular-nums">{money(result.costPer100km)}</dd>
+        <dd class="type-data mt-1 text-xl font-semibold tabular-nums">
+          {money(result.costPer100km)}
+        </dd>
       </div>
       <div>
         <dt class="text-xs text-ink-muted">Fuel or energy used</dt>
@@ -138,9 +144,8 @@
     </dl>
   {:else}
     <p class="rounded-lg border border-dashed border-line bg-surface-1 p-5 text-sm text-ink-muted">
-      Enter a price to see the cost. There is no default: fuel prices go stale
-      within weeks and vary by country, region and even by forecourt, so the
-      site would rather ask than guess.
+      Enter a price to see the cost. There is no default: fuel prices go stale within weeks and vary
+      by country, region and even by forecourt, so the site would rather ask than guess.
     </p>
   {/if}
 
@@ -187,9 +192,8 @@
           {@const payback = paybackYears(1000, comparison.saving)}
           <p class="mt-2 text-xs leading-relaxed text-ink-muted">
             At that rate every {money(1000)} of extra purchase price takes
-            {payback === null ? '—' : payback.toFixed(1)} years to repay in fuel
-            alone. This ignores depreciation, servicing, insurance, tax and
-            interest. It is a fuel comparison, nothing more.
+            {payback === null ? '—' : payback.toFixed(1)} years to repay in fuel alone. This ignores depreciation,
+            servicing, insurance, tax and interest. It is a fuel comparison, nothing more.
           </p>
         {/if}
       </div>

@@ -114,7 +114,9 @@ for (const file of files) {
   if (path.extname(file).toLowerCase() === '.svg') continue;
 
   if (path.extname(file).toLowerCase() !== `.${thresholds.format}`) {
-    failures.push(`${display}: not ${thresholds.format} — raster images are WebP only; run commons.mjs download, never hand-place a file`);
+    failures.push(
+      `${display}: not ${thresholds.format} — raster images are WebP only; run commons.mjs download, never hand-place a file`,
+    );
     continue;
   }
 

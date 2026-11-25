@@ -255,7 +255,15 @@ export class Solver {
 
     gl.bindTexture(gl.TEXTURE_2D, this.texSolid);
     gl.texImage2D(
-      gl.TEXTURE_2D, 0, gl.RGBA32F, this.atlasW, this.atlasH, 0, gl.RGBA, gl.FLOAT, data,
+      gl.TEXTURE_2D,
+      0,
+      gl.RGBA32F,
+      this.atlasW,
+      this.atlasH,
+      0,
+      gl.RGBA,
+      gl.FLOAT,
+      data,
     );
     setFiltering(gl, gl.NEAREST);
   }
@@ -437,13 +445,20 @@ export class Solver {
     this.disposed = true;
     const gl = this.gl;
     for (const t of [
-      ...this.state, ...this.post, this.texForce, this.texSolid, this.texField,
+      ...this.state,
+      ...this.post,
+      this.texForce,
+      this.texSolid,
+      this.texField,
       ...this.reduceChain.map((l) => l.tex),
     ]) {
       gl.deleteTexture(t);
     }
     for (const f of [
-      this.fboPost, this.fboState, this.fboField, ...this.reduceChain.map((l) => l.fbo),
+      this.fboPost,
+      this.fboState,
+      this.fboField,
+      ...this.reduceChain.map((l) => l.fbo),
     ]) {
       gl.deleteFramebuffer(f);
     }

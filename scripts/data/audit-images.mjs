@@ -29,7 +29,11 @@ function measure(file) {
   // WebP first, because it is now the format `download` writes. Dimensions come
   // from the RIFF header rather than from anything the caller asked for — the
   // same discipline as the JPEG path below, and for the same Phase-10 reason.
-  if (data.length > 30 && data.toString('ascii', 0, 4) === 'RIFF' && data.toString('ascii', 8, 12) === 'WEBP') {
+  if (
+    data.length > 30 &&
+    data.toString('ascii', 0, 4) === 'RIFF' &&
+    data.toString('ascii', 8, 12) === 'WEBP'
+  ) {
     const chunk = data.toString('ascii', 12, 16);
     if (chunk === 'VP8 ') {
       return { width: data.readUInt16LE(26) & 0x3fff, height: data.readUInt16LE(28) & 0x3fff };
@@ -50,12 +54,18 @@ function measure(file) {
   }
   let i = 2;
   while (i < data.length - 9) {
-    if (data[i] !== 0xff) { i += 1; continue; }
+    if (data[i] !== 0xff) {
+      i += 1;
+      continue;
+    }
     const marker = data[i + 1];
     if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
       return { height: data.readUInt16BE(i + 5), width: data.readUInt16BE(i + 7) };
     }
-    if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) { i += 2; continue; }
+    if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) {
+      i += 2;
+      continue;
+    }
     i += 2 + data.readUInt16BE(i + 2);
   }
   return null;

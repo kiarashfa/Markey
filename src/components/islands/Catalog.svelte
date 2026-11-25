@@ -56,7 +56,11 @@
     { key: 'powertrain', label: 'Powertrain', pick: (c) => c.powertrains },
     { key: 'drivetrain', label: 'Drivetrain', pick: (c) => c.drivetrains },
     { key: 'segment', label: 'Segment', pick: (c) => (c.segment ? [c.segment] : []) },
-    { key: 'positioning', label: 'Positioning', pick: (c) => (c.positioning ? [c.positioning] : []) },
+    {
+      key: 'positioning',
+      label: 'Positioning',
+      pick: (c) => (c.positioning ? [c.positioning] : []),
+    },
   ];
 
   type SortField = 'name' | 'year' | 'power' | 'zeroToHundred' | 'topSpeed' | 'consumption';
@@ -86,7 +90,15 @@
 
   function clearAll() {
     query = '';
-    selected = { brand: [], body: [], powertrain: [], drivetrain: [], segment: [], positioning: [], era: [] };
+    selected = {
+      brand: [],
+      body: [],
+      powertrain: [],
+      drivetrain: [],
+      segment: [],
+      positioning: [],
+      era: [],
+    };
   }
 
   function passes(car: CatalogIndexRow, skip?: AxisKey): boolean {
@@ -135,7 +147,8 @@
         if (ka === null && kb === null) return a.name.localeCompare(b.name);
         if (ka === null) return 1;
         if (kb === null) return -1;
-        if (typeof ka === 'string' && typeof kb === 'string') return ka.localeCompare(kb) * direction;
+        if (typeof ka === 'string' && typeof kb === 'string')
+          return ka.localeCompare(kb) * direction;
         return ((ka as number) - (kb as number)) * direction || a.name.localeCompare(b.name);
       });
   });
@@ -155,7 +168,9 @@
       return {
         ...axis,
         counts,
-        terms: vocab[axis.key].filter((t) => present.has(t.id) || selected[axis.key].includes(t.id)),
+        terms: vocab[axis.key].filter(
+          (t) => present.has(t.id) || selected[axis.key].includes(t.id),
+        ),
       };
     }),
   );
@@ -211,13 +226,15 @@
     if (!urlReady) return;
     const p = new URLSearchParams();
     if (query.trim()) p.set('q', query.trim());
-    for (const axis of AXES) if (selected[axis.key].length) p.set(axis.key, selected[axis.key].join(','));
+    for (const axis of AXES)
+      if (selected[axis.key].length) p.set(axis.key, selected[axis.key].join(','));
     if (sortField !== 'year') p.set('sort', sortField);
     if (!sortAscending) p.set('dir', 'desc');
     if (view === 'table') p.set('view', 'table');
     const qs = p.toString();
     const next = `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`;
-    if (next !== `${location.pathname}${location.search}${location.hash}`) history.replaceState(null, '', next);
+    if (next !== `${location.pathname}${location.search}${location.hash}`)
+      history.replaceState(null, '', next);
   });
 
   onMount(() => {
@@ -249,7 +266,9 @@
     aria-label="Filter the catalog"
     class="relative z-20 rounded-2xl border border-line border-t-[3px] border-t-[var(--brand-accent)] bg-surface-0 shadow-[0_18px_40px_-30px_rgb(0_0_0/0.45)]"
   >
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-t-[13px] border-b border-line bg-surface-1 px-4 py-2.5 sm:px-5">
+    <div
+      class="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-t-[13px] border-b border-line bg-surface-1 px-4 py-2.5 sm:px-5"
+    >
       <span class="type-title text-[17px] text-ink">Filter</span>
       <p class="text-sm text-ink-secondary" aria-live="polite">
         {#if loadState === 'loading'}
@@ -259,7 +278,9 @@
         {:else}
           {results.length}
           {results.length === 1 ? 'car' : 'cars'}
-          {#if results.length !== cars.length}<span class="text-ink-muted"> of {cars.length}</span>{/if}
+          {#if results.length !== cars.length}<span class="text-ink-muted">
+              of {cars.length}</span
+            >{/if}
         {/if}
       </p>
       {#if activeFilterCount > 0}
@@ -268,7 +289,8 @@
             <button
               type="button"
               class="inline-flex items-center gap-1.5 rounded-full border border-[var(--brand-accent)] px-2.5 py-0.5 text-xs text-ink"
-              onclick={() => (query = '')}>“{query.trim()}” <span aria-hidden="true" class="text-ink-muted">×</span></button
+              onclick={() => (query = '')}
+              >“{query.trim()}” <span aria-hidden="true" class="text-ink-muted">×</span></button
             >
           {/if}
           {#each AXES as axis (axis.key)}
@@ -277,13 +299,21 @@
                 type="button"
                 class="inline-flex items-center gap-1.5 rounded-full border border-[var(--brand-accent)] px-2.5 py-0.5 text-xs text-ink"
                 aria-label={`Remove ${labelOf(axis.key, id)}`}
-                onclick={() => (selected = { ...selected, [axis.key]: selected[axis.key].filter((x) => x !== id) })}
+                onclick={() =>
+                  (selected = {
+                    ...selected,
+                    [axis.key]: selected[axis.key].filter((x) => x !== id),
+                  })}
               >
                 {labelOf(axis.key, id)} <span aria-hidden="true" class="text-ink-muted">×</span>
               </button>
             {/each}
           {/each}
-          <button type="button" class="ml-1 text-xs text-ink-secondary underline underline-offset-2 hover:text-ink" onclick={clearAll}>
+          <button
+            type="button"
+            class="ml-1 text-xs text-ink-secondary underline underline-offset-2 hover:text-ink"
+            onclick={clearAll}
+          >
             Clear all
           </button>
         </div>
@@ -293,7 +323,9 @@
     <div class="flex flex-col gap-3 px-4 py-4 sm:px-5">
       <!-- Row one: the tools that shape the list. Every control is 40px tall and
            the search takes the rest, so the row is filled edge to edge. -->
-      <div class="grid grid-cols-2 items-center gap-2 sm:flex sm:flex-wrap max-sm:[&>*:last-child:nth-child(even)]:col-span-2">
+      <div
+        class="grid grid-cols-2 items-center gap-2 sm:flex sm:flex-wrap max-sm:[&>*:last-child:nth-child(even)]:col-span-2"
+      >
         <label class="col-span-2 min-w-0 sm:flex-1 sm:basis-60">
           <span class="sr-only">Search the catalog</span>
           <input
@@ -321,7 +353,9 @@
           type="button"
           class="pressable h-10 rounded-full border border-line px-4 text-[13px] font-medium text-ink-secondary transition-colors duration-150 hover:border-line-strong hover:text-ink"
           onclick={() => (sortAscending = !sortAscending)}
-          aria-label={sortAscending ? 'Sorted ascending; switch to descending' : 'Sorted descending; switch to ascending'}
+          aria-label={sortAscending
+            ? 'Sorted ascending; switch to descending'
+            : 'Sorted descending; switch to ascending'}
         >
           <span class="whitespace-nowrap">{sortAscending ? '↑ Ascending' : '↓ Descending'}</span>
         </button>
@@ -342,7 +376,9 @@
 
       <!-- Row two: the list menus, in the table's column order, each stretched so
            the row is filled. -->
-      <div class="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
+      <div
+        class="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center max-sm:[&>*:last-child:nth-child(odd)]:col-span-2"
+      >
         {#each facets as facet (facet.key)}
           {#if facet.terms.length > 1 || selected[facet.key].length > 0}
             <FacetMenu
@@ -379,14 +415,20 @@
             class="pressable group flex h-full min-w-0 gap-4 rounded-lg border border-line bg-surface-1 p-4 transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
             style={`--brand-accent: ${car.accentColor};`}
           >
-            <span class="inline-flex size-8 shrink-0 items-center justify-center rounded-lg border border-line bg-white p-1">
+            <span
+              class="inline-flex size-8 shrink-0 items-center justify-center rounded-lg border border-line bg-white p-1"
+            >
               <img src={car.logoSrc} alt="" class="size-full object-contain" loading="lazy" />
             </span>
             <span class="min-w-0 flex-1">
-              <span class="block truncate text-[0.6875rem] font-medium uppercase tracking-[0.12em] text-ink-muted">
+              <span
+                class="block truncate text-[0.6875rem] font-medium uppercase tracking-[0.12em] text-ink-muted"
+              >
                 {car.brandName}{car.generationCode ? ` · ${car.generationCode}` : ''}
               </span>
-              <span class="type-heading mt-1 block truncate text-base group-hover:underline">{car.name}</span>
+              <span class="type-heading mt-1 block truncate text-base group-hover:underline"
+                >{car.name}</span
+              >
               <span class="type-data mt-1 block text-sm text-ink-secondary">{years(car)}</span>
               {#if car.powerKwMax !== null || car.zeroToHundredMinS !== null}
                 <span class="type-data mt-2 block text-xs text-ink-muted">
@@ -398,7 +440,10 @@
                 </span>
               {/if}
             </span>
-            <span aria-hidden="true" class="w-1 shrink-0 self-stretch rounded-full opacity-70" style="background-color: var(--brand-accent);"
+            <span
+              aria-hidden="true"
+              class="w-1 shrink-0 self-stretch rounded-full opacity-70"
+              style="background-color: var(--brand-accent);"
             ></span>
           </a>
         </li>
@@ -413,7 +458,11 @@
               <th
                 scope="col"
                 class={`px-3 py-2 font-medium ${c.right ? 'text-right' : ''}`}
-                aria-sort={sortField === c.field ? (sortAscending ? 'ascending' : 'descending') : 'none'}
+                aria-sort={sortField === c.field
+                  ? sortAscending
+                    ? 'ascending'
+                    : 'descending'
+                  : 'none'}
               >
                 <button
                   type="button"
@@ -421,7 +470,9 @@
                   onclick={() => sortBy(c.field)}
                 >
                   {c.label}
-                  <span aria-hidden="true" class={sortField === c.field ? 'text-[var(--brand-accent)]' : 'opacity-35'}
+                  <span
+                    aria-hidden="true"
+                    class={sortField === c.field ? 'text-[var(--brand-accent)]' : 'opacity-35'}
                     >{sortField === c.field ? (sortAscending ? '↑' : '↓') : '↕'}</span
                   >
                 </button>
@@ -437,10 +488,18 @@
                 <span class="block text-xs text-ink-muted">{car.brandName}</span>
               </th>
               <td class="whitespace-nowrap px-3 py-2 text-ink-secondary">{years(car)}</td>
-              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">{num(car.powerKwMax, 'kW')}</td>
-              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">{num(car.zeroToHundredMinS, 's', 1)}</td>
-              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">{num(car.topSpeedMaxKmh, 'km/h')}</td>
-              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">{num(car.consumptionMinL100km, 'L/100 km', 1)}</td>
+              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums"
+                >{num(car.powerKwMax, 'kW')}</td
+              >
+              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums"
+                >{num(car.zeroToHundredMinS, 's', 1)}</td
+              >
+              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums"
+                >{num(car.topSpeedMaxKmh, 'km/h')}</td
+              >
+              <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums"
+                >{num(car.consumptionMinL100km, 'L/100 km', 1)}</td
+              >
             </tr>
           {/each}
         </tbody>

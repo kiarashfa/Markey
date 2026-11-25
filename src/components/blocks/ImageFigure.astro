@@ -96,41 +96,35 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
     <p class="type-heading text-sm">Image credit</p>
 
     <dl class="mt-3 flex flex-col gap-2 text-sm">
-      {
-        credit.title && (
-          <div>
-            <dt class="text-xs text-ink-muted">File</dt>
-            <dd class="break-words">{credit.title}</dd>
-          </div>
-        )
-      }
-      {
-        credit.author && (
-          <div>
-            <dt class="text-xs text-ink-muted">
-              {needsAuthor ? 'Author (attribution required)' : 'Author'}
-            </dt>
-            <dd class="break-words">{credit.author}</dd>
-          </div>
-        )
-      }
+      {credit.title && (
+        <div>
+          <dt class="text-xs text-ink-muted">File</dt>
+          <dd class="break-words">{credit.title}</dd>
+        </div>
+      )}
+      {credit.author && (
+        <div>
+          <dt class="text-xs text-ink-muted">
+            {needsAuthor ? 'Author (attribution required)' : 'Author'}
+          </dt>
+          <dd class="break-words">{credit.author}</dd>
+        </div>
+      )}
       <div>
         <dt class="text-xs text-ink-muted">Licence</dt>
         <dd class="break-words">
-          {
-            credit.licenseUrl ? (
-              <a
-                class="underline decoration-line underline-offset-2"
-                href={credit.licenseUrl}
-                rel="nofollow noopener"
-                target="_blank"
-              >
-                {licenseLabel}
-              </a>
-            ) : (
-              licenseLabel
-            )
-          }
+          {credit.licenseUrl ? (
+            <a
+              class="underline decoration-line underline-offset-2"
+              href={credit.licenseUrl}
+              rel="nofollow noopener"
+              target="_blank"
+            >
+              {licenseLabel}
+            </a>
+          ) : (
+            licenseLabel
+          )}
         </dd>
       </div>
       <div>
@@ -148,13 +142,11 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
       </div>
     </dl>
 
-    {
-      credit.licenseNote && (
-        <p class="mt-3 border-t border-line pt-3 text-xs leading-relaxed text-ink-secondary">
-          {credit.licenseNote}
-        </p>
-      )
-    }
+    {credit.licenseNote && (
+      <p class="mt-3 border-t border-line pt-3 text-xs leading-relaxed text-ink-secondary">
+        {credit.licenseNote}
+      </p>
+    )}
 
     <button
       type="button"
@@ -166,13 +158,9 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
     </button>
   </div>
 
-  {
-    showCaption && image.caption && (
-      <figcaption class="mt-1.5 text-xs leading-relaxed text-ink-muted">
-        {image.caption}
-      </figcaption>
-    )
-  }
+  {showCaption && image.caption && (
+    <figcaption class="mt-1.5 text-xs leading-relaxed text-ink-muted">{image.caption}</figcaption>
+  )}
 </figure>
 
 <style>

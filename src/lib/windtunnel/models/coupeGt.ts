@@ -71,32 +71,78 @@ const CAR = {
 
 const PROFILES = {
   hzLower: new Profile([
-    [0.0, 0.09], [0.12, 0.34], [0.35, 0.6], [0.62, 0.72],
-    [1.0, 0.845], [1.45, 0.805], [1.95, 0.815], [2.6, 0.825],
-    [3.1, 0.845], [3.52, 0.87], [3.95, 0.76], [4.2, 0.55], [4.3, 0.22],
+    [0.0, 0.09],
+    [0.12, 0.34],
+    [0.35, 0.6],
+    [0.62, 0.72],
+    [1.0, 0.845],
+    [1.45, 0.805],
+    [1.95, 0.815],
+    [2.6, 0.825],
+    [3.1, 0.845],
+    [3.52, 0.87],
+    [3.95, 0.76],
+    [4.2, 0.55],
+    [4.3, 0.22],
   ]),
   ybLower: new Profile([
-    [0.0, 0.34], [0.2, 0.2], [0.55, 0.135], [1.0, 0.115],
-    [1.6, 0.105], [2.8, 0.105], [3.3, 0.115], [3.8, 0.17],
-    [4.1, 0.28], [4.3, 0.44],
+    [0.0, 0.34],
+    [0.2, 0.2],
+    [0.55, 0.135],
+    [1.0, 0.115],
+    [1.6, 0.105],
+    [2.8, 0.105],
+    [3.3, 0.115],
+    [3.8, 0.17],
+    [4.1, 0.28],
+    [4.3, 0.44],
   ]),
   ytLower: new Profile([
-    [0.0, 0.44], [0.15, 0.53], [0.4, 0.655], [0.72, 0.79],
-    [1.0, 0.815], [1.35, 0.775], [1.75, 0.795], [2.3, 0.848],
-    [2.95, 0.875], [3.52, 0.925], [3.95, 0.87], [4.2, 0.78], [4.3, 0.62],
+    [0.0, 0.44],
+    [0.15, 0.53],
+    [0.4, 0.655],
+    [0.72, 0.79],
+    [1.0, 0.815],
+    [1.35, 0.775],
+    [1.75, 0.795],
+    [2.3, 0.848],
+    [2.95, 0.875],
+    [3.52, 0.925],
+    [3.95, 0.87],
+    [4.2, 0.78],
+    [4.3, 0.62],
   ]),
   eUpper: new Profile([
-    [0.0, 2.3], [0.62, 3.1], [1.0, 3.5], [1.6, 3.2],
-    [2.5, 3.4], [3.52, 3.3], [4.3, 2.6],
+    [0.0, 2.3],
+    [0.62, 3.1],
+    [1.0, 3.5],
+    [1.6, 3.2],
+    [2.5, 3.4],
+    [3.52, 3.3],
+    [4.3, 2.6],
   ]),
   hzGreen: new Profile([
-    [1.62, 0.06], [1.8, 0.42], [2.0, 0.6], [2.3, 0.655],
-    [2.9, 0.655], [3.25, 0.62], [3.6, 0.5], [3.9, 0.24], [4.05, 0.05],
+    [1.62, 0.06],
+    [1.8, 0.42],
+    [2.0, 0.6],
+    [2.3, 0.655],
+    [2.9, 0.655],
+    [3.25, 0.62],
+    [3.6, 0.5],
+    [3.9, 0.24],
+    [4.05, 0.05],
   ]),
   ytGreen: new Profile([
-    [1.62, 0.8], [1.85, 0.93], [2.1, 1.1], [2.4, 1.215],
-    [2.72, 1.235], [3.0, 1.225], [3.3, 1.165], [3.6, 1.07],
-    [3.9, 0.93], [4.05, 0.84],
+    [1.62, 0.8],
+    [1.85, 0.93],
+    [2.1, 1.1],
+    [2.4, 1.215],
+    [2.72, 1.235],
+    [3.0, 1.225],
+    [3.3, 1.165],
+    [3.6, 1.07],
+    [3.9, 0.93],
+    [4.05, 0.84],
   ]),
 };
 
@@ -106,10 +152,17 @@ const GREEN_X0 = 1.62;
 const GREEN_X1 = 4.05;
 
 function loft(
-  x: number, y: number, az: number,
-  x0: number, x1: number,
-  hzP: Profile, ybP: Profile | number, ytP: Profile,
-  eUp: Profile | number, eDn: number, fillet: number,
+  x: number,
+  y: number,
+  az: number,
+  x0: number,
+  x1: number,
+  hzP: Profile,
+  ybP: Profile | number,
+  ytP: Profile,
+  eUp: Profile | number,
+  eDn: number,
+  fillet: number,
 ): number {
   const xc = x < x0 ? x0 : x > x1 ? x1 : x;
   const hz = hzP.at(xc);
@@ -124,12 +177,22 @@ function loft(
 }
 
 const lowerBody = (x: number, y: number, az: number) =>
-  loft(x, y, az, 0, CAR.L, PROFILES.hzLower, PROFILES.ybLower, PROFILES.ytLower,
-       PROFILES.eUpper, E_LOWER, CAR.FILLET);
+  loft(
+    x,
+    y,
+    az,
+    0,
+    CAR.L,
+    PROFILES.hzLower,
+    PROFILES.ybLower,
+    PROFILES.ytLower,
+    PROFILES.eUpper,
+    E_LOWER,
+    CAR.FILLET,
+  );
 
 const greenhouse = (x: number, y: number, az: number) =>
-  loft(x, y, az, GREEN_X0, GREEN_X1, PROFILES.hzGreen, YB_GREEN, PROFILES.ytGreen,
-       2.6, 3.0, 0.03);
+  loft(x, y, az, GREEN_X0, GREEN_X1, PROFILES.hzGreen, YB_GREEN, PROFILES.ytGreen, 2.6, 3.0, 0.03);
 
 /** A cylinder about the axle, alive only outboard — keeps the floor pan intact. */
 const archCut = (x: number, y: number, az: number, ax: number, R: number) =>

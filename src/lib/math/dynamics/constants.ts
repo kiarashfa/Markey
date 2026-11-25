@@ -109,7 +109,8 @@ export const DRIVETRAIN_EFFICIENCY: Record<string, ConstantNote> = {
   '4wd': {
     value: 0.83,
     unit: '',
-    basis: 'Part-time four-wheel drive with a transfer case, typically heavier-duty and less efficient.',
+    basis:
+      'Part-time four-wheel drive with a transfer case, typically heavier-duty and less efficient.',
   },
 };
 

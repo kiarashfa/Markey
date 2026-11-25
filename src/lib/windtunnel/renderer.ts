@@ -119,9 +119,7 @@ export class Renderer {
     this.progScene = new Program(gl, 'wt.scene', FULLSCREEN_VS, sceneShader(map, model, fit));
     this.progComposite = new Program(gl, 'wt.composite', FULLSCREEN_VS, COMPOSITE_FS);
     this.progVolume = new Program(gl, 'wt.volume', FULLSCREEN_VS, volumeShader(map));
-    this.progRibbon = new Program(
-      gl, 'wt.ribbon', ribbonVertexShader(map), ribbonFragmentShader(),
-    );
+    this.progRibbon = new Program(gl, 'wt.ribbon', ribbonVertexShader(map), ribbonFragmentShader());
     this.progMist = new Program(gl, 'wt.mist', mistVertexShader(map), mistFragmentShader());
 
     const profiles = model.bakeProfiles();
@@ -129,8 +127,15 @@ export class Renderer {
       this.texProfiles = gl.createTexture()!;
       gl.bindTexture(gl.TEXTURE_2D, this.texProfiles);
       gl.texImage2D(
-        gl.TEXTURE_2D, 0, gl.RGBA16F, profiles.width, profiles.height, 0,
-        gl.RGBA, gl.FLOAT, profiles.data,
+        gl.TEXTURE_2D,
+        0,
+        gl.RGBA16F,
+        profiles.width,
+        profiles.height,
+        0,
+        gl.RGBA,
+        gl.FLOAT,
+        profiles.data,
       );
       setFiltering(gl, gl.LINEAR);
     }
@@ -192,8 +197,7 @@ export class Renderer {
       if (f) gl.deleteFramebuffer(f);
     }
 
-    const colour = () =>
-      makeTexture(gl, w, h, { internal: gl.RGBA16F, filter: gl.LINEAR });
+    const colour = () => makeTexture(gl, w, h, { internal: gl.RGBA16F, filter: gl.LINEAR });
     this.texScene = colour();
     this.texFrame = colour();
 
@@ -202,8 +206,15 @@ export class Renderer {
     this.texDepth = gl.createTexture()!;
     gl.bindTexture(gl.TEXTURE_2D, this.texDepth);
     gl.texImage2D(
-      gl.TEXTURE_2D, 0, gl.DEPTH_COMPONENT24, w, h, 0,
-      gl.DEPTH_COMPONENT, gl.UNSIGNED_INT, null,
+      gl.TEXTURE_2D,
+      0,
+      gl.DEPTH_COMPONENT24,
+      w,
+      h,
+      0,
+      gl.DEPTH_COMPONENT,
+      gl.UNSIGNED_INT,
+      null,
     );
     setFiltering(gl, gl.NEAREST);
 
@@ -257,10 +268,17 @@ export class Renderer {
   private drawScene(view: ViewOptions, cam: CameraView, pressure: boolean) {
     const gl = this.gl;
     const key = [
-      view.width, view.height,
-      view.camera.x, view.camera.y, view.camera.z,
-      view.target.x, view.target.y, view.target.z,
-      view.yaw, view.showBox ? 1 : 0, pressure ? 1 : 0,
+      view.width,
+      view.height,
+      view.camera.x,
+      view.camera.y,
+      view.camera.z,
+      view.target.x,
+      view.target.y,
+      view.target.z,
+      view.yaw,
+      view.showBox ? 1 : 0,
+      pressure ? 1 : 0,
       /* The pressure view paints the body from the live field, so it is not a
          static picture and cannot be cached across steps. */
       pressure ? this.solver.stats().steps : 0,
@@ -390,7 +408,7 @@ export class Renderer {
       .tex('uPos', UNIT.POS, this.tracers.positions);
 
     if (mist) {
-      p.f('uDotM', 0.055).f('uAlpha', 0.30 * flow.density);
+      p.f('uDotM', 0.055).f('uAlpha', 0.3 * flow.density);
       gl.drawArrays(gl.TRIANGLES, 0, mistVertexCount(nozzles));
     } else {
       p.f('uWidthM', 0.022 * (0.6 + 0.8 * flow.density))
@@ -415,7 +433,11 @@ export class Renderer {
       if (f) gl.deleteFramebuffer(f);
     }
     for (const p of [
-      this.progScene, this.progComposite, this.progVolume, this.progRibbon, this.progMist,
+      this.progScene,
+      this.progComposite,
+      this.progVolume,
+      this.progRibbon,
+      this.progMist,
     ]) {
       p.dispose();
     }

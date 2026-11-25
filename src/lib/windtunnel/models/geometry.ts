@@ -114,7 +114,13 @@ export function sdBox(x: number, y: number, z: number, hx: number, hy: number, h
 }
 
 export const sdRoundBox = (
-  x: number, y: number, z: number, hx: number, hy: number, hz: number, r: number,
+  x: number,
+  y: number,
+  z: number,
+  hx: number,
+  hy: number,
+  hz: number,
+  r: number,
 ) => sdBox(x, y, z, hx - r, hy - r, hz - r) - r;
 
 export function sdCylinderZ(x: number, y: number, z: number, r: number, halfLen: number) {
@@ -124,16 +130,27 @@ export function sdCylinderZ(x: number, y: number, z: number, r: number, halfLen:
 }
 
 export function sdCapsule(
-  px: number, py: number, pz: number,
-  ax: number, ay: number, az: number,
-  bx: number, by: number, bz: number,
+  px: number,
+  py: number,
+  pz: number,
+  ax: number,
+  ay: number,
+  az: number,
+  bx: number,
+  by: number,
+  bz: number,
   r: number,
 ) {
-  const pax = px - ax, pay = py - ay, paz = pz - az;
-  const bax = bx - ax, bay = by - ay, baz = bz - az;
+  const pax = px - ax,
+    pay = py - ay,
+    paz = pz - az;
+  const bax = bx - ax,
+    bay = by - ay,
+    baz = bz - az;
   const h = clamp(
     (pax * bax + pay * bay + paz * baz) / (bax * bax + bay * bay + baz * baz + 1e-20),
-    0, 1,
+    0,
+    1,
   );
   return Math.hypot(pax - bax * h, pay - bay * h, paz - baz * h) - r;
 }
@@ -148,8 +165,7 @@ export function superellipse2D(u: number, v: number, a: number, b: number, e: nu
 /** Exact combine of a 2D section with an axial slab. */
 export function extrude(dSection: number, dAxis: number) {
   return (
-    Math.min(Math.max(dSection, dAxis), 0) +
-    Math.hypot(Math.max(dSection, 0), Math.max(dAxis, 0))
+    Math.min(Math.max(dSection, dAxis), 0) + Math.hypot(Math.max(dSection, 0), Math.max(dAxis, 0))
   );
 }
 

@@ -59,8 +59,24 @@ const W3 = 1 / 36;
 /** Lattice weights `w_i`. Sum to exactly 1. */
 export const W = new Float64Array([
   W1,
-  W2, W2, W2, W2, W2, W2,
-  W3, W3, W3, W3, W3, W3, W3, W3, W3, W3, W3, W3,
+  W2,
+  W2,
+  W2,
+  W2,
+  W2,
+  W2,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
+  W3,
 ]);
 
 /** Opposite direction, in closed form — no lookup table. */
@@ -204,16 +220,11 @@ export function trtOmegaMinus(omegaPlus: number, lambda = TRT_LAMBDA): number {
  */
 export const SMAGORINSKY_CS = 0.11;
 
-export function eddyOmega(
-  omega0: number,
-  qNeq: number,
-  cs: number = SMAGORINSKY_CS,
-): number {
+export function eddyOmega(omega0: number, qNeq: number, cs: number = SMAGORINSKY_CS): number {
   const nu0 = nuFromOmega(omega0);
   // Solve nu_total = nu0 + (Cs Δ)² |S| with |S| recovered from Q^neq.
   const csDelta2 = cs * cs;
-  const nuTotal =
-    0.5 * (Math.sqrt(nu0 * nu0 + 2 * csDelta2 * Math.sqrt(2 * qNeq)) + nu0);
+  const nuTotal = 0.5 * (Math.sqrt(nu0 * nu0 + 2 * csDelta2 * Math.sqrt(2 * qNeq)) + nu0);
   return omegaFromNu(Math.max(nu0, nuTotal));
 }
 

@@ -219,9 +219,7 @@ export function carJsonLd(input: CarJsonLdInput): Record<string, unknown> {
     speed: trim ? quantity(trim.topSpeed, UNIT.kilometrePerHour) : undefined,
     accelerationTime: trim ? quantity(trim.zeroToHundredKph, UNIT.second) : undefined,
     weightTotal: trim ? quantity(trim.mass, UNIT.kilogram) : undefined,
-    fuelConsumption: trim
-      ? quantity(trim.fuelEconomy, undefined, 'L/100 km')
-      : undefined,
+    fuelConsumption: trim ? quantity(trim.fuelEconomy, undefined, 'L/100 km') : undefined,
     height: quantity(car.dimensions?.height, UNIT.millimetre),
     width: quantity(car.dimensions?.width, UNIT.millimetre),
     additionalProperty: additional,

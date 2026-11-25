@@ -120,7 +120,9 @@
   });
 
   const fmt = (v: number | null | undefined, digits = 0) =>
-    v === null || v === undefined ? '—' : v.toLocaleString('en-GB', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    v === null || v === undefined
+      ? '—'
+      : v.toLocaleString('en-GB', { minimumFractionDigits: digits, maximumFractionDigits: digits });
 
   /** Signed difference between a modelled and a published figure. */
   function delta(modelled: number | null, publishedValue: number | null) {
@@ -140,9 +142,8 @@
   <div class="rounded-lg border border-dashed border-line bg-surface-1 p-6">
     <h2 class="type-heading text-base">No instrumented readout for this car yet</h2>
     <p class="mt-2 text-sm text-ink-secondary">
-      The physics needs figures we have not sourced for {carName} yet. Rather
-      than fill the gaps with plausible numbers and present the result as a
-      measurement, there is no panel.
+      The physics needs figures we have not sourced for {carName} yet. Rather than fill the gaps with
+      plausible numbers and present the result as a measurement, there is no panel.
     </p>
     <p class="mt-3 text-sm">
       <span class="text-ink-secondary">Missing:</span>
@@ -158,7 +159,9 @@
         <div class="rounded-lg border border-line bg-surface-1 p-4">
           <p class="text-xs uppercase tracking-wide text-ink-muted">{row.label}</p>
           <div class="mt-2 flex items-baseline gap-2">
-            <span class="type-data text-2xl font-semibold tabular-nums">{fmt(row.modelled, row.digits)}</span>
+            <span class="type-data text-2xl font-semibold tabular-nums"
+              >{fmt(row.modelled, row.digits)}</span
+            >
             <span class="text-sm text-ink-muted">{row.unit}</span>
           </div>
           <p class="mt-0.5 text-[0.6875rem] uppercase tracking-wide text-ink-muted">modelled</p>
@@ -166,7 +169,9 @@
           {#if row.publishedValue !== null}
             <div class="mt-3 border-t border-line pt-2">
               <div class="flex items-baseline gap-2">
-                <span class="type-data text-lg font-medium tabular-nums">{fmt(row.publishedValue, row.digits)}</span>
+                <span class="type-data text-lg font-medium tabular-nums"
+                  >{fmt(row.publishedValue, row.digits)}</span
+                >
                 <span class="text-xs text-ink-muted">{row.unit}</span>
               </div>
               <p class="text-[0.6875rem] uppercase tracking-wide text-ink-muted">published</p>
@@ -193,8 +198,8 @@
         </div>
         <p class="mt-0.5 text-[0.6875rem] uppercase tracking-wide text-ink-muted">modelled</p>
         <p class="mt-3 border-t border-line pt-2 text-xs leading-relaxed text-ink-muted">
-          Tyre-limited ideal. Ignores fade and assumes peak grip throughout. A
-          floor, not a test result.
+          Tyre-limited ideal. Ignores fade and assumes peak grip throughout. A floor, not a test
+          result.
         </p>
       </div>
 
@@ -207,8 +212,7 @@
         <p class="mt-0.5 text-[0.6875rem] uppercase tracking-wide text-ink-muted">at kerb weight</p>
         {#if accel && !accel.powerLimitedThroughout}
           <p class="mt-3 border-t border-line pt-2 text-xs leading-relaxed text-ink-muted">
-            Traction-limited to {fmt(accel.tractionLimitedToKmh, 0)} km/h: grip,
-            not power, sets the launch.
+            Traction-limited to {fmt(accel.tractionLimitedToKmh, 0)} km/h: grip, not power, sets the launch.
           </p>
         {/if}
       </div>
@@ -216,8 +220,8 @@
 
     {#if top?.limited}
       <p class="rounded-lg border border-status-estimated/40 bg-status-estimated/10 p-3 text-sm">
-        Electronically limited to {fmt(top.kmh, 0)} km/h. Unrestricted, power and
-        drag would balance at about {fmt(top.unrestrictedKmh, 0)} km/h.
+        Electronically limited to {fmt(top.kmh, 0)} km/h. Unrestricted, power and drag would balance at
+        about {fmt(top.unrestrictedKmh, 0)} km/h.
       </p>
     {/if}
 
@@ -228,9 +232,9 @@
     -->
     {#if top?.gearLimited}
       <p class="rounded-lg border border-status-estimated/40 bg-status-estimated/10 p-3 text-sm">
-        Geared out at {fmt(top.kmh, 0)} km/h: the engine reaches its limit in
-        top gear before the car reaches the {fmt(top.unrestrictedKmh, 0)} km/h at
-        which power and drag would balance. Power is not what stops this car.
+        Geared out at {fmt(top.kmh, 0)} km/h: the engine reaches its limit in top gear before the car
+        reaches the {fmt(top.unrestrictedKmh, 0)} km/h at which power and drag would balance. Power is
+        not what stops this car.
       </p>
     {/if}
 
@@ -241,24 +245,51 @@
       <section class="rounded-lg border border-line bg-surface-1 p-5">
         <h3 class="type-heading text-sm">Acceleration</h3>
         <p class="mt-1 text-xs text-ink-secondary">
-          Speed against time, integrated forward: traction-limited off the line,
-          then power-limited.
+          Speed against time, integrated forward: traction-limited off the line, then power-limited.
         </p>
-        <svg viewBox={`0 0 ${W} ${H}`} class="mt-3 w-full" role="img" aria-label={`Speed rising to ${fmt(maxV)} km/h over ${fmt(maxT, 1)} seconds.`}>
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          class="mt-3 w-full"
+          role="img"
+          aria-label={`Speed rising to ${fmt(maxV)} km/h over ${fmt(maxT, 1)} seconds.`}
+        >
           {#each [0, 0.25, 0.5, 0.75, 1] as f (f)}
-            <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + f * plotH} y2={PAD.t + f * plotH} stroke="var(--color-line)" />
-            <text x={PAD.l - 6} y={PAD.t + f * plotH + 3} text-anchor="end" font-size="9" fill="var(--color-ink-muted)">
+            <line
+              x1={PAD.l}
+              x2={W - PAD.r}
+              y1={PAD.t + f * plotH}
+              y2={PAD.t + f * plotH}
+              stroke="var(--color-line)"
+            />
+            <text
+              x={PAD.l - 6}
+              y={PAD.t + f * plotH + 3}
+              text-anchor="end"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {Math.round(maxV * (1 - f))}
             </text>
           {/each}
           <path
-            d={accelCurve.map((p, i) => `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.t / maxT) * plotW).toFixed(1)},${(PAD.t + (1 - p.v / maxV) * plotH).toFixed(1)}`).join(' ')}
+            d={accelCurve
+              .map(
+                (p, i) =>
+                  `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.t / maxT) * plotW).toFixed(1)},${(PAD.t + (1 - p.v / maxV) * plotH).toFixed(1)}`,
+              )
+              .join(' ')}
             fill="none"
             stroke="var(--brand-accent)"
             stroke-width="2"
           />
           {#each [0, 0.5, 1] as f (f)}
-            <text x={PAD.l + f * plotW} y={H - 8} text-anchor="middle" font-size="9" fill="var(--color-ink-muted)">
+            <text
+              x={PAD.l + f * plotW}
+              y={H - 8}
+              text-anchor="middle"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {(maxT * f).toFixed(1)}s
             </text>
           {/each}
@@ -268,18 +299,37 @@
 
     <!-- Power required vs available: the top-speed solve, drawn -->
     {#if powerCurve}
-      {@const maxKw = Math.max(powerCurve.availableKw * 1.35, ...powerCurve.points.map((p) => p.kw))}
+      {@const maxKw = Math.max(
+        powerCurve.availableKw * 1.35,
+        ...powerCurve.points.map((p) => p.kw),
+      )}
       <section class="rounded-lg border border-line bg-surface-1 p-5">
         <h3 class="type-heading text-sm">Power required against speed</h3>
         <p class="mt-1 text-xs text-ink-secondary">
-          Where the curve meets the flat line is the top speed. Drag rises with
-          the cube of speed, which is why the last 20 km/h cost more than the
-          first 100.
+          Where the curve meets the flat line is the top speed. Drag rises with the cube of speed,
+          which is why the last 20 km/h cost more than the first 100.
         </p>
-        <svg viewBox={`0 0 ${W} ${H}`} class="mt-3 w-full" role="img" aria-label={`Power required rising steeply with speed, crossing the available ${fmt(powerCurve.availableKw)} kW at about ${fmt(top?.unrestrictedKmh ?? null)} km/h.`}>
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          class="mt-3 w-full"
+          role="img"
+          aria-label={`Power required rising steeply with speed, crossing the available ${fmt(powerCurve.availableKw)} kW at about ${fmt(top?.unrestrictedKmh ?? null)} km/h.`}
+        >
           {#each [0, 0.25, 0.5, 0.75, 1] as f (f)}
-            <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + f * plotH} y2={PAD.t + f * plotH} stroke="var(--color-line)" />
-            <text x={PAD.l - 6} y={PAD.t + f * plotH + 3} text-anchor="end" font-size="9" fill="var(--color-ink-muted)">
+            <line
+              x1={PAD.l}
+              x2={W - PAD.r}
+              y1={PAD.t + f * plotH}
+              y2={PAD.t + f * plotH}
+              stroke="var(--color-line)"
+            />
+            <text
+              x={PAD.l - 6}
+              y={PAD.t + f * plotH + 3}
+              text-anchor="end"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {Math.round(maxKw * (1 - f))}
             </text>
           {/each}
@@ -293,20 +343,31 @@
             stroke-dasharray="4 3"
           />
           <path
-            d={powerCurve.points.map((p, i) => `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.kmh / powerCurve.maxKmh) * plotW).toFixed(1)},${(PAD.t + (1 - p.kw / maxKw) * plotH).toFixed(1)}`).join(' ')}
+            d={powerCurve.points
+              .map(
+                (p, i) =>
+                  `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.kmh / powerCurve.maxKmh) * plotW).toFixed(1)},${(PAD.t + (1 - p.kw / maxKw) * plotH).toFixed(1)}`,
+              )
+              .join(' ')}
             fill="none"
             stroke="var(--brand-accent)"
             stroke-width="2"
           />
           {#each [0, 0.5, 1] as f (f)}
-            <text x={PAD.l + f * plotW} y={H - 8} text-anchor="middle" font-size="9" fill="var(--color-ink-muted)">
+            <text
+              x={PAD.l + f * plotW}
+              y={H - 8}
+              text-anchor="middle"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {Math.round(powerCurve.maxKmh * f)}
             </text>
           {/each}
         </svg>
         <p class="mt-1 text-xs text-ink-muted">
-          Dashed line: {fmt(powerCurve.availableKw)} kW at the wheels, after
-          drivetrain losses. Horizontal axis in km/h.
+          Dashed line: {fmt(powerCurve.availableKw)} kW at the wheels, after drivetrain losses. Horizontal
+          axis in km/h.
         </p>
       </section>
     {/if}
@@ -319,18 +380,29 @@
           <span>Cruising speed</span>
           <span class="type-data font-medium tabular-nums text-ink">{speed} km/h</span>
         </span>
-        <input type="range" min="30" max="200" step="5" bind:value={speed} class="mt-1.5 w-full accent-[var(--brand-accent)]" />
+        <input
+          type="range"
+          min="30"
+          max="200"
+          step="5"
+          bind:value={speed}
+          class="mt-1.5 w-full accent-[var(--brand-accent)]"
+        />
       </label>
 
       {#if atSpeed}
         <dl class="mt-4 grid gap-4 sm:grid-cols-3">
           <div>
             <dt class="text-xs text-ink-muted">Power at the wheels</dt>
-            <dd class="type-data mt-0.5 text-lg font-semibold tabular-nums">{fmt(atSpeed.wheelPowerKw, 1)} kW</dd>
+            <dd class="type-data mt-0.5 text-lg font-semibold tabular-nums">
+              {fmt(atSpeed.wheelPowerKw, 1)} kW
+            </dd>
           </div>
           <div>
             <dt class="text-xs text-ink-muted">Spent on drag</dt>
-            <dd class="type-data mt-0.5 text-lg font-semibold tabular-nums">{(atSpeed.dragShare * 100).toFixed(0)}%</dd>
+            <dd class="type-data mt-0.5 text-lg font-semibold tabular-nums">
+              {(atSpeed.dragShare * 100).toFixed(0)}%
+            </dd>
           </div>
           <div>
             <dt class="text-xs text-ink-muted">Steady-state use</dt>
@@ -344,22 +416,20 @@
 
         {#if published.consumptionL100km !== null && atSpeed.litresPer100km !== null}
           <p class="mt-3 text-xs leading-relaxed text-ink-muted">
-            The published figure of {fmt(published.consumptionL100km, 1)} L/100 km
-            is a drive cycle, with stops, acceleration and hills. This is a constant
-            speed on level ground, so the two are not comparable and neither is
-            wrong.
+            The published figure of {fmt(published.consumptionL100km, 1)} L/100 km is a drive cycle, with
+            stops, acceleration and hills. This is a constant speed on level ground, so the two are not
+            comparable and neither is wrong.
           </p>
         {:else}
           <p class="mt-3 text-xs leading-relaxed text-ink-muted">
-            A constant speed on level ground, not a drive cycle. Not comparable
-            with a WLTP or EPA figure.
+            A constant speed on level ground, not a drive cycle. Not comparable with a WLTP or EPA
+            figure.
           </p>
         {/if}
 
         {#if crossover}
           <p class="mt-2 text-xs leading-relaxed text-ink-muted">
-            Below about {fmt(crossover, 0)} km/h rolling resistance dominates;
-            above it, drag does.
+            Below about {fmt(crossover, 0)} km/h rolling resistance dominates; above it, drag does.
           </p>
         {/if}
       {/if}
@@ -371,16 +441,34 @@
       <section class="rounded-lg border border-line bg-surface-1 p-5">
         <h3 class="type-heading text-sm">Aerodynamic drag</h3>
         <p class="mt-1 text-xs text-ink-secondary">
-          Cd {inputs.dragCoefficient.toFixed(2)} × {inputs.frontalAreaM2.toFixed(2)} m²
-          = CdA {(inputs.dragCoefficient * inputs.frontalAreaM2).toFixed(3)} m².
+          Cd {inputs.dragCoefficient.toFixed(2)} × {inputs.frontalAreaM2.toFixed(2)} m² = CdA {(
+            inputs.dragCoefficient * inputs.frontalAreaM2
+          ).toFixed(3)} m².
           {#if frontalAreaEstimated}
             <span class="text-status-estimated">Frontal area estimated.</span>
           {/if}
         </p>
-        <svg viewBox={`0 0 ${W} ${H}`} class="mt-3 w-full" role="img" aria-label={`Drag force rising with the square of speed to ${fmt(maxN)} newtons at 250 km/h.`}>
+        <svg
+          viewBox={`0 0 ${W} ${H}`}
+          class="mt-3 w-full"
+          role="img"
+          aria-label={`Drag force rising with the square of speed to ${fmt(maxN)} newtons at 250 km/h.`}
+        >
           {#each [0, 0.5, 1] as f (f)}
-            <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + f * plotH} y2={PAD.t + f * plotH} stroke="var(--color-line)" />
-            <text x={PAD.l - 6} y={PAD.t + f * plotH + 3} text-anchor="end" font-size="9" fill="var(--color-ink-muted)">
+            <line
+              x1={PAD.l}
+              x2={W - PAD.r}
+              y1={PAD.t + f * plotH}
+              y2={PAD.t + f * plotH}
+              stroke="var(--color-line)"
+            />
+            <text
+              x={PAD.l - 6}
+              y={PAD.t + f * plotH + 3}
+              text-anchor="end"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {Math.round(maxN * (1 - f))}
             </text>
           {/each}
@@ -390,13 +478,24 @@
             opacity="0.12"
           />
           <path
-            d={dragCurve.map((p, i) => `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.kmh / 250) * plotW).toFixed(1)},${(PAD.t + (1 - p.n / maxN) * plotH).toFixed(1)}`).join(' ')}
+            d={dragCurve
+              .map(
+                (p, i) =>
+                  `${i === 0 ? 'M' : 'L'}${(PAD.l + (p.kmh / 250) * plotW).toFixed(1)},${(PAD.t + (1 - p.n / maxN) * plotH).toFixed(1)}`,
+              )
+              .join(' ')}
             fill="none"
             stroke="var(--brand-accent)"
             stroke-width="2"
           />
           {#each [0, 0.5, 1] as f (f)}
-            <text x={PAD.l + f * plotW} y={H - 8} text-anchor="middle" font-size="9" fill="var(--color-ink-muted)">
+            <text
+              x={PAD.l + f * plotW}
+              y={H - 8}
+              text-anchor="middle"
+              font-size="9"
+              fill="var(--color-ink-muted)"
+            >
               {Math.round(250 * f)}
             </text>
           {/each}
@@ -409,11 +508,10 @@
     {/if}
 
     <p class="text-xs leading-relaxed text-ink-muted">
-      Every figure on this page is <strong class="text-ink-secondary">modelled</strong>,
-      not measured. The formulae and every default constant are published on the
-      methodology page, including where the model is weakest: it knows nothing
-      about gearing, so a car that runs out of gears before it runs out of power
-      will model faster than it really is.
+      Every figure on this page is <strong class="text-ink-secondary">modelled</strong>, not
+      measured. The formulae and every default constant are published on the methodology page,
+      including where the model is weakest: it knows nothing about gearing, so a car that runs out
+      of gears before it runs out of power will model faster than it really is.
     </p>
   </div>
 {/if}

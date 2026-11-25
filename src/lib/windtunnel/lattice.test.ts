@@ -63,8 +63,7 @@ describe('D3Q19 velocity set', () => {
       for (let b = 0; b < 3; b++) {
         for (let c = 0; c < 3; c++) {
           let sum = 0;
-          for (let i = 0; i < Q; i++)
-            sum += W[i]! * C[i * 3 + a]! * C[i * 3 + b]! * C[i * 3 + c]!;
+          for (let i = 0; i < Q; i++) sum += W[i]! * C[i * 3 + a]! * C[i * 3 + b]! * C[i * 3 + c]!;
           close(sum, 0, 1e-15, `moment ${a}${b}${c}`);
         }
       }

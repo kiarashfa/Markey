@@ -158,10 +158,7 @@ export function annualSaving(
  * Deliberately ignores interest, depreciation and maintenance; it is a
  * fuel-only comparison and the UI must say so.
  */
-export function paybackYears(
-  priceDifference: number,
-  annualSavingAmount: number,
-): number | null {
+export function paybackYears(priceDifference: number, annualSavingAmount: number): number | null {
   if (annualSavingAmount <= 0) return null;
   return priceDifference / annualSavingAmount;
 }

@@ -216,13 +216,13 @@
     <div class="rounded-lg border border-dashed border-line bg-surface-1 p-6">
       <h2 class="type-heading text-base">The search index isn't here</h2>
       <p class="mt-2 text-sm text-ink-secondary">
-        Full-text search reads an index built from the finished pages, after the
-        site is built. During local development that index does not exist yet,
-        so there is nothing to search rather than something searching badly.
+        Full-text search reads an index built from the finished pages, after the site is built.
+        During local development that index does not exist yet, so there is nothing to search rather
+        than something searching badly.
       </p>
       <p class="mt-3 text-sm text-ink-secondary">
-        Everything is still reachable without it: the catalog's own filters work
-        on structured data and need no index at all.
+        Everything is still reachable without it: the catalog's own filters work on structured data
+        and need no index at all.
       </p>
     </div>
   {:else if query.trim().length > 0 && query.trim().length < 2}
@@ -235,9 +235,8 @@
         Nothing on the site matches <strong class="text-ink">{query.trim()}</strong>.
       </p>
       <p class="mt-2 text-xs text-ink-muted">
-        The catalog is deliberately small while the model and the sourcing
-        pipeline are proven. A missing car is a gap in our research, not a
-        statement that the car is unimportant.
+        The catalog is deliberately small while the model and the sourcing pipeline are proven. A
+        missing car is a gap in our research, not a statement that the car is unimportant.
       </p>
     </div>
   {:else if results.length > 0}

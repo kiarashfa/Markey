@@ -101,7 +101,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'b-segment',
     label: 'B-segment / Subcompact',
-    basis: 'A modern supermini: small three- or four-cylinder petrol engine, front-wheel drive, around 4 m long.',
+    basis:
+      'A modern supermini: small three- or four-cylinder petrol engine, front-wheel drive, around 4 m long.',
     spec: {
       massKg: 1150,
       powerKw: 74,
@@ -123,7 +124,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'c-segment',
     label: 'C-segment / Compact',
-    basis: 'A modern small family hatchback: turbocharged petrol, front-wheel drive, the volume car of most European markets.',
+    basis:
+      'A modern small family hatchback: turbocharged petrol, front-wheel drive, the volume car of most European markets.',
     spec: {
       massKg: 1350,
       powerKw: 110,
@@ -145,7 +147,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'd-segment',
     label: 'D-segment / Mid-size',
-    basis: 'A large family saloon or estate: longer, heavier and more slippery than a hatchback of the same power.',
+    basis:
+      'A large family saloon or estate: longer, heavier and more slippery than a hatchback of the same power.',
     spec: {
       massKg: 1550,
       powerKw: 140,
@@ -167,7 +170,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'e-segment',
     label: 'E-segment / Full-size',
-    basis: 'An executive saloon: rear- or all-wheel drive, six cylinders or a large four, and enough weight to show what mass costs in acceleration.',
+    basis:
+      'An executive saloon: rear- or all-wheel drive, six cylinders or a large four, and enough weight to show what mass costs in acceleration.',
     spec: {
       massKg: 1800,
       powerKw: 190,
@@ -189,7 +193,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 's-segment',
     label: 'S-segment / Sports car',
-    basis: 'A light rear-drive coupé: modest capacity, high revs, short gearing. The class where the geared ceiling bites well below the aerodynamic one.',
+    basis:
+      'A light rear-drive coupé: modest capacity, high revs, short gearing. The class where the geared ceiling bites well below the aerodynamic one.',
     spec: {
       massKg: 1250,
       powerKw: 165,
@@ -211,7 +216,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'suv-compact',
     label: 'Compact SUV',
-    basis: 'A C-segment platform with a high-riding body: same footprint, more frontal area and a worse drag coefficient, which is the whole aerodynamic story of the class.',
+    basis:
+      'A C-segment platform with a high-riding body: same footprint, more frontal area and a worse drag coefficient, which is the whole aerodynamic story of the class.',
     spec: {
       massKg: 1550,
       powerKw: 110,
@@ -233,7 +239,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'suv-large',
     label: 'Full-size SUV',
-    basis: 'A large seven-seat SUV: two tonnes and a big flat face, so it needs far more power than a saloon for the same cruising speed.',
+    basis:
+      'A large seven-seat SUV: two tonnes and a big flat face, so it needs far more power than a saloon for the same cruising speed.',
     spec: {
       massKg: 2300,
       powerKw: 220,
@@ -255,7 +262,8 @@ export const SEGMENT_PRESETS: readonly SegmentPreset[] = [
   {
     id: 'c-segment-bev',
     label: 'Compact electric',
-    basis: 'A battery-electric hatchback: heavier than the petrol car it replaces, geared with a single ratio, and far more of its rated power available from rest.',
+    basis:
+      'A battery-electric hatchback: heavier than the petrol car it replaces, geared with a single ratio, and far more of its rated power available from rest.',
     spec: {
       massKg: 1750,
       powerKw: 150,

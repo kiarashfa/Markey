@@ -71,7 +71,9 @@ export async function get(url, { accept, retries = 3, timeoutMs = 60000 } = {}) 
     // 429 and 5xx are worth waiting out; everything else is a real answer.
     if ((response.status === 429 || response.status >= 500) && attempt < retries) {
       const retryAfter = Number(response.headers.get('retry-after'));
-      await sleep(Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : 3000 * (attempt + 1));
+      await sleep(
+        Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : 3000 * (attempt + 1),
+      );
       continue;
     }
     if (!response.ok) throw new Error(`GET ${url} → HTTP ${response.status}`);

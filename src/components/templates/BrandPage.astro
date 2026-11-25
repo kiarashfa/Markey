@@ -58,7 +58,10 @@ const models = cars
  * two, most of them disabled — a control that is mostly unusable reads as
  * broken rather than as complete.
  */
-const usedTerms = (field: 'bodyStyles' | 'eras', vocab: { terms: { id: string; label: string }[] }) => {
+const usedTerms = (
+  field: 'bodyStyles' | 'eras',
+  vocab: { terms: { id: string; label: string }[] },
+) => {
   const used = new Set(entries.flatMap((car) => car[field]));
   return vocab.terms.filter((term) => used.has(term.id)).map(({ id, label }) => ({ id, label }));
 };
@@ -107,53 +110,49 @@ const stats = [
       {data.defunct && <FactRow label="Dissolved" values={[String(data.defunct)]} />}
       {parent && <FactRow label="Parent company" values={[parent.data.name]} />}
       {owned.length > 0 && <FactRow label="Owns" values={owned.map((b) => b.data.name)} />}
-      {
-        data.website && (
-          <FactRow label="Website" values={[data.website]}>
-            <a
-              class="underline decoration-line underline-offset-2 hover:text-ink"
-              href={data.website}
-              rel="nofollow noopener"
-              target="_blank"
-            >
-              {new URL(data.website).hostname}
-            </a>
-          </FactRow>
-        )
-      }
+      {data.website && (
+        <FactRow label="Website" values={[data.website]}>
+          <a
+            class="underline decoration-line underline-offset-2 hover:text-ink"
+            href={data.website}
+            rel="nofollow noopener"
+            target="_blank"
+          >
+            {new URL(data.website).hostname}
+          </a>
+        </FactRow>
+      )}
     </Section>
 
-    {
-      models.length > 0 && (
-        <Section
-          title={`Nameplates (${models.length})`}
-          lede="Computed from every entry that names this brand, never a hand-maintained list. Each nameplate is a hub over its own generations."
-        >
-          {/*
+    {models.length > 0 && (
+      <Section
+        title={`Nameplates (${models.length})`}
+        lede="Computed from every entry that names this brand, never a hand-maintained list. Each nameplate is a hub over its own generations."
+      >
+        {/*
             Nameplates stay a plain row of links rather than a table: a hub
             spans decades and several body styles, so it has no power, no
             0–100 and no weight — every column the table exists to sort on
             would be empty. The generations underneath them are where the
             specifications live, and that is what the table below shows.
           */}
-          <ul class="flex flex-wrap gap-2 py-5">
-            {models.map((car) => (
-              <li>
-                <a
-                  href={carHref(car.id)}
-                  class="pressable inline-flex items-baseline gap-2 rounded-full border border-line bg-surface-1 px-3.5 py-1.5 text-sm transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
-                >
-                  <span class="font-medium">{car.data.name}</span>
-                  <span class="type-data text-xs tabular-nums text-ink-muted">
-                    {formatYears(car.data.productionYears)}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      )
-    }
+        <ul class="flex flex-wrap gap-2 py-5">
+          {models.map((car) => (
+            <li>
+              <a
+                href={carHref(car.id)}
+                class="pressable inline-flex items-baseline gap-2 rounded-full border border-line bg-surface-1 px-3.5 py-1.5 text-sm transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
+              >
+                <span class="font-medium">{car.data.name}</span>
+                <span class="type-data text-xs tabular-nums text-ink-muted">
+                  {formatYears(car.data.productionYears)}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )}
 
     <Section
       title={`Cars (${entries.length})`}
@@ -216,16 +215,15 @@ const stats = [
           >
             {data.logo.credit.title ?? data.logo.alt}
           </a>
-          {data.logo.credit.author && <> &middot; {data.logo.credit.author}</>}. {data.logo.credit.licenseNote}
+          {data.logo.credit.author && <> &middot; {data.logo.credit.author}</>}.{' '}
+          {data.logo.credit.licenseNote}
         </p>
 
-        {
-          data.accentColorNote && (
-            <p class="text-xs leading-relaxed text-ink-muted">
-              <span class="text-ink-secondary">Accent colour:</span> {data.accentColorNote}
-            </p>
-          )
-        }
+        {data.accentColorNote && (
+          <p class="text-xs leading-relaxed text-ink-muted">
+            <span class="text-ink-secondary">Accent colour:</span> {data.accentColorNote}
+          </p>
+        )}
       </div>
     </Section>
     <References references={references} />

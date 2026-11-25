@@ -82,9 +82,7 @@ const searchIcon =
 const isCurrent = (url: string) => url !== href() && current.startsWith(url);
 ---
 
-<header
-  class="material sticky top-0 z-50 border-b border-line bg-surface-0/75 backdrop-blur-xl backdrop-saturate-150"
->
+<header class="material sticky top-0 z-50 border-b border-line bg-surface-0/75 backdrop-blur-xl backdrop-saturate-150">
   <a
     href="#main"
     class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-surface-2 focus:px-3 focus:py-2 focus:text-sm"
@@ -104,37 +102,37 @@ const isCurrent = (url: string) => url !== href() && current.startsWith(url);
       data-hs-fade
     >
       <ul class="flex items-center gap-x-5 overflow-x-auto text-sm [scrollbar-width:none]">
-        {
-          browse.map((item) => (
-            <li>
-              <a
-                href={item.url}
-                aria-current={isCurrent(item.url) ? 'page' : undefined}
-                class="group block whitespace-nowrap py-1 text-ink-secondary transition-colors duration-150 hover:text-ink aria-[current=page]:text-ink"
-              >
-                <span class="border-b border-transparent pb-[3px] transition-colors duration-150 group-hover:border-[var(--brand-accent)] group-aria-[current=page]:border-[var(--brand-accent)]">{item.label}</span>
-              </a>
-            </li>
-          ))
-        }
+        {browse.map((item) => (
+          <li>
+            <a
+              href={item.url}
+              aria-current={isCurrent(item.url) ? 'page' : undefined}
+              class="group block whitespace-nowrap py-1 text-ink-secondary transition-colors duration-150 hover:text-ink aria-[current=page]:text-ink"
+            >
+              <span class="border-b border-transparent pb-[3px] transition-colors duration-150 group-hover:border-[var(--brand-accent)] group-aria-[current=page]:border-[var(--brand-accent)]">
+                {item.label}
+              </span>
+            </a>
+          </li>
+        ))}
 
         {/* A hairline, not a gap: the two groups are different in kind, and a
             wider gap alone reads as an accident of spacing. */}
         <li aria-hidden="true" class="h-4 w-px shrink-0 bg-line"></li>
 
-        {
-          tools.map((item) => (
-            <li>
-              <a
-                href={item.url}
-                aria-current={isCurrent(item.url) ? 'page' : undefined}
-                class="group block whitespace-nowrap py-1 text-ink-secondary transition-colors duration-150 hover:text-ink aria-[current=page]:text-ink"
-              >
-                <span class="border-b border-transparent pb-[3px] transition-colors duration-150 group-hover:border-[var(--brand-accent)] group-aria-[current=page]:border-[var(--brand-accent)]">{item.label}</span>
-              </a>
-            </li>
-          ))
-        }
+        {tools.map((item) => (
+          <li>
+            <a
+              href={item.url}
+              aria-current={isCurrent(item.url) ? 'page' : undefined}
+              class="group block whitespace-nowrap py-1 text-ink-secondary transition-colors duration-150 hover:text-ink aria-[current=page]:text-ink"
+            >
+              <span class="border-b border-transparent pb-[3px] transition-colors duration-150 group-hover:border-[var(--brand-accent)] group-aria-[current=page]:border-[var(--brand-accent)]">
+                {item.label}
+              </span>
+            </a>
+          </li>
+        ))}
       </ul>
     </nav>
 
@@ -153,10 +151,28 @@ const isCurrent = (url: string) => url !== href() && current.startsWith(url);
         data-hs-kinds={JSON.stringify(kinds)}
       >
         <div class="hs-field" data-hs-field>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" set:html={searchIcon} />
-          <input type="search" placeholder="Search cars, brands, concepts" aria-label="Search Markey" autocomplete="off" />
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+            set:html={searchIcon}
+          />
+          <input
+            type="search"
+            placeholder="Search cars, brands, concepts"
+            aria-label="Search Markey"
+            autocomplete="off"
+          />
           <button class="hs-close" type="button" data-hs-close aria-label="Close search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
               <path d="M7 7l10 10M17 7 7 17" stroke-linecap="round"></path>
             </svg>
           </button>
@@ -170,11 +186,21 @@ const isCurrent = (url: string) => url !== href() && current.startsWith(url);
           aria-controls="site-search"
           title="Search (press /)"
         >
-          <svg viewBox="0 0 24 24" class="size-[15px]" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" set:html={searchIcon} />
+          <svg
+            viewBox="0 0 24 24"
+            class="size-[15px]"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+            set:html={searchIcon}
+          />
         </button>
         <div class="hs-panel" id="site-search" data-hs-panel>
           <div class="hs-results" data-hs-results aria-live="polite">
-            <p class="hs-status">Cars, brands, concepts and the methodology behind the modelled figures.</p>
+            <p class="hs-status">
+              Cars, brands, concepts and the methodology behind the modelled figures.
+            </p>
           </div>
         </div>
       </div>
@@ -184,7 +210,14 @@ const isCurrent = (url: string) => url !== href() && current.startsWith(url);
         class="pressable inline-flex size-8 items-center justify-center rounded-full border border-line-strong text-ink-secondary transition-colors duration-150 hover:bg-surface-2 hover:text-ink"
         aria-label="About Markey"
       >
-        <svg viewBox="0 0 24 24" class="size-[15px]" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <svg
+          viewBox="0 0 24 24"
+          class="size-[15px]"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
           <circle cx="12" cy="12" r="9"></circle>
           <path d="M12 11.2v5.1"></path>
           <path d="M12 7.9h.01" stroke-linecap="round"></path>

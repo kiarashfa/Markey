@@ -28,30 +28,38 @@ const brandsById = new Map(brands.map((b) => [b.id, b]));
  * because a spotlight without one is a headline over empty space. Spread by
  * brand, so a day's five are not three of one maker.
  */
-const candidates = cars.filter((car) => car.data.spotlight && car.data.hero).map((car) => {
-  const brand = brandsById.get(car.data.brandRef)!;
-  const stats: { label: string; value: string }[] = [
-    { label: 'Produced', value: formatYears(car.data.productionYears) },
-  ];
-  if (car.data.generationCode) stats.push({ label: 'Code', value: car.data.generationCode });
-  if (car.data.designer) stats.push({ label: 'Designer', value: car.data.designer });
+const candidates = cars
+  .filter((car) => car.data.spotlight && car.data.hero)
+  .map((car) => {
+    const brand = brandsById.get(car.data.brandRef)!;
+    const stats: { label: string; value: string }[] = [
+      { label: 'Produced', value: formatYears(car.data.productionYears) },
+    ];
+    if (car.data.generationCode) stats.push({ label: 'Code', value: car.data.generationCode });
+    if (car.data.designer) stats.push({ label: 'Designer', value: car.data.designer });
 
-  return {
-    id: car.id,
-    name: car.data.name,
-    kicker: brand.data.name,
-    url: carHref(car.id),
-    brandName: brand.data.name,
-    accentColor: brand.data.accentColor,
-    logoSrc: imageSrc(brand.data.logo.src),
-    logoAlt: brand.data.logo.alt,
-    heroSrc: car.data.hero ? imageSrc(car.data.hero.src) : undefined,
-    heroSrcset: car.data.hero ? srcsetFor(imageSrc(car.data.hero.src), car.data.hero.width) : undefined,
-    heroAlt: car.data.hero?.alt,
-    stats,
-  };
+    return {
+      id: car.id,
+      name: car.data.name,
+      kicker: brand.data.name,
+      url: carHref(car.id),
+      brandName: brand.data.name,
+      accentColor: brand.data.accentColor,
+      logoSrc: imageSrc(brand.data.logo.src),
+      logoAlt: brand.data.logo.alt,
+      heroSrc: car.data.hero ? imageSrc(car.data.hero.src) : undefined,
+      heroSrcset: car.data.hero
+        ? srcsetFor(imageSrc(car.data.hero.src), car.data.hero.width)
+        : undefined,
+      heroAlt: car.data.hero?.alt,
+      stats,
+    };
+  });
+const spotlight = featured(candidates, {
+  count: 5,
+  id: (car) => car.id,
+  group: (car) => car.brandName,
 });
-const spotlight = featured(candidates, { count: 5, id: (car) => car.id, group: (car) => car.brandName });
 
 /** Browse entry points, each showing how much is actually behind it. */
 const browseAxes = AXES.map((axis) => ({
@@ -83,34 +91,30 @@ const nameplates = cars.filter((c) => c.data.kind === 'model').length;
     you swipe and a document's h1 should not. The page still needs one heading
     that names it, so it lives here.
   */}
-  {
-    spotlight.count > 0 && (
-      <>
-        <h1 class="sr-only">Markey, an encyclopedia of production cars</h1>
-        <div {...featuredAttributes(spotlight)}>
-          <SpotlightCarousel
-            client:load
-            pool={spotlight.pool}
-            count={spotlight.count}
-            start={spotlight.start}
-          />
-          <script is:inline set:html={FEATURED_SCRIPT} />
-        </div>
-      </>
-    )
-  }
+  {spotlight.count > 0 && (
+    <>
+      <h1 class="sr-only">Markey, an encyclopedia of production cars</h1>
+      <div {...featuredAttributes(spotlight)}>
+        <SpotlightCarousel
+          client:load
+          pool={spotlight.pool}
+          count={spotlight.count}
+          start={spotlight.start}
+        />
+        <script is:inline set:html={FEATURED_SCRIPT} />
+      </div>
+    </>
+  )}
 
   <div class="mx-auto w-full max-w-(--layout-max) px-(--layout-gutter) py-10 sm:py-14">
-    {
-      spotlight.count === 0 && (
-        <header class="mb-10">
-          <h1 class="type-display text-[clamp(2rem,7vw,3.5rem)]">Markey</h1>
-          <p class="type-body mt-4 text-lg text-ink-secondary">
-            A free encyclopedia of production cars.
-          </p>
-        </header>
-      )
-    }
+    {spotlight.count === 0 && (
+      <header class="mb-10">
+        <h1 class="type-display text-[clamp(2rem,7vw,3.5rem)]">Markey</h1>
+        <p class="type-body mt-4 text-lg text-ink-secondary">
+          A free encyclopedia of production cars.
+        </p>
+      </header>
+    )}
 
     <section>
       <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-line pb-3">
@@ -120,31 +124,34 @@ const nameplates = cars.filter((c) => c.data.kind === 'model').length;
         </a>
       </div>
       <p class="type-body mt-4 text-sm text-ink-secondary">
-        {catalogue.length} generations and halo trims across {nameplates} nameplates and {brands.length} brands,
-        every figure carrying its source. Filter and sort them by brand, body style, powertrain, era
-        and more.
+        {catalogue.length} generations and halo trims across {nameplates} nameplates and{' '}
+        {brands.length} brands, every figure carrying its source. Filter and sort them by brand,
+        body style, powertrain, era and more.
       </p>
 
-      {
-        topBrands.length > 0 && (
-          <ul class="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-            {topBrands.map(({ brand, count }) => (
-              <li>
-                <a
-                  href={brandHref(brand.id)}
-                  class="pressable flex items-center gap-3 rounded-lg border border-line bg-surface-1 p-3 transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
-                >
-                  <span class="inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line bg-white p-1">
-                    <img src={imageSrc(brand.data.logo.src)} alt="" class="size-full object-contain" loading="lazy" />
-                  </span>
-                  <span class="min-w-0 flex-1 truncate text-sm font-medium">{brand.data.name}</span>
-                  <span class="text-xs tabular-nums text-ink-muted">{count}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        )
-      }
+      {topBrands.length > 0 && (
+        <ul class="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+          {topBrands.map(({ brand, count }) => (
+            <li>
+              <a
+                href={brandHref(brand.id)}
+                class="pressable flex items-center gap-3 rounded-lg border border-line bg-surface-1 p-3 transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
+              >
+                <span class="inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line bg-white p-1">
+                  <img
+                    src={imageSrc(brand.data.logo.src)}
+                    alt=""
+                    class="size-full object-contain"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="min-w-0 flex-1 truncate text-sm font-medium">{brand.data.name}</span>
+                <span class="text-xs tabular-nums text-ink-muted">{count}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
 
       <div class="mt-6 flex flex-wrap gap-3">
         <a
@@ -171,30 +178,30 @@ const nameplates = cars.filter((c) => c.data.kind === 'model').length;
         reclassified. Two of them, origin and era, are never tagged by hand at all.
       </p>
 
-      {
-        browseAxes.length > 0 ? (
-          <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {browseAxes.map((axis) => (
-              <li>
-                <a
-                  href={taxonomyHref(axis.axis)}
-                  class="pressable flex h-full flex-col rounded-lg border border-line bg-surface-1 p-4 transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
-                >
-                  <span class="flex items-baseline justify-between gap-2">
-                    <span class="type-heading text-base">{axis.title}</span>
-                    <span class="text-xs text-ink-muted tabular-nums">{axis.count}</span>
-                  </span>
-                  <span class="mt-1.5 text-xs leading-relaxed text-ink-muted">{axis.description}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="mt-5 text-sm text-ink-muted">
-            Browse axes appear as soon as there are tagged entries behind them.
-          </p>
-        )
-      }
+      {browseAxes.length > 0 ? (
+        <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {browseAxes.map((axis) => (
+            <li>
+              <a
+                href={taxonomyHref(axis.axis)}
+                class="pressable flex h-full flex-col rounded-lg border border-line bg-surface-1 p-4 transition-colors duration-150 hover:border-line-strong hover:bg-surface-2"
+              >
+                <span class="flex items-baseline justify-between gap-2">
+                  <span class="type-heading text-base">{axis.title}</span>
+                  <span class="text-xs text-ink-muted tabular-nums">{axis.count}</span>
+                </span>
+                <span class="mt-1.5 text-xs leading-relaxed text-ink-muted">
+                  {axis.description}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="mt-5 text-sm text-ink-muted">
+          Browse axes appear as soon as there are tagged entries behind them.
+        </p>
+      )}
     </section>
   </div>
 </BaseLayout>

@@ -32,8 +32,10 @@ describe('the registry', () => {
       for (const style of m.bodyStyles) {
         // The first model declaring a style wins, so only assert it is *a*
         // model that declares it — which is the actual guarantee.
-        assert.ok(pickModel([style]).bodyStyles.includes(style.toLowerCase()) ||
-                  pickModel([style]).bodyStyles.includes(style));
+        assert.ok(
+          pickModel([style]).bodyStyles.includes(style.toLowerCase()) ||
+            pickModel([style]).bodyStyles.includes(style),
+        );
       }
     }
   });

@@ -41,29 +41,32 @@ const structured = breadcrumbJsonLd(
 );
 ---
 
-{structured && <script type="application/ld+json" is:inline set:html={serialiseJsonLd(structured)} />}
+{structured && (
+  <script type="application/ld+json" is:inline set:html={serialiseJsonLd(structured)} />
+)}
 
 <nav aria-label="Breadcrumb" class="min-w-0">
   <ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm text-ink-secondary">
-    {
-      crumbs.map((crumb, i) => (
-        <li class="flex min-w-0 items-center gap-1.5">
-          {i > 0 && (
-            <span aria-hidden="true" class="text-ink-muted">
-              /
-            </span>
-          )}
-          {crumb.url && i < crumbs.length - 1 ? (
-            <a class="truncate hover:text-ink hover:underline" href={crumb.url}>
-              {crumb.label}
-            </a>
-          ) : (
-            <span class="truncate text-ink" aria-current={i === crumbs.length - 1 ? 'page' : undefined}>
-              {crumb.label}
-            </span>
-          )}
-        </li>
-      ))
-    }
+    {crumbs.map((crumb, i) => (
+      <li class="flex min-w-0 items-center gap-1.5">
+        {i > 0 && (
+          <span aria-hidden="true" class="text-ink-muted">
+            /
+          </span>
+        )}
+        {crumb.url && i < crumbs.length - 1 ? (
+          <a class="truncate hover:text-ink hover:underline" href={crumb.url}>
+            {crumb.label}
+          </a>
+        ) : (
+          <span
+            class="truncate text-ink"
+            aria-current={i === crumbs.length - 1 ? 'page' : undefined}
+          >
+            {crumb.label}
+          </span>
+        )}
+      </li>
+    ))}
   </ol>
 </nav>

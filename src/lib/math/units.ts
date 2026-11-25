@@ -139,12 +139,12 @@ export function l100kmToMpgImp(l100km: number): number | null {
 
 export function mpgUsToL100km(mpg: number): number | null {
   if (mpg <= 0) return null;
-  return (100 / KM_PER_MILE) / (mpg / LITRES_PER_US_GALLON);
+  return 100 / KM_PER_MILE / (mpg / LITRES_PER_US_GALLON);
 }
 
 export function mpgImpToL100km(mpg: number): number | null {
   if (mpg <= 0) return null;
-  return (100 / KM_PER_MILE) / (mpg / LITRES_PER_IMP_GALLON);
+  return 100 / KM_PER_MILE / (mpg / LITRES_PER_IMP_GALLON);
 }
 
 /** kWh/100 km to miles per kWh — the way EV efficiency is quoted in the US. */

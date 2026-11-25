@@ -1,13 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import {
-  clampWithRubberband,
-  project,
-  rubberband,
-  snapTarget,
-  velocityFrom,
-} from './gesture.ts';
+import { clampWithRubberband, project, rubberband, snapTarget, velocityFrom } from './gesture.ts';
 
 const SLIDE = 1265; // the width measured in the real layout at 1280px viewport
 
@@ -123,6 +117,12 @@ describe('velocityFrom', () => {
   });
 
   it('returns zero rather than Infinity when samples share a timestamp', () => {
-    assert.equal(velocityFrom([{ x: 0, t: 5 }, { x: 100, t: 5 }]), 0);
+    assert.equal(
+      velocityFrom([
+        { x: 0, t: 5 },
+        { x: 100, t: 5 },
+      ]),
+      0,
+    );
   });
 });

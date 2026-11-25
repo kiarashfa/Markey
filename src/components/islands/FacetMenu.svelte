@@ -82,7 +82,8 @@
   >
     <span class="truncate">{label}</span>
     {#if selected.length > 0}
-      <span class="rounded-full bg-[var(--brand-accent)] px-1.5 text-[11px] leading-[1.4] text-white tabular-nums"
+      <span
+        class="rounded-full bg-[var(--brand-accent)] px-1.5 text-[11px] leading-[1.4] text-white tabular-nums"
         >{selected.length}</span
       >
     {/if}
@@ -120,7 +121,9 @@
                 class="size-3.5 shrink-0 accent-[var(--brand-accent)]"
               />
               <span class="min-w-0 flex-1">{term.label}</span>
-              {#if n !== undefined}<span class="shrink-0 text-xs tabular-nums text-ink-muted">{n}</span>{/if}
+              {#if n !== undefined}<span class="shrink-0 text-xs tabular-nums text-ink-muted"
+                  >{n}</span
+                >{/if}
             </label>
           </li>
         {:else}

@@ -8,12 +8,7 @@ import {
   fuelCost,
   paybackYears,
 } from './fuelCost.ts';
-import {
-  anchorDeviation,
-  depreciate,
-  depreciationCurve,
-  mileageFactor,
-} from './depreciation.ts';
+import { anchorDeviation, depreciate, depreciationCurve, mileageFactor } from './depreciation.ts';
 import { RISK_DISCLAIMER, riskIndex } from './riskIndex.ts';
 import { isScoreDisplayable, markeyScore, SCORE_WEIGHTS } from './score.ts';
 import {
@@ -370,7 +365,10 @@ describe('matchmaker', () => {
 
   it('filters on a body style', () => {
     const result = filterCandidates(cars, { bodyStyles: ['hatchback'] });
-    assert.deepEqual(result.map((c) => c.id), ['a']);
+    assert.deepEqual(
+      result.map((c) => c.id),
+      ['a'],
+    );
   });
 
   it('treats an empty constraint as no constraint', () => {

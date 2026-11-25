@@ -45,22 +45,23 @@ const ways = [
       class="mt-10 flex w-full flex-wrap justify-center gap-x-7 gap-y-2.5 border-t border-line pt-8"
       aria-label="Ways out"
     >
-      {
-        ways.map((w) => (
-          <a
-            href={w.url}
-            class="type-title border-b border-transparent pb-[3px] text-lg text-ink transition-colors hover:border-[var(--brand-accent)]"
-          >
-            {w.label}
-          </a>
-        ))
-      }
+      {ways.map((w) => (
+        <a
+          href={w.url}
+          class="type-title border-b border-transparent pb-[3px] text-lg text-ink transition-colors hover:border-[var(--brand-accent)]"
+        >
+          {w.label}
+        </a>
+      ))}
     </nav>
 
     <p class="mt-7 max-w-[38rem] text-sm leading-relaxed text-ink-muted">
-      Or <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('search')}>search</a>:
-      it finds alternative names and spellings as well as model titles, which is very likely
-      what brought you here.
+      Or{' '}
+      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('search')}>
+        search
+      </a>
+      : it finds alternative names and spellings as well as model titles, which is very likely what
+      brought you here.
     </p>
   </div>
 </BaseLayout>

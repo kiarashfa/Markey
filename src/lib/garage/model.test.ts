@@ -25,7 +25,10 @@ import {
 /** A garage with every private field populated, for the leak tests. */
 function garageWithOwnership(): Garage {
   let garage = emptyGarage(10);
-  const a = park(garage, 'bmw-6-series-e24', { nickname: 'The shark', now: '2026-01-01T00:00:00Z' });
+  const a = park(garage, 'bmw-6-series-e24', {
+    nickname: 'The shark',
+    now: '2026-01-01T00:00:00Z',
+  });
   assert.ok(a.ok);
   garage = a.garage;
   const b = park(garage, 'porsche-911-993', { now: '2026-01-02T00:00:00Z' });
@@ -39,7 +42,13 @@ function garageWithOwnership(): Garage {
     currentMileage: 143000,
     plate: 'SECRET-PLATE-123',
     serviceLog: [
-      { date: '2025-03-11', mileage: 138000, type: 'Cambelt', cost: 940, notes: 'Indie specialist' },
+      {
+        date: '2025-03-11',
+        mileage: 138000,
+        type: 'Cambelt',
+        cost: 940,
+        notes: 'Indie specialist',
+      },
     ],
     valueAnchors: [{ date: '2026-01-01', value: 31000 }],
   });

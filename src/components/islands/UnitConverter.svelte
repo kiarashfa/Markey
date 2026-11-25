@@ -51,8 +51,16 @@
     switch (quantity) {
       case 'power':
         return [
-          { label: 'Metric horsepower', value: `${fmt(kwToPs(value))} PS`, note: 'The DIN/PS figure most European and Japanese specs quote.' },
-          { label: 'Mechanical horsepower', value: `${fmt(kwToBhp(value))} bhp`, note: 'The SAE figure. 1.4% smaller than PS for the same kW.' },
+          {
+            label: 'Metric horsepower',
+            value: `${fmt(kwToPs(value))} PS`,
+            note: 'The DIN/PS figure most European and Japanese specs quote.',
+          },
+          {
+            label: 'Mechanical horsepower',
+            value: `${fmt(kwToBhp(value))} bhp`,
+            note: 'The SAE figure. 1.4% smaller than PS for the same kW.',
+          },
         ];
       case 'torque':
         return [{ label: 'Pound-feet', value: `${fmt(nmToLbFt(value))} lb⋅ft` }];

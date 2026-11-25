@@ -20,7 +20,11 @@ export default {
   icon: 'public/icon-512.png',
   bodyFont: 'Barlow',
   fonts: [
-    { family: 'BarlowSC', file: 'scripts/brand/fonts/barlow-semi-condensed-700-normal.woff', weight: 700 },
+    {
+      family: 'BarlowSC',
+      file: 'scripts/brand/fonts/barlow-semi-condensed-700-normal.woff',
+      weight: 700,
+    },
     { family: 'Barlow', file: 'scripts/brand/fonts/barlow-500-normal.woff', weight: 500 },
   ],
   output: 'public/og-image.jpg',

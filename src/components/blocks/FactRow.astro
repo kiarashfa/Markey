@@ -29,30 +29,26 @@ const list = (values ?? []).filter(Boolean);
 const hasSlotContent = Astro.slots.has('default');
 ---
 
-<div
-  class="type-data grid grid-cols-[minmax(6.5rem,8.5rem)_minmax(0,1fr)] gap-x-4 gap-y-1 border-b border-line py-2.5 last:border-b-0 sm:grid-cols-[14rem_minmax(0,1fr)]"
->
+<div class="type-data grid grid-cols-[minmax(6.5rem,8.5rem)_minmax(0,1fr)] gap-x-4 gap-y-1 border-b border-line py-2.5 last:border-b-0 sm:grid-cols-[14rem_minmax(0,1fr)]">
   <dt class="text-sm text-ink-secondary">{label}</dt>
   {/* `break-words` is load-bearing, not decoration: an unbroken value like a
       URL or a plant name pushes the whole page into horizontal scroll on a
       narrow viewport otherwise. */}
   <dd class="min-w-0 text-sm break-words">
-    {
-      hasSlotContent ? (
-        <span class="font-medium">
-          <slot />
-        </span>
-      ) : list.length === 0 ? (
-        <span class="text-ink-muted italic">Not yet available</span>
-      ) : list.length === 1 ? (
-        <span class="font-medium">{list[0]}</span>
-      ) : (
-        <ul class="flex flex-col gap-0.5 font-medium">
-          {list.map((v) => (
-            <li>{v}</li>
-          ))}
-        </ul>
-      )
-    }
+    {hasSlotContent ? (
+      <span class="font-medium">
+        <slot />
+      </span>
+    ) : list.length === 0 ? (
+      <span class="text-ink-muted italic">Not yet available</span>
+    ) : list.length === 1 ? (
+      <span class="font-medium">{list[0]}</span>
+    ) : (
+      <ul class="flex flex-col gap-0.5 font-medium">
+        {list.map((v) => (
+          <li>{v}</li>
+        ))}
+      </ul>
+    )}
   </dd>
 </div>

@@ -126,7 +126,5 @@ export function erasForRange(
 ): string[] {
   const last = end ?? now;
   if (last < start) return [];
-  return eras.terms
-    .filter((era) => era.start <= last && era.end >= start)
-    .map((era) => era.id);
+  return eras.terms.filter((era) => era.start <= last && era.end >= start).map((era) => era.id);
 }

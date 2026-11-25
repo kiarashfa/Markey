@@ -93,10 +93,7 @@ describe('citation number formatting', () => {
 
 describe('citing prose', () => {
   it('numbers citations in the order they appear', () => {
-    const tree = el(
-      'div',
-      el('p', text('First [@alpha] then [@beta] then [@alpha] again.')),
-    );
+    const tree = el('div', el('p', text('First [@alpha] then [@beta] then [@alpha] again.')));
     const cited = citeTree(tree);
     assert.deepEqual(markers(tree), ['[1]', '[2]', '[1]']);
     assert.deepEqual(cited, [

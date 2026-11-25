@@ -34,7 +34,9 @@ function latticeGlsl(): string {
   const weights: string[] = [];
   const opposites: string[] = [];
   for (let i = 0; i < Q; i++) {
-    dirs.push(`  vec3(${C[i * 3]!.toFixed(1)}, ${C[i * 3 + 1]!.toFixed(1)}, ${C[i * 3 + 2]!.toFixed(1)})`);
+    dirs.push(
+      `  vec3(${C[i * 3]!.toFixed(1)}, ${C[i * 3 + 1]!.toFixed(1)}, ${C[i * 3 + 2]!.toFixed(1)})`,
+    );
     weights.push(`  ${W[i]!.toPrecision(17)}`);
     opposites.push(`  ${opp(i)}`);
   }

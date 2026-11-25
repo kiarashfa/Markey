@@ -11,7 +11,8 @@ import BaseLayout from '../../components/ui/BaseLayout.astro';
 import { assetHref, href } from '../../lib/content/href.ts';
 import { bodyStyles, drivetrains, powertrains } from '../../schemas/taxonomy.ts';
 
-const terms = (list: { id: string; label: string }[]) => list.map((t) => ({ id: t.id, label: t.label }));
+const terms = (list: { id: string; label: string }[]) =>
+  list.map((t) => ({ id: t.id, label: t.label }));
 ---
 
 <BaseLayout
@@ -22,10 +23,16 @@ const terms = (list: { id: string; label: string }[]) => list.map((t) => ({ id: 
   <header>
     <h1 class="type-title text-[clamp(1.75rem,5vw,2.5rem)]">Guided Browse</h1>
     <p class="type-body mt-3 text-ink-secondary">
-      A few questions, ending in a list of the cars that meet all of them.
-      Nothing here is ranked or scored: every result satisfies what you asked
-      for equally. If you want them put in an order, use{' '}
-      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('tools', 'matchmaker')}>Matchmaker</a>.
+      A few questions, ending in a list of the cars that meet all of them. Nothing here is ranked or
+      scored: every result satisfies what you asked for equally. If you want them put in an order,
+      use{' '}
+      <a
+        class="underline decoration-line underline-offset-4 hover:text-ink"
+        href={href('tools', 'matchmaker')}
+      >
+        Matchmaker
+      </a>
+      .
     </p>
   </header>
 

@@ -52,7 +52,11 @@ export const FOCAL = 1.9;
 export const NEAR = 0.05;
 export const FAR = 160;
 
-const sub = (a: Vec3Like, b: Vec3Like): [number, number, number] => [a.x - b.x, a.y - b.y, a.z - b.z];
+const sub = (a: Vec3Like, b: Vec3Like): [number, number, number] => [
+  a.x - b.x,
+  a.y - b.y,
+  a.z - b.z,
+];
 
 const norm = (v: [number, number, number]): [number, number, number] => {
   const l = Math.hypot(v[0], v[1], v[2]) || 1;
@@ -99,10 +103,22 @@ export function cameraView(eye: Vec3Like, target: Vec3Like, aspect: number): Cam
   // Column-major, as GL wants it. Column j holds the coefficients of world axis
   // j; the fourth column carries the translation.
   const m = new Float32Array([
-    sx * right[0], sy * up[0], depthA * fwd[0], fwd[0],
-    sx * right[1], sy * up[1], depthA * fwd[1], fwd[1],
-    sx * right[2], sy * up[2], depthA * fwd[2], fwd[2],
-    sx * tx,       sy * ty,    depthA * tz + depthB, tz,
+    sx * right[0],
+    sy * up[0],
+    depthA * fwd[0],
+    fwd[0],
+    sx * right[1],
+    sy * up[1],
+    depthA * fwd[1],
+    fwd[1],
+    sx * right[2],
+    sy * up[2],
+    depthA * fwd[2],
+    fwd[2],
+    sx * tx,
+    sy * ty,
+    depthA * tz + depthB,
+    tz,
   ]);
 
   return { right, up, fwd, viewProj: m, depthA, depthB };

@@ -34,7 +34,8 @@ const tag = (xml, name) => {
   const m = new RegExp(`<${name}>([\\s\\S]*?)</${name}>`).exec(xml);
   return m ? m[1] : null;
 };
-const tags = (xml, name) => [...xml.matchAll(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`, 'g'))].map((m) => m[1]);
+const tags = (xml, name) =>
+  [...xml.matchAll(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`, 'g'))].map((m) => m[1]);
 
 async function cmdEpa(year, make, ...modelParts) {
   const model = modelParts.join(' ');
@@ -57,12 +58,28 @@ async function cmdEpa(year, make, ...modelParts) {
     const lv = num('lv4') || num('hlv');
     console.log(`\n# ${year} ${make} ${model} — ${texts[i]} (vehicle ${id})`);
     console.log(`  url            ${EPA}/${id}`);
-    if (comb) console.log(`  fuelEconomy    ${round(MPG_L100 / comb)} L/100km   (EPA combined ${comb} mpg US ÷ 235.214583)`);
-    if (combE) console.log(`  electricCons   ${round(combE / MPH_KM)} kWh/100km (EPA ${combE} kWh/100mi ÷ 1.609344, measured at the wall)`);
-    if (num('range')) console.log(`  electricRange  ${Math.round(num('range') * MPH_KM)} km        (EPA ${num('range')} mi × 1.609344)`);
-    if (co2) console.log(`  co2            ${round(co2 / MPH_KM, 1)} g/km      (EPA ${round(co2, 1)} g/mi ÷ 1.609344, US cycle)`);
-    if (lv) console.log(`  bootVolume     ${Math.round(lv * CUFT_L)} L         (EPA ${lv} cu ft × 28.3168; US method ≠ VDA)`);
-    if (tag(xml, 'evMotor')) console.log(`  power          ${tag(xml, 'evMotor')}  ← the only public figure for most EVs`);
+    if (comb)
+      console.log(
+        `  fuelEconomy    ${round(MPG_L100 / comb)} L/100km   (EPA combined ${comb} mpg US ÷ 235.214583)`,
+      );
+    if (combE)
+      console.log(
+        `  electricCons   ${round(combE / MPH_KM)} kWh/100km (EPA ${combE} kWh/100mi ÷ 1.609344, measured at the wall)`,
+      );
+    if (num('range'))
+      console.log(
+        `  electricRange  ${Math.round(num('range') * MPH_KM)} km        (EPA ${num('range')} mi × 1.609344)`,
+      );
+    if (co2)
+      console.log(
+        `  co2            ${round(co2 / MPH_KM, 1)} g/km      (EPA ${round(co2, 1)} g/mi ÷ 1.609344, US cycle)`,
+      );
+    if (lv)
+      console.log(
+        `  bootVolume     ${Math.round(lv * CUFT_L)} L         (EPA ${lv} cu ft × 28.3168; US method ≠ VDA)`,
+      );
+    if (tag(xml, 'evMotor'))
+      console.log(`  power          ${tag(xml, 'evMotor')}  ← the only public figure for most EVs`);
     console.log(`  NOTE: EPA changed methodology in 2008 and recalculated older cars.`);
   }
 }
@@ -73,9 +90,15 @@ async function cmdEpa(year, make, ...modelParts) {
 
 async function cmdCvs(year, ...makeParts) {
   const make = makeParts.join(' ');
-  const url = withQuery('https://vpic.nhtsa.dot.gov/api/vehicles/GetCanadianVehicleSpecifications/', {
-    Year: year, Make: make, units: 'Metric', format: 'json',
-  });
+  const url = withQuery(
+    'https://vpic.nhtsa.dot.gov/api/vehicles/GetCanadianVehicleSpecifications/',
+    {
+      Year: year,
+      Make: make,
+      units: 'Metric',
+      format: 'json',
+    },
+  );
   const data = await getJson(url);
   console.log(`${data.Count} record(s) — ${url}\n`);
   for (const row of data.Results ?? []) {
@@ -90,7 +113,10 @@ async function cmdCvs(year, ...makeParts) {
     if (spec.WD) console.log(`   weight distribution ${spec.WD} front/rear  ← no schema field yet`);
     console.log('');
   }
-  if (!data.Count) console.error('No records. CVS stamps a model year (MYR) that can differ from the year queried — try year±1.');
+  if (!data.Count)
+    console.error(
+      'No records. CVS stamps a model year (MYR) that can differ from the year queried — try year±1.',
+    );
 }
 
 // ---------------------------------------------------------------------------
@@ -99,20 +125,27 @@ async function cmdCvs(year, ...makeParts) {
 
 async function cmdNcap(year, make, ...modelParts) {
   const model = modelParts.join(' ');
-  const list = await getJson(`https://api.nhtsa.gov/SafetyRatings/modelyear/${year}/make/${encodeURIComponent(make)}/model/${encodeURIComponent(model)}`);
+  const list = await getJson(
+    `https://api.nhtsa.gov/SafetyRatings/modelyear/${year}/make/${encodeURIComponent(make)}/model/${encodeURIComponent(model)}`,
+  );
   for (const v of list.Results ?? []) {
     const detail = await getJson(`https://api.nhtsa.gov/SafetyRatings/VehicleId/${v.VehicleId}`);
     const r = detail.Results?.[0] ?? {};
     console.log(`${r.VehicleDescription}`);
-    console.log(`   overall ${r.OverallRating}  front ${r.OverallFrontCrashRating}  side ${r.OverallSideCrashRating}  rollover ${r.RolloverRating} (P=${r.RolloverPossibility})`);
+    console.log(
+      `   overall ${r.OverallRating}  front ${r.OverallFrontCrashRating}  side ${r.OverallSideCrashRating}  rollover ${r.RolloverRating} (P=${r.RolloverPossibility})`,
+    );
     console.log(`   complaints ${r.ComplaintsCount}  recalls ${r.RecallsCount}\n`);
   }
-  if (!list.Count) console.error('No NCAP record. The five-star scheme only covers model year 2011 onwards.');
+  if (!list.Count)
+    console.error('No NCAP record. The five-star scheme only covers model year 2011 onwards.');
 }
 
 async function cmdRecalls(year, make, ...modelParts) {
   const model = modelParts.join(' ');
-  const data = await getJson(withQuery('https://api.nhtsa.gov/recalls/recallsByVehicle', { make, model, modelYear: year }));
+  const data = await getJson(
+    withQuery('https://api.nhtsa.gov/recalls/recallsByVehicle', { make, model, modelYear: year }),
+  );
   console.log(`${data.Count} recall campaign(s) for ${year} ${make} ${model}\n`);
   for (const r of data.results ?? []) {
     console.log(`${r.NHTSACampaignNumber}  ${r.Component}`);
@@ -128,8 +161,14 @@ async function cmdRecalls(year, make, ...modelParts) {
 const NRCAN_PACKAGE = '98f1a129-f628-4ce4-b24d-6f16bf24dd64';
 
 async function nrcanCsvUrl(kind) {
-  const pkg = await getJson(`https://open.canada.ca/data/api/3/action/package_show?id=${NRCAN_PACKAGE}`);
-  const wanted = { bev: 'battery-electric', phev: 'plug-in-hybrid', fuel: 'fuel-consumption-ratings' }[kind];
+  const pkg = await getJson(
+    `https://open.canada.ca/data/api/3/action/package_show?id=${NRCAN_PACKAGE}`,
+  );
+  const wanted = {
+    bev: 'battery-electric',
+    phev: 'plug-in-hybrid',
+    fuel: 'fuel-consumption-ratings',
+  }[kind];
   const match = (pkg.result.resources ?? []).find(
     (r) => r.format === 'CSV' && (r.url ?? '').includes(wanted) && !(r.url ?? '').includes('/am'),
   );
@@ -139,19 +178,32 @@ async function nrcanCsvUrl(kind) {
 
 function parseCsv(text) {
   const rows = [];
-  let row = [], field = '', quoted = false;
+  let row = [],
+    field = '',
+    quoted = false;
   for (let i = 0; i < text.length; i += 1) {
     const c = text[i];
     if (quoted) {
-      if (c === '"' && text[i + 1] === '"') { field += '"'; i += 1; }
-      else if (c === '"') quoted = false;
+      if (c === '"' && text[i + 1] === '"') {
+        field += '"';
+        i += 1;
+      } else if (c === '"') quoted = false;
       else field += c;
     } else if (c === '"') quoted = true;
-    else if (c === ',') { row.push(field); field = ''; }
-    else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
-    else if (c !== '\r') field += c;
+    else if (c === ',') {
+      row.push(field);
+      field = '';
+    } else if (c === '\n') {
+      row.push(field);
+      rows.push(row);
+      row = [];
+      field = '';
+    } else if (c !== '\r') field += c;
   }
-  if (field || row.length) { row.push(field); rows.push(row); }
+  if (field || row.length) {
+    row.push(field);
+    rows.push(row);
+  }
   return rows;
 }
 
@@ -160,14 +212,21 @@ async function cmdNrcan(kind, make, ...modelParts) {
   const url = await nrcanCsvUrl(kind);
   const rows = parseCsv(await getText(url));
   const header = rows[0].map((h) => h.trim());
-  const matches = rows.slice(1).filter(
-    (r) => r.length > 3 && r[1]?.toLowerCase() === make.toLowerCase() && r[2]?.toLowerCase().includes(model),
-  );
+  const matches = rows
+    .slice(1)
+    .filter(
+      (r) =>
+        r.length > 3 &&
+        r[1]?.toLowerCase() === make.toLowerCase() &&
+        r[2]?.toLowerCase().includes(model),
+    );
   console.log(`${matches.length} row(s) — ${url}\n`);
   console.log(header.join(' | '), '\n');
   for (const r of matches) console.log(r.join(' | '));
   console.log('\nAll figures are already SI (kW, km, kWh/100 km, g/km) — no conversion needed.');
-  console.log('Motor (kW) on a dual-motor car is a COMBINED system output, unlike EPA per-motor ratings.');
+  console.log(
+    'Motor (kW) on a dual-motor car is a COMBINED system output, unlike EPA per-motor ratings.',
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -179,12 +238,16 @@ async function cmdRdw(make, ...modelParts) {
   // The wildcard is a literal `%` here: withQuery() URL-encodes the whole
   // parameter once. Pre-encoding it as %25 double-encodes and matches nothing.
   const where = `merk='${make.toUpperCase().replace(/'/g, "''")}' AND handelsbenaming like '%${model.toUpperCase().replace(/'/g, "''")}%'`;
-  const rows = await getJson(withQuery('https://opendata.rdw.nl/resource/m9d7-ebf2.json', { $limit: '8', $where: where }));
+  const rows = await getJson(
+    withQuery('https://opendata.rdw.nl/resource/m9d7-ebf2.json', { $limit: '8', $where: where }),
+  );
   console.log(`${rows.length} registered vehicle(s) matching ${make} ${model}\n`);
   for (const r of rows) {
     console.log(`${r.handelsbenaming}  (first admitted ${r.datum_eerste_toelating ?? '?'})`);
-    if (r.massa_ledig_voertuig) console.log(`   mass        ${r.massa_ledig_voertuig} kg   (massa ledig voertuig — kerb)`);
-    if (r.wielbasis) console.log(`   wheelbase   ${Number(r.wielbasis) * 10} mm  (published ${r.wielbasis} cm)`);
+    if (r.massa_ledig_voertuig)
+      console.log(`   mass        ${r.massa_ledig_voertuig} kg   (massa ledig voertuig — kerb)`);
+    if (r.wielbasis)
+      console.log(`   wheelbase   ${Number(r.wielbasis) * 10} mm  (published ${r.wielbasis} cm)`);
     if (r.cilinderinhoud) console.log(`   displacement ${r.cilinderinhoud} cc`);
     if (r.aantal_zitplaatsen) console.log(`   seats       ${r.aantal_zitplaatsen}`);
     if (r.aantal_deuren) console.log(`   doors       ${r.aantal_deuren}`);
@@ -207,7 +270,9 @@ try {
   else if (command === 'nrcan') await cmdNrcan(...args);
   else if (command === 'rdw') await cmdRdw(...args);
   else {
-    console.error('usage: specs.mjs <epa|cvs|ncap|recalls|nrcan|rdw> …  (see the header of this file)');
+    console.error(
+      'usage: specs.mjs <epa|cvs|ncap|recalls|nrcan|rdw> …  (see the header of this file)',
+    );
     process.exitCode = 1;
   }
 } catch (error) {

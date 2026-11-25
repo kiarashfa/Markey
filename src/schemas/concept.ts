@@ -8,14 +8,7 @@
  */
 import { z } from 'zod';
 
-import {
-  dimensions,
-  imageRef,
-  propertyValue,
-  slug,
-  trustFields,
-  year,
-} from './primitives.ts';
+import { dimensions, imageRef, propertyValue, slug, trustFields, year } from './primitives.ts';
 import {
   bodyStyleTag,
   drivetrainTag,
@@ -32,12 +25,7 @@ export const conceptNarrativeSchema = z
   .strict();
 export type ConceptNarrative = z.infer<typeof conceptNarrativeSchema>;
 
-export const conceptFate = z.enum([
-  'production',
-  'one-off-surviving',
-  'destroyed',
-  'unknown',
-]);
+export const conceptFate = z.enum(['production', 'one-off-surviving', 'destroyed', 'unknown']);
 export type ConceptFate = z.infer<typeof conceptFate>;
 
 export const conceptDataSchema = z

@@ -53,15 +53,12 @@ export function buildTestDriveData(car: CarData): TestDriveData {
   const REQUIRED_WEIGHT = 10;
   const scored = car.trims
     .map((trim) => {
-      const required = [
-        value(trim.power),
-        value(trim.mass),
-        value(trim.dragCoefficient),
-      ].filter((v) => v !== null).length;
-      const comparable = [
-        value(trim.topSpeed),
-        value(trim.zeroToHundredKph),
-      ].filter((v) => v !== null).length;
+      const required = [value(trim.power), value(trim.mass), value(trim.dragCoefficient)].filter(
+        (v) => v !== null,
+      ).length;
+      const comparable = [value(trim.topSpeed), value(trim.zeroToHundredKph)].filter(
+        (v) => v !== null,
+      ).length;
       return { trim, present: required * REQUIRED_WEIGHT + comparable };
     })
     .sort((a, b) => b.present - a.present);

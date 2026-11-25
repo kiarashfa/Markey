@@ -53,10 +53,8 @@
     const maxAge = Math.max(...curve.map((p) => p.ageYears));
     if (maxValue <= 0 || maxAge <= 0) return null;
 
-    const x = (ageYears: number) =>
-      PAD.left + (ageYears / maxAge) * (W - PAD.left - PAD.right);
-    const y = (value: number) =>
-      PAD.top + (1 - value / maxValue) * (H - PAD.top - PAD.bottom);
+    const x = (ageYears: number) => PAD.left + (ageYears / maxAge) * (W - PAD.left - PAD.right);
+    const y = (value: number) => PAD.top + (1 - value / maxValue) * (H - PAD.top - PAD.bottom);
 
     const path = curve
       .map((p, i) => `${i === 0 ? 'M' : 'L'}${x(p.ageYears).toFixed(1)},${y(p.value).toFixed(1)}`)
@@ -113,7 +111,8 @@
 
     <label class="block">
       <span class="text-sm text-ink-secondary">Market tier</span>
-      <select data-pagefind-ignore
+      <select
+        data-pagefind-ignore
         bind:value={positioning}
         class="mt-1.5 w-full rounded-lg border border-line bg-surface-1 px-3 py-2.5 text-sm focus:border-line-strong focus:outline-none"
       >
@@ -127,7 +126,8 @@
 
     <label class="block">
       <span class="text-sm text-ink-secondary">Powertrain</span>
-      <select data-pagefind-ignore
+      <select
+        data-pagefind-ignore
         bind:value={powertrain}
         class="mt-1.5 w-full rounded-lg border border-line bg-surface-1 px-3 py-2.5 text-sm focus:border-line-strong focus:outline-none"
       >
@@ -227,10 +227,9 @@
 
     <p class="text-xs leading-relaxed text-ink-muted">
       <strong class="text-ink-secondary">This is a projection, not a valuation.</strong>
-      It is a published formula applied to a purchase price. It has no
-      knowledge of the used market, of this specific car, of its condition,
-      history or desirability, and it will be wrong for any individual car.
-      Treat it as a shape, not a price.
+      It is a published formula applied to a purchase price. It has no knowledge of the used market, of
+      this specific car, of its condition, history or desirability, and it will be wrong for any individual
+      car. Treat it as a shape, not a price.
     </p>
   {:else}
     <p class="rounded-lg border border-dashed border-line bg-surface-1 p-5 text-sm text-ink-muted">

@@ -11,7 +11,13 @@
  * settings on it. Everything else is an implementation detail of the modules
  * behind it.
  */
-import { Renderer, QUALITY, type FlowOptions, type QualityId, type ViewOptions } from './renderer.ts';
+import {
+  Renderer,
+  QUALITY,
+  type FlowOptions,
+  type QualityId,
+  type ViewOptions,
+} from './renderer.ts';
 import { isSupported } from './gl.ts';
 import { Solver, suggestGrid, type SolverStats } from './solver.ts';
 import { chooseModel, type BodyModel, type ModelChoice } from './models/index.ts';
@@ -182,7 +188,10 @@ export class WindTunnel {
     const next = { ...before, ...patch };
     this.settings = next;
 
-    if (patch.rake && (patch.rake.rows !== before.rake.rows || patch.rake.cols !== before.rake.cols)) {
+    if (
+      patch.rake &&
+      (patch.rake.rows !== before.rake.rows || patch.rake.cols !== before.rake.cols)
+    ) {
       this.renderer.setRake(patch.rake);
     }
     if (patch.fans && patch.fans.join() !== before.fans.join()) {
@@ -245,4 +254,3 @@ export class WindTunnel {
     this.solver.dispose();
   }
 }
-

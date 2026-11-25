@@ -30,6 +30,11 @@ const { concept, brand, relatedCar } = Astro.props;
 const { Content, remarkPluginFrontmatter } = await render(concept.narrative);
 ---
 
-<ConceptPage concept={concept} brand={brand} relatedCar={relatedCar} proseFrontmatter={remarkPluginFrontmatter}>
+<ConceptPage
+  concept={concept}
+  brand={brand}
+  relatedCar={relatedCar}
+  proseFrontmatter={remarkPluginFrontmatter}
+>
   <Content />
 </ConceptPage>

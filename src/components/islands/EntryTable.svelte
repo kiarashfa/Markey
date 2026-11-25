@@ -83,7 +83,8 @@
       initialDirection: 'desc',
       numeric: true,
       get: (car) => car.yearStart,
-      render: (car) => (car.yearEnd === null ? `${car.yearStart}–` : `${car.yearStart}–${car.yearEnd}`),
+      render: (car) =>
+        car.yearEnd === null ? `${car.yearStart}–` : `${car.yearStart}–${car.yearEnd}`,
     },
     {
       key: 'power',
@@ -355,7 +356,9 @@
             {#if showBrand}
               <span class="mt-0.5 text-xs text-ink-muted">{car.brandName}</span>
             {/if}
-            <span class="type-data mt-2 flex flex-wrap gap-x-4 gap-y-0.5 text-xs tabular-nums text-ink-secondary">
+            <span
+              class="type-data mt-2 flex flex-wrap gap-x-4 gap-y-0.5 text-xs tabular-nums text-ink-secondary"
+            >
               {#each COLUMNS.filter((c) => c.numeric && c.key !== 'year' && c.get(car) !== null) as column (column.key)}
                 <span>
                   <span class="text-ink-muted">{column.label}</span>

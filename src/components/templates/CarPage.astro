@@ -28,7 +28,14 @@ import {
   type JoinedBrand,
   type JoinedCar,
 } from '../../lib/content/entries.ts';
-import { absoluteHref, brandHref, carHref, href, imageSrc, testDriveHref } from '../../lib/content/href.ts';
+import {
+  absoluteHref,
+  brandHref,
+  carHref,
+  href,
+  imageSrc,
+  testDriveHref,
+} from '../../lib/content/href.ts';
 import { formatValue, formatYears } from '../../lib/render/format.ts';
 import { toGalleryImages } from '../../lib/render/images.ts';
 import { carJsonLd, serialiseJsonLd } from '../../lib/render/jsonld.ts';
@@ -141,7 +148,6 @@ const structuredData = serialiseJsonLd(
   bleed
 >
   <script slot="jsonld" type="application/ld+json" is:inline set:html={structuredData} />
-
   <HeroBand
     title={data.name}
     eyebrow={kindLabel}
@@ -208,97 +214,97 @@ const structuredData = serialiseJsonLd(
       <slot />
     </article>
 
-    {
-      data.kind === 'model' && (
-        <Section
-          title="Generations"
-          lede="Each generation is its own entry, with its own specifications and sources."
-        >
-          <div class="-mx-4 py-4 sm:-mx-5">
-            <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
-              {generations.map((generation) => (
-                <CarCard car={generation} brand={brand} />
-              ))}
-            </div>
+    {data.kind === 'model' && (
+      <Section
+        title="Generations"
+        lede="Each generation is its own entry, with its own specifications and sources."
+      >
+        <div class="-mx-4 py-4 sm:-mx-5">
+          <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
+            {generations.map((generation) => (
+              <CarCard car={generation} brand={brand} />
+            ))}
           </div>
-        </Section>
-      )
-    }
+        </div>
+      </Section>
+    )}
 
-    {
-      haloTrims.length > 0 && (
-        <Section
-          title="Halo trims"
-          lede="Trims distinctive enough to warrant their own entry. Ordinary trims are listed in the table below."
-        >
-          <div class="-mx-4 py-4 sm:-mx-5">
-            <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
-              {haloTrims.map((trim) => (
-                <CarCard car={trim} brand={brand} />
-              ))}
-            </div>
+    {haloTrims.length > 0 && (
+      <Section
+        title="Halo trims"
+        lede="Trims distinctive enough to warrant their own entry. Ordinary trims are listed in the table below."
+      >
+        <div class="-mx-4 py-4 sm:-mx-5">
+          <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
+            {haloTrims.map((trim) => (
+              <CarCard car={trim} brand={brand} />
+            ))}
           </div>
-        </Section>
-      )
-    }
+        </div>
+      </Section>
+    )}
 
-    {
-      data.kind !== 'model' && (
-        <Section title="Overview" as="dl">
-          <FactRow label="Manufacturer" values={[brand.data.name]} />
-          <FactRow label="Produced" values={[formatYears(data.productionYears)]} />
-          {data.generationCode && <FactRow label="Model code" values={[data.generationCode]} />}
-          {data.designer && <FactRow label="Designer" values={[data.designer]} />}
-          {segmentTerm && (
-            <FactRow
-              label="Segment"
-              values={[
-                segmentTerm.labels
-                  ? `${segmentTerm.labels.europe} (Europe) / ${segmentTerm.labels.us} (US)`
-                  : segmentTerm.label,
-              ]}
-            />
-          )}
-          {data.positioning && (
-            <FactRow
-              label="Positioning"
-              values={[labelFor('positioning', data.positioning) ?? data.positioning]}
-            />
-          )}
-          <FactRow label="Assembly" values={data.assembly} />
-        </Section>
-      )
-    }
+    {data.kind !== 'model' && (
+      <Section title="Overview" as="dl">
+        <FactRow label="Manufacturer" values={[brand.data.name]} />
+        <FactRow label="Produced" values={[formatYears(data.productionYears)]} />
+        {data.generationCode && <FactRow label="Model code" values={[data.generationCode]} />}
+        {data.designer && <FactRow label="Designer" values={[data.designer]} />}
+        {segmentTerm && (
+          <FactRow
+            label="Segment"
+            values={[
+              segmentTerm.labels
+                ? `${segmentTerm.labels.europe} (Europe) / ${segmentTerm.labels.us} (US)`
+                : segmentTerm.label,
+            ]}
+          />
+        )}
+        {data.positioning && (
+          <FactRow
+            label="Positioning"
+            values={[labelFor('positioning', data.positioning) ?? data.positioning]}
+          />
+        )}
+        <FactRow label="Assembly" values={data.assembly} />
+      </Section>
+    )}
 
-    {
-      data.kind !== 'model' && data.dimensions && (
-        <Section title="Dimensions" as="dl">
-          <SpecRow label="Length" value={data.dimensions.length} citations={citationNumbers} />
-          <SpecRow label="Width" value={data.dimensions.width} citations={citationNumbers} />
-          <SpecRow label="Height" value={data.dimensions.height} citations={citationNumbers} />
-          <SpecRow label="Wheelbase" value={data.dimensions.wheelbase} citations={citationNumbers} />
-          <SpecRow label="Kerb weight" value={data.dimensions.kerbWeight} citations={citationNumbers} />
-        </Section>
-      )
-    }
+    {data.kind !== 'model' && data.dimensions && (
+      <Section title="Dimensions" as="dl">
+        <SpecRow label="Length" value={data.dimensions.length} citations={citationNumbers} />
+        <SpecRow label="Width" value={data.dimensions.width} citations={citationNumbers} />
+        <SpecRow label="Height" value={data.dimensions.height} citations={citationNumbers} />
+        <SpecRow label="Wheelbase" value={data.dimensions.wheelbase} citations={citationNumbers} />
+        <SpecRow
+          label="Kerb weight"
+          value={data.dimensions.kerbWeight}
+          citations={citationNumbers}
+        />
+      </Section>
+    )}
 
-    {
-      data.trims.map((trim) => {
-        /*
-         * Which spec rows this trim can meaningfully have.
-         *
-         * SpecRow renders an absent value as "Not yet available", which is the
-         * right answer for a figure nobody has sourced yet and the wrong one
-         * for a figure that cannot exist: a 2CV has no battery capacity and a
-         * Model 3 has no engine displacement, and printing "Not yet available"
-         * against either implies someone should go and find it. Phase 10 hit
-         * this the moment the first electric car was authored.
-         */
-        const electrified = ['bev', 'phev', 'hybrid', 'mild-hybrid', 'range-extender', 'fcev'].includes(
-          trim.powertrain,
-        );
-        const burnsFuel = trim.powertrain !== 'bev' && trim.powertrain !== 'fcev';
-        return (
+    {data.trims.map((trim) => {
+      /*
+       * Which spec rows this trim can meaningfully have.
+       *
+       * SpecRow renders an absent value as "Not yet available", which is the
+       * right answer for a figure nobody has sourced yet and the wrong one
+       * for a figure that cannot exist: a 2CV has no battery capacity and a
+       * Model 3 has no engine displacement, and printing "Not yet available"
+       * against either implies someone should go and find it. Phase 10 hit
+       * this the moment the first electric car was authored.
+       */
+      const electrified = [
+        'bev',
+        'phev',
+        'hybrid',
+        'mild-hybrid',
+        'range-extender',
+        'fcev',
+      ].includes(trim.powertrain);
+      const burnsFuel = trim.powertrain !== 'bev' && trim.powertrain !== 'fcev';
+      return (
         <Section
           title={trim.name}
           lede={`Trim · ${formatYears(trim.productionYears)}${trim.engine?.code ? ` · ${trim.engine.code}` : ''}`}
@@ -327,10 +333,18 @@ const structuredData = serialiseJsonLd(
             />
           )}
           {electrified && (
-            <SpecRow label="Electric range" value={trim.electricRange} citations={citationNumbers} />
+            <SpecRow
+              label="Electric range"
+              value={trim.electricRange}
+              citations={citationNumbers}
+            />
           )}
           {burnsFuel && <SpecRow label="CO₂" value={trim.co2} citations={citationNumbers} />}
-          <SpecRow label="Drag coefficient" value={trim.dragCoefficient} citations={citationNumbers} />
+          <SpecRow
+            label="Drag coefficient"
+            value={trim.dragCoefficient}
+            citations={citationNumbers}
+          />
           <SpecRow label="Frontal area" value={trim.frontalArea} citations={citationNumbers} />
           {burnsFuel && (
             <SpecRow
@@ -364,25 +378,22 @@ const structuredData = serialiseJsonLd(
             />
           ))}
         </Section>
-        );
-      })
-    }
+      );
+    })}
 
-    {
-      data.gallery.length > 0 && (
-        <Section
-          title="Gallery"
-          lede="Select a photograph to open it full screen. Each one carries its own credit and licence."
-        >
-          <div class="-mx-4 px-4 py-4 sm:-mx-5 sm:px-5">
-            {/* `client:visible` — a gallery below the fold costs nothing until
+    {data.gallery.length > 0 && (
+      <Section
+        title="Gallery"
+        lede="Select a photograph to open it full screen. Each one carries its own credit and licence."
+      >
+        <div class="-mx-4 px-4 py-4 sm:-mx-5 sm:px-5">
+          {/* `client:visible` — a gallery below the fold costs nothing until
                 it is scrolled to, and pages without one ship no gallery JS at
                 all. */}
-            <Gallery client:visible images={toGalleryImages(data.gallery)} />
-          </div>
-        </Section>
-      )
-    }
+          <Gallery client:visible images={toGalleryImages(data.gallery)} />
+        </div>
+      </Section>
+    )}
 
     <Section
       title="Sources & confidence"
@@ -399,17 +410,15 @@ const structuredData = serialiseJsonLd(
             <dd class="font-medium">{reviewLabel}</dd>
           </div>
         </dl>
-        {
-          creditedImages.length > 0 && (
-            <p class="text-xs leading-relaxed text-ink-muted">
-              Photography on this page is credited on each image. Tap the
-              <span class="mx-1 inline-flex size-4 items-center justify-center rounded-full border border-line align-[-2px] text-[0.5625rem] font-semibold">
-                i
-              </span>
-              on a photograph for its author, licence and source.
-            </p>
-          )
-        }
+        {creditedImages.length > 0 && (
+          <p class="text-xs leading-relaxed text-ink-muted">
+            Photography on this page is credited on each image. Tap the
+            <span class="mx-1 inline-flex size-4 items-center justify-center rounded-full border border-line align-[-2px] text-[0.5625rem] font-semibold">
+              i
+            </span>
+            on a photograph for its author, licence and source.
+          </p>
+        )}
       </div>
     </Section>
     <References references={references} />

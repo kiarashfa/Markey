@@ -68,9 +68,21 @@ export type FlowModeId = (typeof FLOW_MODES)[number]['id'];
 
 export const COLOR_MODES = [
   { id: 'white', label: 'White', detail: 'Plain smoke, as a tunnel actually looks.' },
-  { id: 'speed', label: 'Speed', detail: 'Warm where the air is slowed, cool where it is accelerated.' },
-  { id: 'vorticity', label: 'Vorticity', detail: 'Bright where the flow is spinning: shear layers and vortex cores.' },
-  { id: 'age', label: 'Age', detail: 'By time since release, so you can read how fast a filament travelled.' },
+  {
+    id: 'speed',
+    label: 'Speed',
+    detail: 'Warm where the air is slowed, cool where it is accelerated.',
+  },
+  {
+    id: 'vorticity',
+    label: 'Vorticity',
+    detail: 'Bright where the flow is spinning: shear layers and vortex cores.',
+  },
+  {
+    id: 'age',
+    label: 'Age',
+    detail: 'By time since release, so you can read how fast a filament travelled.',
+  },
 ] as const;
 
 export type ColorModeId = (typeof COLOR_MODES)[number]['id'];

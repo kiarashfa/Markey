@@ -48,10 +48,7 @@ import { calibrationShape, type CalibrationShapeId } from './sdf.ts';
  */
 export function cliftGauvinSphereCd(re: number): number {
   if (re <= 0) return Number.POSITIVE_INFINITY;
-  return (
-    (24 / re) * (1 + 0.15 * Math.pow(re, 0.687)) +
-    0.42 / (1 + 42500 * Math.pow(re, -1.16))
-  );
+  return (24 / re) * (1 + 0.15 * Math.pow(re, 0.687)) + 0.42 / (1 + 42500 * Math.pow(re, -1.16));
 }
 
 /** Effective diameter of a projected area, for a Reynolds number. */

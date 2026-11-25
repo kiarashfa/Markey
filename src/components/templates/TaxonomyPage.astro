@@ -58,93 +58,89 @@ const description = term
     </p>
   </header>
 
-  {
-    term ? (
-      <>
-        <Section
-          title={`${term.cars.length} ${term.cars.length === 1 ? 'entry' : 'entries'}`}
-          lede="Generations and halo trims, the entries that carry the tags. Their nameplate hubs are one breadcrumb up."
-        >
-          <div class="-mx-4 py-4 sm:-mx-5">
-            <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
-              {term.cars.map((car) => (
-                <CarCard car={car} brand={brandsById.get(car.data.brandRef)} />
-              ))}
-            </div>
+  {term ? (
+    <>
+      <Section
+        title={`${term.cars.length} ${term.cars.length === 1 ? 'entry' : 'entries'}`}
+        lede="Generations and halo trims, the entries that carry the tags. Their nameplate hubs are one breadcrumb up."
+      >
+        <div class="-mx-4 py-4 sm:-mx-5">
+          <div class="grid gap-3 px-4 sm:px-5 md:grid-cols-2">
+            {term.cars.map((car) => (
+              <CarCard car={car} brand={brandsById.get(car.data.brandRef)} />
+            ))}
           </div>
-        </Section>
+        </div>
+      </Section>
 
-        {terms.length > 1 && (
-          <Section title={`Other ${config.title.toLowerCase()} views`}>
-            <ul class="flex flex-wrap gap-2 py-4">
-              {terms
-                .filter((t) => t.id !== term.id)
-                .map((t) => (
-                  <li>
-                    <a
-                      href={taxonomyHref(config.axis, t.id)}
-                      class="pressable inline-flex items-baseline gap-1.5 rounded-full border border-line bg-surface-2 px-3 py-1.5 text-sm transition-colors duration-150 hover:border-line-strong"
-                    >
-                      <span>{t.label}</span>
-                      <span class="text-xs text-ink-muted tabular-nums">{t.cars.length}</span>
-                    </a>
-                  </li>
-                ))}
-            </ul>
-          </Section>
-        )}
-      </>
-    ) : config.axis === 'era' && terms.length > 0 ? (
-      /*
+      {terms.length > 1 && (
+        <Section title={`Other ${config.title.toLowerCase()} views`}>
+          <ul class="flex flex-wrap gap-2 py-4">
+            {terms
+              .filter((t) => t.id !== term.id)
+              .map((t) => (
+                <li>
+                  <a
+                    href={taxonomyHref(config.axis, t.id)}
+                    class="pressable inline-flex items-baseline gap-1.5 rounded-full border border-line bg-surface-2 px-3 py-1.5 text-sm transition-colors duration-150 hover:border-line-strong"
+                  >
+                    <span>{t.label}</span>
+                    <span class="text-xs text-ink-muted tabular-nums">{t.cars.length}</span>
+                  </a>
+                </li>
+              ))}
+          </ul>
+        </Section>
+      )}
+    </>
+  ) : config.axis === 'era' && terms.length > 0 ? (
+    /*
         Era is the one axis whose terms are a sequence rather than a set, so it
         gets a shape that shows the sequence. Every other axis keeps the grid,
         which is the right rendering for an unordered vocabulary.
       */
-      <Section
-        title="The catalog, by decade"
-        lede="A car in production across a decade boundary appears in both decades. The buckets are computed from production years, never tagged by hand."
-      >
-        <div class="py-6">
-          <EraTimeline terms={terms} brandsById={brandsById} />
-        </div>
-      </Section>
-    ) : terms.length > 0 ? (
-      <Section title="Terms in use" lede="Only terms with at least one entry are listed.">
-        <ul class="grid gap-2 py-4 sm:grid-cols-2">
-          {terms.map((t) => (
-            /*
+    <Section
+      title="The catalog, by decade"
+      lede="A car in production across a decade boundary appears in both decades. The buckets are computed from production years, never tagged by hand."
+    >
+      <div class="py-6">
+        <EraTimeline terms={terms} brandsById={brandsById} />
+      </div>
+    </Section>
+  ) : terms.length > 0 ? (
+    <Section title="Terms in use" lede="Only terms with at least one entry are listed.">
+      <ul class="grid gap-2 py-4 sm:grid-cols-2">
+        {terms.map((t) => (
+          /*
               `min-w-0` on the grid item is required, not cosmetic: a grid item
               defaults to `min-width: auto`, which refuses to shrink below its
               content's max-content width — so the `truncate` below silently
               does nothing and the description pushes the page into horizontal
               scroll on a narrow viewport.
             */
-            <li class="min-w-0">
-              <a
-                href={taxonomyHref(config.axis, t.id)}
-                class="pressable flex items-baseline justify-between gap-3 rounded-lg border border-line bg-surface-2 px-4 py-3 transition-colors duration-150 hover:border-line-strong"
-              >
-                <span class="min-w-0 flex-1">
-                  <span class="type-heading block truncate text-sm">{t.label}</span>
-                  {t.description && (
-                    <span class="mt-0.5 block truncate text-xs text-ink-muted">
-                      {t.description}
-                    </span>
-                  )}
-                </span>
-                <span class="shrink-0 text-sm text-ink-muted tabular-nums">{t.cars.length}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </Section>
-    ) : (
-      <Section title="Terms in use">
-        <p class="py-5 text-sm text-ink-muted">
-          Nothing is classified under this axis yet. Terms appear here as soon as an entry uses
-          one. This page is a view over tagged entries, not a list maintained by hand.
-        </p>
-      </Section>
-    )
-  }
+          <li class="min-w-0">
+            <a
+              href={taxonomyHref(config.axis, t.id)}
+              class="pressable flex items-baseline justify-between gap-3 rounded-lg border border-line bg-surface-2 px-4 py-3 transition-colors duration-150 hover:border-line-strong"
+            >
+              <span class="min-w-0 flex-1">
+                <span class="type-heading block truncate text-sm">{t.label}</span>
+                {t.description && (
+                  <span class="mt-0.5 block truncate text-xs text-ink-muted">{t.description}</span>
+                )}
+              </span>
+              <span class="shrink-0 text-sm text-ink-muted tabular-nums">{t.cars.length}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  ) : (
+    <Section title="Terms in use">
+      <p class="py-5 text-sm text-ink-muted">
+        Nothing is classified under this axis yet. Terms appear here as soon as an entry uses one.
+        This page is a view over tagged entries, not a list maintained by hand.
+      </p>
+    </Section>
+  )}
 </BaseLayout>

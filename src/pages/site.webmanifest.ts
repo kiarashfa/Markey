@@ -14,7 +14,8 @@ export const GET: APIRoute = () => {
   const manifest = {
     name: 'Markey · Car encyclopedia',
     short_name: 'Markey',
-    description: 'A free encyclopedia of production cars where every figure is sourced and every gap is shown.',
+    description:
+      'A free encyclopedia of production cars where every figure is sourced and every gap is shown.',
     start_url: base,
     scope: base,
     display: 'standalone',

@@ -31,7 +31,8 @@ const rows = catalogue
   .map(toIndexRow)
   .sort((a, b) => a.yearStart - b.yearStart || a.name.localeCompare(b.name));
 
-const inVocabOrder = (list: { id: string; label: string }[]) => list.map((t) => ({ id: t.id, label: t.label }));
+const inVocabOrder = (list: { id: string; label: string }[]) =>
+  list.map((t) => ({ id: t.id, label: t.label }));
 /** A named vocabulary is alphabetical; it has no other order a reader can predict. */
 const alphabetical = (list: { id: string; label: string }[]) =>
   inVocabOrder(list).sort((a, b) => a.label.localeCompare(b.label));
@@ -57,7 +58,10 @@ const vocab = {
     <p class="type-body mt-3 text-ink-secondary">
       {rows.length} generations and halo trims, the entries that carry the specifications. Filter
       and sort them here; each nameplate's overview lives on its{' '}
-      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('brands')}>brand page</a>.
+      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('brands')}>
+        brand page
+      </a>
+      .
     </p>
   </header>
 
@@ -75,7 +79,10 @@ const vocab = {
     <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('brands')}>
       {models.length} nameplates, by brand &rarr;
     </a>
-    <a class="underline decoration-line underline-offset-4 hover:text-ink" href={assetHref('catalogue.json')}>
+    <a
+      class="underline decoration-line underline-offset-4 hover:text-ink"
+      href={assetHref('catalogue.json')}
+    >
       Machine-readable export &rarr;
     </a>
   </p>

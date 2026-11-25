@@ -20,32 +20,72 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { getJson, withQuery } from './lib/http.mjs';
-import { GLOSSARY, infoboxFields, plain, readField, toSi, vehicleInfobox } from './lib/wikitext.mjs';
+import {
+  GLOSSARY,
+  infoboxFields,
+  plain,
+  readField,
+  toSi,
+  vehicleInfobox,
+} from './lib/wikitext.mjs';
 
 /** Fetches the wikitext of an article plus the revision it was read at. */
 export async function fetchArticle(title, lang = 'en') {
   const api = `https://${lang}.wikipedia.org/w/api.php`;
   const data = await getJson(
-    withQuery(api, { action: 'parse', page: title, prop: 'wikitext|revid', format: 'json', formatversion: '2' }),
+    withQuery(api, {
+      action: 'parse',
+      page: title,
+      prop: 'wikitext|revid',
+      format: 'json',
+      formatversion: '2',
+    }),
   );
   if (data.error) throw new Error(`${title}: ${data.error.info}`);
-  return { title: data.parse.title, revid: String(data.parse.revid), wikitext: data.parse.wikitext, lang };
+  return {
+    title: data.parse.title,
+    revid: String(data.parse.revid),
+    wikitext: data.parse.wikitext,
+    lang,
+  };
 }
 
 /** Fields worth pulling for a car, in the order a spec sheet wants them. */
 const CAR_FIELDS = [
-  'name', 'manufacturer', 'production', 'model_years', 'assembly', 'designer', 'class',
-  'body_style', 'layout', 'platform', 'engine', 'motor', 'battery', 'electric_range',
-  'transmission', 'drivetrain', 'wheelbase', 'length', 'width', 'height', 'weight',
-  'predecessor', 'successor', 'aka', 'model_code', 'related',
+  'name',
+  'manufacturer',
+  'production',
+  'model_years',
+  'assembly',
+  'designer',
+  'class',
+  'body_style',
+  'layout',
+  'platform',
+  'engine',
+  'motor',
+  'battery',
+  'electric_range',
+  'transmission',
+  'drivetrain',
+  'wheelbase',
+  'length',
+  'width',
+  'height',
+  'weight',
+  'predecessor',
+  'successor',
+  'aka',
+  'model_code',
+  'related',
 ];
 
 function describe(entry) {
   if (entry.values === null) return entry.text;
   const si = toSi(entry.values[0], entry.unit ?? '');
-  const range = entry.values.length > 1 ? `${entry.values[0]}–${entry.values[1]}` : `${entry.values[0]}`;
-  const converted =
-    si && si.factor !== 1 ? `  →  ${Number(si.value.toFixed(3))} ${si.unit}` : '';
+  const range =
+    entry.values.length > 1 ? `${entry.values[0]}–${entry.values[1]}` : `${entry.values[0]}`;
+  const converted = si && si.factor !== 1 ? `  →  ${Number(si.value.toFixed(3))} ${si.unit}` : '';
   const qualifier = entry.qualifier ? `  [${entry.qualifier}]` : '';
   const warn = entry.values.length > 1 ? '  ⚠ RANGE — pick a trim-level figure' : '';
   return `${range} ${entry.unit ?? ''}${converted}${qualifier}${warn}`;
@@ -62,7 +102,10 @@ async function cmdInfobox(title, lang) {
   const fields = infoboxFields(box);
   console.log(`# ${article.title}  (revision ${article.revid})\n`);
   const isEv = /\{\{\s*infobox\s+electric vehicle/i.test(box);
-  if (isEv) console.log('NOTE: {{Infobox electric vehicle}} — uses motor/battery/electric_range, not engine.\n');
+  if (isEv)
+    console.log(
+      'NOTE: {{Infobox electric vehicle}} — uses motor/battery/electric_range, not engine.\n',
+    );
 
   for (const field of CAR_FIELDS) {
     const entries = readField(fields, field);
@@ -119,13 +162,12 @@ async function cmdCite(title, lang, append) {
   // articles for the same car generate the same citation key and the second
   // one silently overwrites the first in the bibliography.
   const prefix = article.lang === 'en' ? 'wikipedia' : `wikipedia-${article.lang}`;
-  const key =
-    `${prefix}-${article.title}`
-      .toLowerCase()
-      .normalize('NFD')
-      .replace(/[̀-ͯ]/g, '')
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-+|-+$/g, '');
+  const key = `${prefix}-${article.title}`
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
   const entry = {
     key,
     type: 'wikipedia',
@@ -150,7 +192,9 @@ async function cmdCite(title, lang, append) {
   const existing = bibliography.entries.find((e) => e.key === key);
   if (existing) {
     if (existing.revision === entry.revision) {
-      console.log(`${key} is already in the bibliography at revision ${entry.revision}; nothing to add.`);
+      console.log(
+        `${key} is already in the bibliography at revision ${entry.revision}; nothing to add.`,
+      );
     } else {
       console.log(
         `${key} is already in the bibliography at revision ${existing.revision} (the article is now at ${entry.revision}). ` +
@@ -190,11 +234,14 @@ const args = langFlag === -1 ? rest : rest.filter((_, i) => i !== langFlag && i 
 
 try {
   if (command === 'infobox') await cmdInfobox(args[0], lang);
-  else if (command === 'cite') await cmdCite(args.filter((a) => a !== '--append')[0], lang, args.includes('--append'));
+  else if (command === 'cite')
+    await cmdCite(args.filter((a) => a !== '--append')[0], lang, args.includes('--append'));
   else if (command === 'raw') await cmdRaw(args[0], lang);
   else if (command === 'grep') await cmdGrep(args[0], args[1], lang);
   else {
-    console.error('usage: wiki.mjs <infobox|cite|raw|grep> "Article title" [pattern] [--lang de] [--append, with cite]');
+    console.error(
+      'usage: wiki.mjs <infobox|cite|raw|grep> "Article title" [pattern] [--lang de] [--append, with cite]',
+    );
     process.exitCode = 1;
   }
 } catch (error) {

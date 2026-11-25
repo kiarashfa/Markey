@@ -165,7 +165,10 @@ export function parseConvert(template) {
   const values = [];
   let index = 0;
   const asNumber = (raw) => {
-    const cleaned = raw.replace(/,/g, '').replace(/&nbsp;/g, '').trim();
+    const cleaned = raw
+      .replace(/,/g, '')
+      .replace(/&nbsp;/g, '')
+      .trim();
     return /^-?\d+(\.\d+)?$/.test(cleaned) ? Number(cleaned) : null;
   };
 
@@ -205,7 +208,9 @@ export function extractConvert(text) {
   if (!template) return null;
   const parsed = parseConvert(template);
   if (!parsed) return null;
-  const qualifier = plain(text.slice(0, match.index) + ' ' + text.slice(match.index + template.length))
+  const qualifier = plain(
+    text.slice(0, match.index) + ' ' + text.slice(match.index + template.length),
+  )
     .replace(/^[\s,;:]+|[\s,;:]+$/g, '')
     .trim();
   return { ...parsed, qualifier: qualifier.length > 0 ? qualifier : null };
@@ -233,9 +238,8 @@ export function plain(text) {
  */
 export function fieldValues(raw) {
   if (!raw) return [];
-  const listMatch = /^\{\{\s*(ubl|unbulleted list|plainlist|plain list|hlist)\s*\|([\s\S]*)\}\}$/i.exec(
-    raw.trim(),
-  );
+  const listMatch =
+    /^\{\{\s*(ubl|unbulleted list|plainlist|plain list|hlist)\s*\|([\s\S]*)\}\}$/i.exec(raw.trim());
   const body = listMatch ? listMatch[2] : raw;
   const parts = listMatch
     ? splitTopLevel(body).filter((p) => !p.includes('='))
@@ -316,7 +320,21 @@ export function toSi(value, unit) {
 // ---------------------------------------------------------------------------
 
 /** Languages that write 1.234,5 rather than 1,234.5. */
-export const COMMA_DECIMAL_LANGS = new Set(['de', 'ru', 'fr', 'it', 'nl', 'es', 'pt', 'pl', 'cs', 'sv', 'da', 'fi', 'tr']);
+export const COMMA_DECIMAL_LANGS = new Set([
+  'de',
+  'ru',
+  'fr',
+  'it',
+  'nl',
+  'es',
+  'pt',
+  'pl',
+  'cs',
+  'sv',
+  'da',
+  'fi',
+  'tr',
+]);
 
 /**
  * Parses a number that may be written in a European convention.
@@ -335,7 +353,10 @@ export const COMMA_DECIMAL_LANGS = new Set(['de', 'ru', 'fr', 'it', 'nl', 'es', 
  */
 export function parseLocalisedNumber(text, lang = 'en') {
   if (text === null || text === undefined) return null;
-  const raw = String(text).trim().replace(/\u00a0|&nbsp;/g, ' ').replace(/\s+/g, '');
+  const raw = String(text)
+    .trim()
+    .replace(/\u00a0|&nbsp;/g, ' ')
+    .replace(/\s+/g, '');
   if (!/^[+-]?[\d.,]+$/.test(raw) || !/\d/.test(raw)) return null;
 
   const commas = (raw.match(/,/g) ?? []).length;
@@ -396,9 +417,18 @@ export const GLOSSARY = {
     Verbrauch: 'fuel consumption (name the cycle)',
     Drehmoment: 'torque, N⋅m',
   },
-  fr: { 'poids à vide': 'kerb weight', 'PTAC': 'GROSS weight — NOT kerb', Cylindrée: 'displacement', Puissance: 'power' },
+  fr: {
+    'poids à vide': 'kerb weight',
+    PTAC: 'GROSS weight — NOT kerb',
+    Cylindrée: 'displacement',
+    Puissance: 'power',
+  },
   it: { 'massa a vuoto': 'kerb weight', Cilindrata: 'displacement', Potenza: 'power' },
   nl: { Leeggewicht: 'kerb weight', Cilinderinhoud: 'displacement', Vermogen: 'power' },
-  ru: { 'Масса снаряжённая': 'kerb weight', 'Полная масса': 'GROSS weight — NOT kerb', 'Объём двигателя': 'displacement' },
+  ru: {
+    'Масса снаряжённая': 'kerb weight',
+    'Полная масса': 'GROSS weight — NOT kerb',
+    'Объём двигателя': 'displacement',
+  },
   ja: { 車両重量: 'kerb weight', 総排気量: 'displacement', 最高出力: 'maximum power' },
 };

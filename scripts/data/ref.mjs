@@ -37,9 +37,13 @@ if (command === 'add' && arg) {
     console.error(`not valid JSON: ${error.message}`);
     process.exit(2);
   }
-  const missing = REQUIRED.filter((field) => typeof entry[field] !== 'string' || entry[field] === '');
+  const missing = REQUIRED.filter(
+    (field) => typeof entry[field] !== 'string' || entry[field] === '',
+  );
   if (missing.length) {
-    console.error(`the entry is missing ${missing.join(', ')}; every reference needs ${REQUIRED.join(', ')}.`);
+    console.error(
+      `the entry is missing ${missing.join(', ')}; every reference needs ${REQUIRED.join(', ')}.`,
+    );
     process.exit(2);
   }
   if (!/^[a-z0-9-]+$/.test(entry.key)) {
@@ -47,7 +51,9 @@ if (command === 'add' && arg) {
     process.exit(2);
   }
   if (bibliography.entries.some((existing) => existing.key === entry.key)) {
-    console.error(`${entry.key} is already in the bibliography; cite it, or choose a new key for a different source.`);
+    console.error(
+      `${entry.key} is already in the bibliography; cite it, or choose a new key for a different source.`,
+    );
     process.exit(1);
   }
   bibliography.entries.push(entry);
@@ -56,5 +62,5 @@ if (command === 'add' && arg) {
   process.exit(0);
 }
 
-console.error('usage: ref.mjs has <key> | ref.mjs add \'<json entry>\'');
+console.error("usage: ref.mjs has <key> | ref.mjs add '<json entry>'");
 process.exit(2);

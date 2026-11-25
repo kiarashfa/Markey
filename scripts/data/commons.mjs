@@ -40,7 +40,10 @@ const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 
 const stripHtml = (html) =>
-  (html ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  (html ?? '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 /** The Commons licence string mapped onto the schema's `licenseType` enum. */
 export function licenseTypeFor(shortName) {
@@ -58,32 +61,50 @@ export function licenseTypeFor(shortName) {
 /** Images an article actually uses — curated and generation-correct. */
 export async function articleImages(title) {
   const data = await getJson(
-    withQuery(EN, { action: 'query', prop: 'images', titles: title, imlimit: '500', format: 'json', formatversion: '2' }),
+    withQuery(EN, {
+      action: 'query',
+      prop: 'images',
+      titles: title,
+      imlimit: '500',
+      format: 'json',
+      formatversion: '2',
+    }),
   );
   const page = data.query?.pages?.[0];
-  return (page?.images ?? [])
-    .map((i) => i.title)
-    .filter((t) => /\.(jpe?g|png)$/i.test(t));
+  return (page?.images ?? []).map((i) => i.title).filter((t) => /\.(jpe?g|png)$/i.test(t));
 }
 
 export async function wikidataId(title) {
   const data = await getJson(
-    withQuery(EN, { action: 'query', prop: 'pageprops', titles: title, format: 'json', formatversion: '2' }),
+    withQuery(EN, {
+      action: 'query',
+      prop: 'pageprops',
+      titles: title,
+      format: 'json',
+      formatversion: '2',
+    }),
   );
   return data.query?.pages?.[0]?.pageprops?.wikibase_item ?? null;
 }
 
 export async function commonsCategory(qid) {
   if (!qid) return null;
-  const data = await getJson(withQuery(WIKIDATA, { action: 'wbgetclaims', entity: qid, property: 'P373', format: 'json' }));
+  const data = await getJson(
+    withQuery(WIKIDATA, { action: 'wbgetclaims', entity: qid, property: 'P373', format: 'json' }),
+  );
   return data.claims?.P373?.[0]?.mainsnak?.datavalue?.value ?? null;
 }
 
 export async function categoryMembers(category, type) {
   const data = await getJson(
     withQuery(COMMONS, {
-      action: 'query', list: 'categorymembers', cmtitle: `Category:${category}`,
-      cmtype: type, cmlimit: '200', format: 'json', formatversion: '2',
+      action: 'query',
+      list: 'categorymembers',
+      cmtitle: `Category:${category}`,
+      cmtype: type,
+      cmlimit: '200',
+      format: 'json',
+      formatversion: '2',
     }),
   );
   return (data.query?.categorymembers ?? []).map((m) => m.title);
@@ -107,8 +128,13 @@ export async function fileMetadata(titles) {
     const chunk = titles.slice(i, i + 20);
     const data = await getJson(
       withQuery(COMMONS, {
-        action: 'query', titles: chunk.join('|'), prop: 'imageinfo',
-        iiprop: 'url|size|extmetadata', iiurlwidth: '1600', format: 'json', formatversion: '2',
+        action: 'query',
+        titles: chunk.join('|'),
+        prop: 'imageinfo',
+        iiprop: 'url|size|extmetadata',
+        iiurlwidth: '1600',
+        format: 'json',
+        formatversion: '2',
       }),
     );
     for (const page of data.query?.pages ?? []) {
@@ -150,12 +176,18 @@ export async function measure(file) {
   }
   let i = 2;
   while (i < data.length - 9) {
-    if (data[i] !== 0xff) { i += 1; continue; }
+    if (data[i] !== 0xff) {
+      i += 1;
+      continue;
+    }
     const marker = data[i + 1];
     if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
       return { height: data.readUInt16BE(i + 5), width: data.readUInt16BE(i + 7) };
     }
-    if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) { i += 2; continue; }
+    if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) {
+      i += 2;
+      continue;
+    }
     i += 2 + data.readUInt16BE(i + 2);
   }
   return null;
@@ -187,7 +219,9 @@ async function cmdFind(title) {
     console.log(`\n— Commons category "${category}": ${direct.length} direct file(s)`);
     if (direct.length < 30) {
       const subs = await categoryMembers(category, 'subcat');
-      console.log(`  few direct files — ${subs.length} subcategor(ies), the photographs are usually here:`);
+      console.log(
+        `  few direct files — ${subs.length} subcategor(ies), the photographs are usually here:`,
+      );
       for (const sub of subs.slice(0, 25)) console.log(`    ${sub}`);
       console.log('  (list one with: commons.mjs cat "Category name without prefix")');
     }
@@ -230,8 +264,10 @@ async function encodeToWebp(source, destination, basename) {
   const out = await runPython('webp.py', [
     source,
     destination,
-    '--max-px', String(maxPx),
-    '--max-bytes', String(maxBytes),
+    '--max-px',
+    String(maxPx),
+    '--max-bytes',
+    String(maxBytes),
   ]);
   return JSON.parse(out);
 }
@@ -245,7 +281,10 @@ async function cmdDownload(rawFile, carSlug, basename) {
         'stop guessing: run `commons.mjs find "<Article title>"` and download only a file it listed.',
     );
   }
-  if (!meta.licenseType) throw new Error(`${file}: licence "${meta.licenseShortName}" is not in the schema enum — resolve by hand.`);
+  if (!meta.licenseType)
+    throw new Error(
+      `${file}: licence "${meta.licenseShortName}" is not in the schema enum — resolve by hand.`,
+    );
 
   const extension = path.extname(file).toLowerCase().replace('.jpeg', '.jpg') || '.jpg';
   /*
@@ -260,7 +299,10 @@ async function cmdDownload(rawFile, carSlug, basename) {
    */
   const isVector = extension === '.svg';
   const source = isVector ? meta.originalUrl : (meta.thumbUrl ?? meta.originalUrl);
-  const actualExtension = path.extname(new URL(source).pathname).toLowerCase().replace('.jpeg', '.jpg');
+  const actualExtension = path
+    .extname(new URL(source).pathname)
+    .toLowerCase()
+    .replace('.jpeg', '.jpg');
 
   /*
    * Brand logos do not live beside car photographs — they are
@@ -271,7 +313,7 @@ async function cmdDownload(rawFile, carSlug, basename) {
    */
   // Raster always lands as .webp whatever Commons served, because that is what
   // gets written; a vector keeps the extension of the URL actually fetched.
-  const storedExtension = isVector ? (actualExtension || extension) : '.webp';
+  const storedExtension = isVector ? actualExtension || extension : '.webp';
 
   const brand = /^brand:(.+)$/.exec(carSlug);
   const destination = brand
@@ -341,12 +383,16 @@ async function cmdDownload(rawFile, carSlug, basename) {
       title: file,
       sourceUrl: meta.pageUrl,
       licenseType: meta.licenseType,
-      ...(meta.licenseShortName?.match(/(\d\.\d)/) ? { licenseVersion: meta.licenseShortName.match(/(\d\.\d)/)[1] } : {}),
+      ...(meta.licenseShortName?.match(/(\d\.\d)/)
+        ? { licenseVersion: meta.licenseShortName.match(/(\d\.\d)/)[1] }
+        : {}),
       ...(meta.licenseUrl ? { licenseUrl: meta.licenseUrl } : {}),
     },
   };
   const measured = size ? `${size.width}x${size.height}` : 'vector (no pixel size)';
-  console.error(`wrote ${destination}  ${measured}  ${Math.round(bytes / 1024)} kB  ${meta.licenseShortName}`);
+  console.error(
+    `wrote ${destination}  ${measured}  ${Math.round(bytes / 1024)} kB  ${meta.licenseShortName}`,
+  );
   if (brand) {
     // The Commons licence describes the file's copyright. A marque badge is
     // used here on trademark nominative fair use, which is a different basis
@@ -386,9 +432,15 @@ function runPython(scriptName, args, stdin = null) {
     child.stdout.on('data', (d) => (out += d));
     child.stderr.on('data', (d) => (err += d));
     child.on('error', (e) =>
-      reject(new Error(`could not run python (${e.message}). The sheet needs Python with Pillow; it is authoring-time only and no part of the build or CI depends on it.`)),
+      reject(
+        new Error(
+          `could not run python (${e.message}). The sheet needs Python with Pillow; it is authoring-time only and no part of the build or CI depends on it.`,
+        ),
+      ),
     );
-    child.on('close', (code) => (code === 0 ? resolve(out.trim()) : reject(new Error(err.trim() || `python exited ${code}`))));
+    child.on('close', (code) =>
+      code === 0 ? resolve(out.trim()) : reject(new Error(err.trim() || `python exited ${code}`)),
+    );
     child.stdin.on('error', () => {});
     if (stdin !== null) child.stdin.end(stdin, 'utf8');
     else child.stdin.end();
@@ -397,51 +449,51 @@ function runPython(scriptName, args, stdin = null) {
 
 const [command, ...args] = process.argv.slice(2);
 try {
-async function cmdSheet(name, titles) {
-  if (!name || titles.length === 0) {
-    throw new Error('usage: commons.mjs sheet <name> "File:A.jpg" "File:B.jpg" …');
-  }
-  const meta = await fileMetadata(titles.map(asFileTitle));
-  const tiles = [];
-  const failed = [];
-  for (const [i, raw] of titles.entries()) {
-    const title = asFileTitle(raw);
-    const label = String(i + 1).padStart(2, '0');
-    const info = meta.get(title);
-    const url = info?.thumbUrl ?? info?.originalUrl;
-    if (!url) {
-      failed.push(`  ${label}  ${title} — not on Commons`);
-      continue;
+  async function cmdSheet(name, titles) {
+    if (!name || titles.length === 0) {
+      throw new Error('usage: commons.mjs sheet <name> "File:A.jpg" "File:B.jpg" …');
     }
-    try {
-      const response = await get(url);
-      tiles.push({ label, bytes: Buffer.from(await response.arrayBuffer()) });
-      console.log(`  ${label}  ${title}`);
-    } catch (error) {
-      failed.push(`  ${label}  ${title} — ${error.message}`);
+    const meta = await fileMetadata(titles.map(asFileTitle));
+    const tiles = [];
+    const failed = [];
+    for (const [i, raw] of titles.entries()) {
+      const title = asFileTitle(raw);
+      const label = String(i + 1).padStart(2, '0');
+      const info = meta.get(title);
+      const url = info?.thumbUrl ?? info?.originalUrl;
+      if (!url) {
+        failed.push(`  ${label}  ${title} — not on Commons`);
+        continue;
+      }
+      try {
+        const response = await get(url);
+        tiles.push({ label, bytes: Buffer.from(await response.arrayBuffer()) });
+        console.log(`  ${label}  ${title}`);
+      } catch (error) {
+        failed.push(`  ${label}  ${title} — ${error.message}`);
+      }
     }
-  }
-  if (failed.length) {
-    console.log('\ncould not fetch:');
-    for (const line of failed) console.log(line);
-  }
-  if (tiles.length === 0) throw new Error('nothing could be fetched; no sheet written');
+    if (failed.length) {
+      console.log('\ncould not fetch:');
+      for (const line of failed) console.log(line);
+    }
+    if (tiles.length === 0) throw new Error('nothing could be fetched; no sheet written');
 
-  const out = path.join(ROOT, '.cache', 'sheets', `${name}.webp`);
-  await mkdir(path.dirname(out), { recursive: true });
-  const job = JSON.stringify({
-    out,
-    tiles: tiles.map(({ label, bytes }) => ({ label, bytes_b64: bytes.toString('base64') })),
-  });
-  const result = JSON.parse(await runPython('sheet.py', [], job));
-  for (const skip of result.skipped) console.log(`  skipped ${skip}`);
-  console.log(
-    `\n${result.drawn} candidate(s): ${path.relative(ROOT, out)}\n` +
-      'Read the sheet, pick the number worth having, then `download` that one and ' +
-      'look at it properly — the sheet is triage and cannot show a watermark, a ' +
-      'plate, or which facelift it is.',
-  );
-}
+    const out = path.join(ROOT, '.cache', 'sheets', `${name}.webp`);
+    await mkdir(path.dirname(out), { recursive: true });
+    const job = JSON.stringify({
+      out,
+      tiles: tiles.map(({ label, bytes }) => ({ label, bytes_b64: bytes.toString('base64') })),
+    });
+    const result = JSON.parse(await runPython('sheet.py', [], job));
+    for (const skip of result.skipped) console.log(`  skipped ${skip}`);
+    console.log(
+      `\n${result.drawn} candidate(s): ${path.relative(ROOT, out)}\n` +
+        'Read the sheet, pick the number worth having, then `download` that one and ' +
+        'look at it properly — the sheet is triage and cannot show a watermark, a ' +
+        'plate, or which facelift it is.',
+    );
+  }
 
   if (command === 'find') await cmdFind(args[0]);
   else if (command === 'cat') await cmdCat(args[0]);
@@ -449,7 +501,9 @@ async function cmdSheet(name, titles) {
   else if (command === 'sheet') await cmdSheet(args[0], args.slice(1));
   else if (command === 'download') await cmdDownload(args[0], args[1], args[2] ?? 'hero');
   else {
-    console.error('usage: commons.mjs find "Article" | sheet <name> "File:A.jpg" … | cat "Category" | licence "File:X.jpg" | download "File:X.jpg" <car-slug> <basename>  (basename is a filename: hero, gallery-1, gallery-2; for a marque logo pass brand:<brand-id> as the slug)');
+    console.error(
+      'usage: commons.mjs find "Article" | sheet <name> "File:A.jpg" … | cat "Category" | licence "File:X.jpg" | download "File:X.jpg" <car-slug> <basename>  (basename is a filename: hero, gallery-1, gallery-2; for a marque logo pass brand:<brand-id> as the slug)',
+    );
     process.exitCode = 1;
   }
 } catch (error) {

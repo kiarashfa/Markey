@@ -30,33 +30,29 @@ const { hasWindTunnel = true } = Astro.props as Props;
     >
       2D readout
     </button>
-    {
-      hasWindTunnel && (
-        <button
-          type="button"
-          role="tab"
-          data-tab="tunnel"
-          aria-selected="false"
-          aria-controls="panel-tunnel"
-          class="border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150"
-        >
-          Wind tunnel
-        </button>
-      )
-    }
+    {hasWindTunnel && (
+      <button
+        type="button"
+        role="tab"
+        data-tab="tunnel"
+        aria-selected="false"
+        aria-controls="panel-tunnel"
+        class="border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150"
+      >
+        Wind tunnel
+      </button>
+    )}
   </div>
 
   <div id="panel-readout" role="tabpanel" data-panel="readout" class="mt-6">
     <slot name="readout" />
   </div>
 
-  {
-    hasWindTunnel && (
-      <div id="panel-tunnel" role="tabpanel" data-panel="tunnel" class="mt-6" hidden>
-        <slot name="tunnel" />
-      </div>
-    )
-  }
+  {hasWindTunnel && (
+    <div id="panel-tunnel" role="tabpanel" data-panel="tunnel" class="mt-6" hidden>
+      <slot name="tunnel" />
+    </div>
+  )}
 </div>
 
 <style>

@@ -37,9 +37,7 @@ function trimSlashes(value: string): string {
  */
 export function href(...segments: (string | number)[]): string {
   const base = trimSlashes(BASE);
-  const parts = segments
-    .map((s) => trimSlashes(String(s)))
-    .filter((s) => s.length > 0);
+  const parts = segments.map((s) => trimSlashes(String(s))).filter((s) => s.length > 0);
   const all = [base, ...parts].filter((s) => s.length > 0);
   return `/${all.join('/')}/`.replace(/\/{2,}/g, '/');
 }
@@ -50,9 +48,7 @@ export function href(...segments: (string | number)[]): string {
  */
 export function assetHref(...segments: (string | number)[]): string {
   const base = trimSlashes(BASE);
-  const parts = segments
-    .map((s) => trimSlashes(String(s)))
-    .filter((s) => s.length > 0);
+  const parts = segments.map((s) => trimSlashes(String(s))).filter((s) => s.length > 0);
   const all = [base, ...parts].filter((s) => s.length > 0);
   return `/${all.join('/')}`.replace(/\/{2,}/g, '/');
 }
@@ -87,5 +83,4 @@ export const brandHref = (id: string) => href('brands', id);
  * A taxonomy page. `axis` is the vocabulary's `urlPrefix`, not its display
  * name — these seven paths are fixed.
  */
-export const taxonomyHref = (axis: string, term?: string) =>
-  term ? href(axis, term) : href(axis);
+export const taxonomyHref = (axis: string, term?: string) => (term ? href(axis, term) : href(axis));

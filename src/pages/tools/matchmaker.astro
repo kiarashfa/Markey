@@ -23,10 +23,16 @@ const terms = (list: { id: string; label: string; description?: string }[]) =>
   <header>
     <h1 class="type-title text-[clamp(1.75rem,5vw,2.5rem)]">Matchmaker</h1>
     <p class="type-body mt-3 text-ink-secondary">
-      Dealbreakers rule cars out; preferences put what is left in an order. The
-      percentage compares the survivors against each other, not against an
-      abstract ideal. For filtering without an opinion about the order, use{' '}
-      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('tools', 'guided-browse')}>Guided Browse</a>.
+      Dealbreakers rule cars out; preferences put what is left in an order. The percentage compares
+      the survivors against each other, not against an abstract ideal. For filtering without an
+      opinion about the order, use{' '}
+      <a
+        class="underline decoration-line underline-offset-4 hover:text-ink"
+        href={href('tools', 'guided-browse')}
+      >
+        Guided Browse
+      </a>
+      .
     </p>
   </header>
 

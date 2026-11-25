@@ -29,7 +29,12 @@ export default {
       family: 'Barlow Semi Condensed',
       weight: 700,
       tracking: -1,
-      files: [{ path: fontsource('barlow-semi-condensed', 'barlow-semi-condensed-latin-700-normal.woff'), weight: 700 }],
+      files: [
+        {
+          path: fontsource('barlow-semi-condensed', 'barlow-semi-condensed-latin-700-normal.woff'),
+          weight: 700,
+        },
+      ],
     },
     body: {
       family: 'Barlow',

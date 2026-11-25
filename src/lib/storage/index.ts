@@ -34,12 +34,9 @@ export type StorageFailure =
   | 'failed-validation';
 
 export type ReadResult<T> =
-  | { ok: true; data: T }
-  | { ok: false; reason: StorageFailure; message: string };
+  { ok: true; data: T } | { ok: false; reason: StorageFailure; message: string };
 
-export type WriteResult =
-  | { ok: true }
-  | { ok: false; reason: StorageFailure; message: string };
+export type WriteResult = { ok: true } | { ok: false; reason: StorageFailure; message: string };
 
 /** Human-readable, and deliberately non-alarming where nothing is lost. */
 export const FAILURE_MESSAGES: Record<StorageFailure, string> = {

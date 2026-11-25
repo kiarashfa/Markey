@@ -36,8 +36,17 @@ interface Props {
   stats?: Stat[];
 }
 
-const { title, eyebrow, subtitle, accentColor, brandName, brandUrl, brandLogo, hero, stats = [] } =
-  Astro.props;
+const {
+  title,
+  eyebrow,
+  subtitle,
+  accentColor,
+  brandName,
+  brandUrl,
+  brandLogo,
+  hero,
+  stats = [],
+} = Astro.props;
 ---
 
 <div class="relative overflow-hidden" style={`--brand-accent: ${accentColor};`}>
@@ -60,70 +69,59 @@ const { title, eyebrow, subtitle, accentColor, brandName, brandUrl, brandLogo, h
     style="background: linear-gradient(160deg, color-mix(in oklab, var(--brand-accent) 26%, var(--color-surface-0)) 0%, var(--color-surface-0) 72%);
            -webkit-mask-image: linear-gradient(to bottom, black 0%, black 45%, transparent 100%);
            mask-image: linear-gradient(to bottom, black 0%, black 45%, transparent 100%);"
-  >
-  </div>
+  ></div>
 
   <div class="relative mx-auto w-full max-w-(--layout-max) px-(--layout-gutter) py-10 sm:py-14">
-    <div class={`grid gap-8 lg:items-center ${hero ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)]' : ''}`}>
+    <div
+      class={`grid gap-8 lg:items-center ${hero ? 'lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)]' : ''}`}
+    >
       <div class="min-w-0">
         <div class="flex items-center gap-3">
-          {
-            brandLogo && brandName && (
-              <>
-                {brandUrl ? (
-                  <a href={brandUrl} class="pressable" aria-label={brandName}>
-                    <BrandBadge logo={brandLogo} brandName={brandName} size="md" onColor />
-                  </a>
-                ) : (
+          {brandLogo && brandName && (
+            <>
+              {brandUrl ? (
+                <a href={brandUrl} class="pressable" aria-label={brandName}>
                   <BrandBadge logo={brandLogo} brandName={brandName} size="md" onColor />
-                )}
-              </>
-            )
-          }
-          {
-            eyebrow && (
-              <p class="text-xs font-medium uppercase tracking-[0.14em] text-ink-secondary">
-                {eyebrow}
-              </p>
-            )
-          }
+                </a>
+              ) : (
+                <BrandBadge logo={brandLogo} brandName={brandName} size="md" onColor />
+              )}
+            </>
+          )}
+          {eyebrow && (
+            <p class="text-xs font-medium uppercase tracking-[0.14em] text-ink-secondary">
+              {eyebrow}
+            </p>
+          )}
         </div>
 
         <h1 class="type-display mt-5 text-[clamp(2rem,7vw,3.5rem)]">{title}</h1>
 
-        {
-          subtitle && (
-            <p class="type-body mt-3 text-base text-ink-secondary sm:text-lg">
-              {subtitle}
-            </p>
-          )
-        }
+        {subtitle && (
+          <p class="type-body mt-3 text-base text-ink-secondary sm:text-lg">{subtitle}</p>
+        )}
 
-        {
-          stats.length > 0 && (
-            <dl class="mt-7 flex flex-wrap gap-x-8 gap-y-4">
-              {stats.map((stat) => (
-                <div class="min-w-0">
-                  <dt class="text-xs uppercase tracking-wide text-ink-muted">{stat.label}</dt>
-                  <dd class="type-data mt-1 text-lg font-semibold tabular-nums">{stat.value}</dd>
-                </div>
-              ))}
-            </dl>
-          )
-        }
+        {stats.length > 0 && (
+          <dl class="mt-7 flex flex-wrap gap-x-8 gap-y-4">
+            {stats.map((stat) => (
+              <div class="min-w-0">
+                <dt class="text-xs uppercase tracking-wide text-ink-muted">{stat.label}</dt>
+                <dd class="type-data mt-1 text-lg font-semibold tabular-nums">{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </div>
 
-      {
-        hero && (
-          <ImageFigure
-            image={hero}
-            priority
-            showCaption={false}
-            sizes="(min-width: 64rem) 22rem, 100vw"
-            imgClass="w-full rounded-xl border border-line/60 bg-surface-1 object-cover shadow-lg"
-          />
-        )
-      }
+      {hero && (
+        <ImageFigure
+          image={hero}
+          priority
+          showCaption={false}
+          sizes="(min-width: 64rem) 22rem, 100vw"
+          imgClass="w-full rounded-xl border border-line/60 bg-surface-1 object-cover shadow-lg"
+        />
+      )}
     </div>
   </div>
 </div>

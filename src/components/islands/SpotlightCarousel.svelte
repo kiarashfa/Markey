@@ -44,11 +44,7 @@
    * that kept the build's cars from being seen.
    */
 
-  import {
-    clampWithRubberband,
-    snapTarget,
-    velocityFrom,
-  } from '../../lib/motion/gesture.ts';
+  import { clampWithRubberband, snapTarget, velocityFrom } from '../../lib/motion/gesture.ts';
   import { featuredSlice } from '../../lib/showcase.ts';
 
   interface SpotlightStat {
@@ -191,12 +187,7 @@
       }
     }
 
-    offset = clampWithRubberband(
-      startOffset + delta,
-      -(cars.length - 1) * width,
-      0,
-      width,
-    );
+    offset = clampWithRubberband(startOffset + delta, -(cars.length - 1) * width, 0, width);
     applyTransform();
 
     samples.push({ x: event.clientX, t: performance.now() });
@@ -349,9 +340,7 @@
                         draggable="false"
                       />
                     </span>
-                    <p
-                      class="text-xs font-medium uppercase tracking-[0.14em] text-ink-secondary"
-                    >
+                    <p class="text-xs font-medium uppercase tracking-[0.14em] text-ink-secondary">
                       {car.kicker}
                     </p>
                   </div>
@@ -410,7 +399,9 @@
     </div>
 
     {#if multiple}
-      <div class="mx-auto flex w-full max-w-(--layout-max) items-center gap-2 px-(--layout-gutter) pb-6">
+      <div
+        class="mx-auto flex w-full max-w-(--layout-max) items-center gap-2 px-(--layout-gutter) pb-6"
+      >
         <button
           type="button"
           class="pressable inline-flex size-9 items-center justify-center rounded-full border border-line bg-surface-0/80 backdrop-blur transition-colors duration-150 hover:bg-surface-1 disabled:opacity-40"
@@ -430,7 +421,10 @@
           <span aria-hidden="true">&rarr;</span>
         </button>
 
-        <span class="type-data w-12 shrink-0 text-center text-xs tabular-nums text-ink-secondary" aria-hidden="true">
+        <span
+          class="type-data w-12 shrink-0 text-center text-xs tabular-nums text-ink-secondary"
+          aria-hidden="true"
+        >
           {index + 1} / {cars.length}
         </span>
 
@@ -452,8 +446,14 @@
                 aria-label={`Show ${car.name}`}
                 aria-current={i === index ? 'true' : undefined}
               >
-                <span class="block w-full truncate text-[0.625rem] font-medium uppercase tracking-[0.12em] text-ink-muted">{car.kicker}</span>
-                <span class={`block w-full truncate text-sm ${i === index ? 'text-ink' : 'text-ink-secondary group-hover:text-ink'}`}>{car.name}</span>
+                <span
+                  class="block w-full truncate text-[0.625rem] font-medium uppercase tracking-[0.12em] text-ink-muted"
+                  >{car.kicker}</span
+                >
+                <span
+                  class={`block w-full truncate text-sm ${i === index ? 'text-ink' : 'text-ink-secondary group-hover:text-ink'}`}
+                  >{car.name}</span
+                >
                 <span
                   aria-hidden="true"
                   class="block h-0.5 w-full origin-left rounded-full transition-[transform,background-color] duration-200 ease-out"
