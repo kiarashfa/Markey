@@ -37,7 +37,7 @@ Barlow and Barlow Semi Condensed are also used to draw the social preview card (
 | [US National Highway Traffic Safety Administration, vPIC](https://vpic.nhtsa.dot.gov) | vehicle data (16 references) | public domain (US Government work), as recorded on each reference |
 | [Natural Resources Canada, open.canada.ca](https://open.canada.ca) | vehicle data (1 reference) | Open Government Licence - Canada, as recorded on the reference |
 | [Rijksdienst voor het Wegverkeer (RDW), opendata.rdw.nl](https://opendata.rdw.nl) | vehicle data (4 references) | Dutch open government data: 2 recorded as public domain and 2 as CC0 |
-| Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only; the page address is sent without query string or fragment | Google's terms apply |
+| Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only, and only after the visitor accepts analytics in the cookie bar; the page address is sent without query string or fragment | Google's terms apply |
 
 The site makes no other runtime call to a third party. Everything else it fetches comes from its own origin. Citations are shown per page as a numbered reference list; the shared bibliography is `src/data/references.json`.
 

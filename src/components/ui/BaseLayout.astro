@@ -11,6 +11,7 @@
  */
 import Header from './Header.astro';
 import Footer from './Footer.astro';
+import ConsentBar from '../ConsentBar.astro';
 import { absoluteHref, assetHref } from '../../lib/content/href.ts';
 import { THEME_INIT_SCRIPT } from '../../lib/theme.ts';
 import '../../styles/global.css';
@@ -38,9 +39,6 @@ const { title, description, noindex = false, accentColor, bleed = false, searchK
 
 const canonical = absoluteHref(Astro.site, Astro.url.pathname);
 const fullTitle = title === 'Markey' ? 'Markey · Car encyclopedia' : `${title} · Markey`;
-
-/** Site analytics. The measurement ID is public by design, and this is the only place it is written. */
-const GA_ID = 'G-HVVP7F7NRF';
 
 /*
  * The link-preview card, drawn by `npm run brand` from the site's own mark and
@@ -98,16 +96,6 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <meta name="twitter:description" content={ogDescription} />
     <meta name="twitter:image" content={ogImage} />
 
-    {import.meta.env.PROD && (
-      <>
-        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} />
-        {/* The path only: a query string or hash can carry what a reader shared, and it stays theirs. */}
-        <script
-          is:inline
-          set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${JSON.stringify(GA_ID)},{page_location:location.origin+location.pathname});`}
-        />
-      </>
-    )}
     {/* Structured data. A named slot so it lands in <head>. */}
     <slot name="jsonld" />
     <slot name="head" />
@@ -145,5 +133,6 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
       )}
     </main>
     <Footer />
+    <ConsentBar />
   </body>
 </html>
