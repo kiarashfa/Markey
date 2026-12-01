@@ -1,54 +1,31 @@
-name: Deploy to GitHub Pages
-
 # Three jobs, in order:
-#   verify  → the integrity checks must still catch known-bad content, + type check
-#   build   → withastro/action, which runs the gated `npm run build`
-#   deploy  → actions/deploy-pages
+#   verify: the integrity checks must still catch known-bad content, plus the type check
+#   build:  the gated `npm run build`, then dist/ is uploaded as the Pages artifact
+#   deploy: actions/deploy-pages
 #
-# ── One thing must be done by hand, once ────────────────────────────────────
-# Repo Settings → Pages → Source must be set to "GitHub Actions" (not "Deploy
-# from a branch"). Until it is, `verify` and `build` pass and `deploy` fails
-# with "Not Found" or "Pages site not configured" — a confusing error for a
-# correct workflow. It is a UI change and cannot be made from here.
+# One thing must be done by hand, once: Repo Settings, Pages, Source must be set to
+# "GitHub Actions" (not "Deploy from a branch"). Until it is, `verify` and `build` pass and
+# `deploy` fails with "Not Found" or "Pages site not configured". It is a UI change.
+
+name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
-  # The verify gate runs on branches too, so a mistake is caught before it
-  # reaches main. `build` and `deploy` are skipped there — see their `if:`.
-  pull_request:
-    branches: [main]
-  # Lets a deploy be re-run without a commit, which is exactly what is needed
-  # when the fix was the Pages setting rather than the code.
   workflow_dispatch:
 
-# Least privilege: only the deploy job gets pages/id-token, granted there.
 permissions:
   contents: read
 
-# Serialised per branch rather than globally: two pushes to main must not
-# deploy over each other, but a pull-request check has no reason to hold up a
-# deploy of main. `cancel-in-progress: false` because a half-finished deploy is
-# worse than a queued one.
+# One deployment at a time. A running deploy finishes, so Pages is never left half-published.
 concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  # The gate that proves the integrity checks themselves still work.
-  #
-  # `check:self` runs the checks against `test-fixtures/broken-content/`, a set
-  # of deliberately broken entries, and fails if any of them is *not* caught.
-  # A check that has silently stopped catching problems is worse than no check,
-  # because the green build is then a claim nobody is testing.
-  #
-  # `npm run test` also runs inside the gated build below. The duplication is
-  # deliberate and cheap (~25 s): it keeps this job a complete, readable answer
-  # to "is this code sound", and stops a failing test from ever reaching a
-  # build attempt.
   verify:
-    runs-on: ubuntu-latest
     timeout-minutes: 15
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
@@ -59,6 +36,10 @@ jobs:
 
       - run: npm ci
 
+      # `check:self` runs the checks against known-bad fixtures and fails if any of them is not
+      # caught: a check that has silently stopped catching problems is worse than none.
+      # `npm run test` also runs inside the gated build below. The duplication is deliberate and
+      # cheap: it keeps this job a complete answer to "is this code sound".
       - name: Unit tests
         run: npm run test
 
@@ -70,28 +51,37 @@ jobs:
 
   build:
     needs: verify
-    # A pull request is verified, not published. Nothing is deployed until the
-    # change is on main.
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
     timeout-minutes: 20
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
-      # Runs `npm run build` — the full gated pipeline
-      # (test → check:content → astro build → postbuild:index → check:site) —
-      # and uploads dist/ as the Pages artifact. `npm run build` is this
-      # action's default command for npm, so the gate is not bypassed.
-      - uses: withastro/action@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 26
-          package-manager: npm
+          cache: npm
+
+      - run: npm ci
+
+      # Keep the Astro cache (optimised images, content data) between runs.
+      - uses: actions/cache@v6
+        with:
+          path: node_modules/.astro
+          key: astro-${{ runner.os }}-${{ github.sha }}
+          restore-keys: astro-${{ runner.os }}-
+
+      # Runs the full gated pipeline (test, check:content, astro build, postbuild:index, check:site).
+      - run: npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+          include-hidden-files: true
 
   deploy:
     needs: build
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
     timeout-minutes: 10
+    runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
