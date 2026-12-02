@@ -35,33 +35,107 @@ const ways = [
 ];
 ---
 
-<BaseLayout title="Not found" description="No page lives at this address." noindex>
-  <div class="mx-auto grid max-w-[44rem] justify-items-center pb-20 pt-10 text-center sm:pt-16">
-    <p class="mb-4 text-[13px] tracking-[0.34em] text-ink-muted tabular-nums">404</p>
-    <h1 class="type-display text-5xl sm:text-6xl">Not found</h1>
-    <p class="mt-4 max-w-[34rem] text-lg text-ink-secondary [text-wrap:balance]">{quip}</p>
+<BaseLayout title="Not found" description="There is no page at this address." noindex>
+  <div class="nf mx-auto grid max-w-[64rem] items-center gap-12 pb-20 pt-10 md:min-h-[64vh] md:grid-cols-[minmax(0,1fr)_25rem] md:gap-16 md:pt-14">
+    <div class="nf-text">
+      <p class="mb-4 text-[13px] tracking-[0.34em] text-ink-muted tabular-nums">404</p>
+      <h1 class="type-display text-5xl sm:text-6xl">Not found</h1>
+      <p class="mt-4 max-w-[34rem] text-lg text-ink-secondary [text-wrap:balance]">{quip}</p>
 
-    <nav
-      class="mt-10 flex w-full flex-wrap justify-center gap-x-7 gap-y-2.5 border-t border-line pt-8"
-      aria-label="Ways out"
-    >
-      {ways.map((w) => (
+      <nav
+        class="mt-9 flex flex-wrap gap-x-7 gap-y-2.5 border-t border-line pt-7"
+        aria-label="Ways out"
+      >
+        {ways.map((w) => (
+          <a
+            href={w.url}
+            class="type-title border-b border-transparent pb-[3px] text-lg text-ink transition-colors hover:border-[var(--brand-accent)]"
+          >
+            {w.label}
+          </a>
+        ))}
+      </nav>
+
+      <p class="mt-7 max-w-[34rem] text-sm leading-relaxed text-ink-muted">
+        Or{' '}
         <a
-          href={w.url}
-          class="type-title border-b border-transparent pb-[3px] text-lg text-ink transition-colors hover:border-[var(--brand-accent)]"
+          class="underline decoration-line underline-offset-4 hover:text-ink"
+          href={href('search')}
         >
-          {w.label}
+          search
         </a>
-      ))}
-    </nav>
+        : it finds alternative names and spellings as well as model titles, which is very likely
+        what brought you here.
+      </p>
+    </div>
 
-    <p class="mt-7 max-w-[38rem] text-sm leading-relaxed text-ink-muted">
-      Or{' '}
-      <a class="underline decoration-line underline-offset-4 hover:text-ink" href={href('search')}>
-        search
-      </a>
-      : it finds alternative names and spellings as well as model titles, which is very likely what
-      brought you here.
-    </p>
+    <!-- A motorway sign: the distance to the page you wanted is 404 km, and the way back is marked. -->
+    <svg viewBox="0 0 440 440" class="nf-art mx-auto w-full max-w-[25rem]" aria-hidden="true">
+      <g class="text-line-strong" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M150 330v90M290 330v90" stroke-width="10" />
+        <path d="M30 420h380" stroke-width="4" />
+        <path d="M50 420L190 360M390 420L250 360" stroke-width="2" />
+      </g>
+      <rect
+        x="30"
+        y="50"
+        width="380"
+        height="280"
+        rx="16"
+        fill="#12365a"
+        stroke="#ffffff"
+        stroke-width="4"
+      />
+      <rect
+        x="42"
+        y="62"
+        width="356"
+        height="256"
+        rx="10"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1.5"
+        opacity="0.6"
+      />
+      <text
+        x="220"
+        y="146"
+        text-anchor="middle"
+        fill="#ffffff"
+        font-size="82"
+        font-weight="700"
+        font-family="Barlow Semi Condensed, sans-serif"
+      >
+        404
+        <tspan font-size="34" dx="8">
+          km
+        </tspan>
+      </text>
+      <text x="220" y="182" text-anchor="middle" fill="#cfe3f7" font-size="20">
+        Page not found
+      </text>
+      <g fill="#ffffff" font-size="23" font-weight="600">
+        <text x="68" y="226">
+          Cars
+        </text>
+        <text x="68" y="264">
+          Brands
+        </text>
+        <text x="68" y="302">
+          Compare
+        </text>
+      </g>
+      <g
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M352 232v-22M342 220l10-10 10 10" />
+        <path d="M342 274l22-20M348 254h16v16" />
+        <path d="M342 300h26M358 290l10 10-10 10" />
+      </g>
+    </svg>
   </div>
 </BaseLayout>

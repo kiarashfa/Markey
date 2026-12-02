@@ -38,6 +38,8 @@ interface Props {
 const { title, description, noindex = false, accentColor, bleed = false, searchKind } = Astro.props;
 
 const canonical = absoluteHref(Astro.site, Astro.url.pathname);
+// The 404 is the one noindex page with no canonical: every other page carries exactly one.
+const isNotFound = /\/404(\.html)?\/?$/.test(Astro.url.pathname);
 const fullTitle = title === 'Markey' ? 'Markey · Car encyclopedia' : `${title} · Markey`;
 
 /*
@@ -72,14 +74,14 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <script is:inline set:html={THEME_INIT_SCRIPT} />
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
-    <link rel="canonical" href={canonical} />
+    {!isNotFound && <link rel="canonical" href={canonical} />}
     <link rel="icon" href={assetHref('favicon.ico')} sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href={assetHref('favicon.svg')} />
     <link rel="apple-touch-icon" href={assetHref('apple-touch-icon.png')} />
     <link rel="manifest" href={assetHref('site.webmanifest')} />
     <meta name="theme-color" content={THEME_COLOR.light} />
     <script is:inline set:html={themeColorSync} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    {noindex && <meta name="robots" content="noindex" />}
     <meta name="generator" content={Astro.generator} />
 
     <meta property="og:type" content="website" />
