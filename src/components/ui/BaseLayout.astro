@@ -73,6 +73,7 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
+    <link rel="icon" href={assetHref('favicon.ico')} sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href={assetHref('favicon.svg')} />
     <link rel="apple-touch-icon" href={assetHref('apple-touch-icon.png')} />
     <link rel="manifest" href={assetHref('site.webmanifest')} />
