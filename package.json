@@ -4,11 +4,10 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "astro dev",
-    "start": "astro dev",
     "build": "npm run test && npm run check:content && astro build && npm run postbuild:index && npm run check:site && npm run check:assets",
     "build:fast": "astro build",
     "preview": "astro preview",
