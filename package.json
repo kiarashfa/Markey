@@ -1,7 +1,7 @@
 {
   "name": "markey",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "private": true,
   "engines": {
     "node": ">=26"
