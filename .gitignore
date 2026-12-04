@@ -41,3 +41,5 @@ plan/
 
 # Authoring scratch: contact sheets for choosing images.
 .cache/
+tests/e2e/.results/
+tests/e2e/.report/

@@ -443,7 +443,7 @@
                 type="button"
                 class="group flex max-w-[11rem] flex-col items-start gap-1 rounded-md px-2.5 pb-1.5 pt-1 text-left transition-colors duration-150 hover:bg-surface-0/60"
                 onclick={() => goTo(i)}
-                aria-label={`Show ${car.name}`}
+                aria-label={`${car.kicker} ${car.name}, show`}
                 aria-current={i === index ? 'true' : undefined}
               >
                 <span

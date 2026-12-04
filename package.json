@@ -24,7 +24,8 @@
     "brand:icons": "node scripts/brand/icons.mjs",
     "check:layout": "node scripts/integrity/layout.mjs",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.5",
@@ -39,10 +40,12 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.3",
     "pagefind": "^1.5.2",
-    "playwright-core": "^1.64.1",
+    "playwright-core": "1.65.1",
     "prettier": "3.9.10",
     "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-svelte": "4.1.1",
