@@ -18,7 +18,8 @@
    * allowlist rather than by this component remembering to be careful.
    */
   import GarageSlot from './GarageSlot.svelte';
-  import { read, write, isStorageAvailable } from '../../lib/storage/index.ts';
+  import { cloudState, markChanged } from '../../lib/cloud/state.ts';
+  import { read, write, isStorageAvailable, storageKey } from '../../lib/storage/index.ts';
   import { depreciate, depreciationCurve } from '../../lib/math/depreciation.ts';
   import {
     CAPACITY_TIERS,
@@ -42,6 +43,7 @@
     type Garage,
     type GarageEntry,
   } from '../../lib/garage/model.ts';
+  import { GARAGE_REPLACED_EVENT, stampChange } from '../../lib/garage/sync.ts';
   import type { CatalogueCar } from '../../lib/content/catalogue.ts';
 
   let { cars }: { cars: CatalogueCar[] } = $props();
@@ -95,11 +97,23 @@
   );
 
   function persist(next: Garage) {
-    garage = next;
-    const result = write(GARAGE_FEATURE, GARAGE_VERSION, next);
+    // Stamped against what is stored (not what is on screen, which may be a shared garage), so
+    // cloud save can tell which device changed what and keep a removed car removed.
+    const stored = read(GARAGE_FEATURE, GARAGE_VERSION, isGarage);
+    garage = stampChange(stored.ok ? stored.data : null, next, Date.now());
+    const result = write(GARAGE_FEATURE, GARAGE_VERSION, garage);
     // Never a silent failure. A garage that quietly forgets is
     // the worst possible outcome for a feature whose job is remembering.
     notice = result.ok ? null : result.message;
+    // Tells cloud save there is something new to keep (and updates the dot in the header).
+    if (result.ok) markChanged();
+  }
+
+  /** The garage changed behind this page's back: cloud save merged a copy in, or another tab wrote. */
+  function reload() {
+    const stored = read(GARAGE_FEATURE, GARAGE_VERSION, isGarage);
+    if (stored.ok) garage = stored.data;
+    if (selectedUid && !garage.entries.some((e) => e.uid === selectedUid)) selectedUid = null;
   }
 
   // --- actions -------------------------------------------------------------
@@ -286,6 +300,23 @@
     else if (stored.reason !== 'not-found' && stored.reason !== 'unavailable') {
       notice = stored.message;
     }
+  });
+
+  // Cloud save: a copy merged in from the cloud, or another tab, shows here at once. The garage
+  // is only ever changed on this page, so this is also where cloud save keeps it current (and
+  // looks for a save from another device). The cloud code loads only when one is connected.
+  $effect(() => {
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === storageKey(GARAGE_FEATURE, GARAGE_VERSION)) reload();
+    };
+    addEventListener(GARAGE_REPLACED_EVENT, reload);
+    addEventListener('storage', onStorage);
+    if (cloudState())
+      void import('../../lib/cloud/index.ts').then((cloud) => cloud.startAutoSave());
+    return () => {
+      removeEventListener(GARAGE_REPLACED_EVENT, reload);
+      removeEventListener('storage', onStorage);
+    };
   });
 
   const money = (v: number) => Math.round(v).toLocaleString('en-GB');

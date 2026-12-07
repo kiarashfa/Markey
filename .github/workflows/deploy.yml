@@ -71,7 +71,12 @@ jobs:
           restore-keys: astro-${{ runner.os }}-
 
       # Runs the full gated pipeline (test, check:content, astro build, postbuild:index, check:site).
+      # The two cloud save ids are public by design and come from the repository variables of the
+      # same names; without them the cloud buttons are hidden.
       - run: npm run build
+        env:
+          GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+          DROPBOX_APP_KEY: ${{ vars.DROPBOX_APP_KEY }}
 
       - name: Browser tests
         run: npm run test:e2e

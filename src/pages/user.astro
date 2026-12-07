@@ -1,0 +1,34 @@
+---
+/**
+ * `/user/`: your profile, and where Dropbox sends the visitor back after connecting
+ * (its redirect address is this page, `https://kiarashfa.github.io/Markey/user/`).
+ *
+ * Like `/garage/`, the page holds nothing but the visitor's own state, so it is `noindex`, left
+ * out of the sitemap (`NOINDEX_PATHS` in `astro.config.ts`) and not blocked in robots.txt.
+ */
+import Profile from '../components/islands/Profile.svelte';
+import BaseLayout from '../components/ui/BaseLayout.astro';
+import { href } from '../lib/content/href.ts';
+---
+
+<BaseLayout
+  title="Your profile"
+  description="What this browser keeps for you, and your cloud save in your own Google Drive or Dropbox. No account, no server."
+  noindex
+>
+  <header>
+    <h1 class="type-title text-[clamp(1.75rem,5vw,2.5rem)]">Your profile</h1>
+    <p class="type-body mt-3 text-ink-secondary">
+      Markey has no account. Your profile is what this browser keeps for you, and an optional cloud
+      save that carries it to your other devices.
+    </p>
+  </header>
+
+  <Profile client:only="svelte" garagePath={href('garage')} aboutPath={href('about')} />
+
+  <noscript>
+    <p class="mt-6 rounded-xl border border-line bg-surface-1 p-4 text-sm text-ink-secondary">
+      Your profile lives in this browser and needs JavaScript. Nothing else on Markey does.
+    </p>
+  </noscript>
+</BaseLayout>

@@ -62,11 +62,20 @@ export interface GarageEntry {
   nickname?: string;
   addedAt: string;
   ownership?: Ownership;
+  /**
+   * When this entry last changed in any browser (ms since 1970). Cloud save uses it to pick the
+   * newer copy of a car two devices both edited. Stamped by `stampChange()`; never shown.
+   */
+  changedAt?: number;
 }
 
 export interface Garage {
   capacity: Capacity;
   entries: GarageEntry[];
+  /** Cars removed on purpose, so a cloud merge keeps the removal. Newest first, capped. */
+  removed?: { uid: string; at: number }[];
+  /** When the capacity was last chosen (ms), for the same merge. */
+  stamps?: { capacity?: number };
 }
 
 export function emptyGarage(capacity: Capacity = 10): Garage {
@@ -244,7 +253,7 @@ export function setCapacity(
 ): { garage: Garage; evicted: GarageEntry[] } {
   const kept = garage.entries.filter((e) => e.slot < capacity);
   const evicted = garage.entries.filter((e) => e.slot >= capacity);
-  return { garage: { capacity, entries: kept }, evicted };
+  return { garage: { ...garage, capacity, entries: kept }, evicted };
 }
 
 // ---------------------------------------------------------------------------

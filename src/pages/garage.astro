@@ -12,12 +12,12 @@
  */
 import ToolIsland from '../components/islands/ToolIsland.svelte';
 import BaseLayout from '../components/ui/BaseLayout.astro';
-import { assetHref } from '../lib/content/href.ts';
+import { assetHref, href } from '../lib/content/href.ts';
 ---
 
 <BaseLayout
   title="My Garage"
-  description="Park the cars you like into numbered bays, and optionally track the ones you own. Everything stays in your browser."
+  description="Park the cars you like into numbered bays, and optionally track the ones you own. Everything stays in your browser unless you turn on cloud save."
   noindex
 >
   <header>
@@ -28,8 +28,16 @@ import { assetHref } from '../lib/content/href.ts';
       changing anything else.
     </p>
     <p class="type-body mt-2 text-sm text-ink-muted">
-      All of it stays in this browser. There is no account, and no server to send it to. It leaves
-      only when you choose to share or back it up, and those two are deliberately different things.
+      All of it stays in this browser. There is no account, and no Markey server to send it to. It
+      leaves only when you choose to share it, back it up or turn on cloud save in your own Google
+      Drive or Dropbox (on{' '}
+      <a
+        class="underline decoration-line underline-offset-4 hover:decoration-ink"
+        href={href('user')}
+      >
+        your profile
+      </a>
+      ). Sharing and backing up are deliberately different things.
     </p>
   </header>
 

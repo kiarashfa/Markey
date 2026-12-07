@@ -146,11 +146,15 @@ for (const file of htmlFiles) {
 }
 
 // 4. secrets
+// The two cloud save ids are public by design (the browser needs them to start a sign-in), so
+// they are expected in the output. Every other value in .env is still a secret.
+const PUBLIC_BY_DESIGN = new Set(['GOOGLE_CLIENT_ID', 'DROPBOX_APP_KEY']);
 if (existsSync('.env')) {
   const secrets = readFileSync('.env', 'utf8')
     .split(/\r?\n/)
     .map((line) => line.match(/^\s*([A-Z0-9_]+)\s*=\s*"?([^"#\r\n]+?)"?\s*$/))
     .filter(Boolean)
+    .filter(([, key]) => !PUBLIC_BY_DESIGN.has(key))
     .filter(([, , value]) => value.length >= 8);
   if (secrets.length) {
     for (const file of files) {
