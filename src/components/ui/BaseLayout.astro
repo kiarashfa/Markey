@@ -11,6 +11,7 @@
  */
 import Header from './Header.astro';
 import Footer from './Footer.astro';
+import Backdrop from './Backdrop.astro';
 import ConsentBar from '../ConsentBar.astro';
 import { absoluteHref, assetHref } from '../../lib/content/href.ts';
 import { THEME_INIT_SCRIPT } from '../../lib/theme.ts';
@@ -104,9 +105,10 @@ const themeColorSync = `(()=>{const m=document.querySelector('meta[name="theme-c
     <slot name="head" />
   </head>
   <body
-    class="flex min-h-dvh flex-col bg-surface-0 text-ink"
+    class="flex min-h-dvh flex-col text-ink"
     style={accentColor ? `--brand-accent: ${accentColor};` : undefined}
   >
+    <Backdrop />
     <Header />
     {/*
       `data-pagefind-body` on <main> rather than nowhere.

@@ -272,13 +272,16 @@
 {#if cars.length > 0}
   <section
     bind:this={root}
-    class="relative isolate overflow-hidden border-b border-line"
+    class="relative isolate overflow-hidden"
     style={`--brand-accent: ${cars[index]?.accentColor ?? 'currentColor'};`}
     aria-roledescription="carousel"
     aria-label="Today's featured cars"
   >
     <!--
       One wash layer per car, cross-faded by opacity.
+
+      Each wash fades out through a mask, as the brand hero band does, so the
+      page background shows through where the carousel ends.
 
       Straight down, not at an angle: on a band far wider than it is tall an
       angled gradient reaches its last stop only in one bottom corner, and the
@@ -296,7 +299,7 @@
       <div
         aria-hidden="true"
         class="pointer-events-none absolute inset-0 -z-10 transition-opacity duration-500 ease-out"
-        style={`opacity: ${i === index ? 1 : 0}; background: linear-gradient(to bottom, color-mix(in oklab, ${car.accentColor} 30%, var(--color-surface-0)) 0%, var(--color-surface-0) 82%);`}
+        style={`opacity: ${i === index ? 1 : 0}; background: linear-gradient(to bottom, color-mix(in oklab, ${car.accentColor} 30%, var(--color-surface-0)) 0%, var(--color-surface-0) 82%); -webkit-mask-image: linear-gradient(to bottom, black 0%, black 45%, transparent 100%); mask-image: linear-gradient(to bottom, black 0%, black 45%, transparent 100%);`}
       ></div>
     {/each}
 
