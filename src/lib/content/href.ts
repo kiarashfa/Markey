@@ -7,7 +7,11 @@
  * silently drops the base path and 404s only in production.
  */
 
-const BASE = import.meta.env.BASE_URL;
+/**
+ * `import.meta.env` exists under Vite (dev server, build, browser) and not under bare Node, which
+ * runs the unit tests: there the base is the root, which is all a test needs.
+ */
+const BASE = import.meta.env?.BASE_URL ?? '/';
 
 /**
  * Where images are served from. Empty means "this repository", which is the

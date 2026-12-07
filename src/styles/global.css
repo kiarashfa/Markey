@@ -645,3 +645,97 @@
     }
   }
 }
+
+/* ──────────────────────────────────────────────────────────────────────────
+ * The profile circle (header and profile page): the person icon until there is a profile, then
+ * the picture or the initials on a colour, with the cloud save dot on its corner. Painted by
+ * `paintAvatar()` in `lib/profile/profile.ts`. White letters keep 4.5:1 on every colour.
+ * ────────────────────────────────────────────────────────────────────────── */
+.avatar-wrap {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+}
+.avatar {
+  --av: 32px;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--av);
+  height: var(--av);
+  overflow: hidden;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 9999px;
+  background: var(--color-surface-1);
+  color: var(--color-ink-secondary);
+  font-size: calc(var(--av) * 0.4);
+  font-weight: 700;
+  line-height: 1;
+}
+.avatar-icon {
+  width: 55%;
+  height: 55%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.avatar[data-kind] {
+  border-color: transparent;
+}
+.avatar[data-kind] .avatar-icon {
+  display: none;
+}
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.avatar[data-kind='initials'] {
+  background: #3451d1;
+  color: #fff;
+}
+.avatar[data-tint='blue'] {
+  background: #3451d1;
+}
+.avatar[data-tint='teal'] {
+  background: #0f766e;
+}
+.avatar[data-tint='green'] {
+  background: #2f7d32;
+}
+.avatar[data-tint='amber'] {
+  background: #a14b06;
+}
+.avatar[data-tint='rose'] {
+  background: #be185d;
+}
+.avatar[data-tint='violet'] {
+  background: #6d28d9;
+}
+.avatar[data-tint='slate'] {
+  background: #475569;
+}
+/* Cloud save state on the corner: green saved, amber waiting, red needs a sign-in. */
+.avatar-dot {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  display: none;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--color-surface-0);
+  border-radius: 9999px;
+}
+.avatar-dot[data-dot] {
+  display: block;
+}
+.avatar-dot[data-dot='saved'] {
+  background: var(--color-status-verified);
+}
+.avatar-dot[data-dot='pending'] {
+  background: var(--color-status-estimated);
+}
+.avatar-dot[data-dot='auth'] {
+  background: var(--color-status-conflicting);
+}

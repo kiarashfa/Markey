@@ -8,7 +8,7 @@
  */
 import Profile from '../components/islands/Profile.svelte';
 import BaseLayout from '../components/ui/BaseLayout.astro';
-import { href } from '../lib/content/href.ts';
+import { assetHref, href } from '../lib/content/href.ts';
 ---
 
 <BaseLayout
@@ -19,12 +19,18 @@ import { href } from '../lib/content/href.ts';
   <header>
     <h1 class="type-title text-[clamp(1.75rem,5vw,2.5rem)]">Your profile</h1>
     <p class="type-body mt-3 text-ink-secondary">
-      Markey has no account. Your profile is what this browser keeps for you, and an optional cloud
-      save that carries it to your other devices.
+      Your name, your picture and where your garage is kept. All of it lives in your save file,
+      never on a Markey server.
     </p>
   </header>
 
-  <Profile client:only="svelte" garagePath={href('garage')} aboutPath={href('about')} />
+  <Profile
+    client:only="svelte"
+    garagePath={href('garage')}
+    aboutPath={href('about')}
+    photosSrc={assetHref('profile-photos.json')}
+    creditsPath={href('attributions')}
+  />
 
   <noscript>
     <p class="mt-6 rounded-xl border border-line bg-surface-1 p-4 text-sm text-ink-secondary">

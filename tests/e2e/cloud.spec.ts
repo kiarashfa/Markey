@@ -62,8 +62,8 @@ test.describe('cloud save', () => {
       account: { email: 'sam@example.com' },
     });
     // The page shows the connection and when it saved.
-    await expect(page.getByTestId('cloud-card')).toContainText('Connected as sam@example.com');
-    await expect(page.getByTestId('cloud-card')).toContainText(/Saved to Dropbox · (just now|\d)/);
+    await expect(page.getByTestId('cloud-card')).toContainText('sam@example.com');
+    await expect(page.getByTestId('cloud-card')).toContainText(/Saved to Dropbox (just now|\d)/);
   });
 
   test('the Dropbox redirect address is the registered page, with its trailing slash', async ({
@@ -186,7 +186,7 @@ test.describe('cloud save', () => {
     await expect
       .poll(async () => (await stored(page, CLOUD))?.problem, { timeout: 15_000 })
       .toBe('auth');
-    await expect(page.getByTestId('cloud-card')).toContainText('needs you to sign in again');
+    await expect(page.getByTestId('cloud-card')).toContainText('needs you to connect again');
     await expect(page.getByRole('button', { name: 'Sign in again' })).toBeVisible();
     // The header dot says the same from every page.
     await page.goto('./');
