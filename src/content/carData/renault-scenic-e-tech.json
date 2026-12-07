@@ -1,0 +1,158 @@
+{
+  "id": "renault-scenic-e-tech",
+  "name": "Renault Scénic E-Tech",
+  "fullName": "Renault Scénic E-Tech (fifth generation), 2024–present",
+  "kind": "generation",
+  "parent": "renault-scenic",
+  "brandRef": "renault",
+  "productionYears": {
+    "start": 2024,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "Gilles Vidal",
+  "assembly": [
+    "Douai, France (Douai Renault Factory)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4470,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic-e-tech"
+    },
+    "width": {
+      "value": 1864,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic-e-tech"
+    },
+    "height": {
+      "value": 1571,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic-e-tech"
+    },
+    "wheelbase": {
+      "value": 2785,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic-e-tech"
+    },
+    "kerbWeight": {
+      "value": 1842,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic-e-tech",
+      "sourceNote": "Given in the infobox as 1842 kg. The article does not say whether this is kerb or dry weight, and it does not say which version it describes, so it is recorded as the weight the article publishes for the car."
+    }
+  },
+  "trims": [
+    {
+      "id": "standard-range-60kwh",
+      "name": "Standard range (60 kWh)",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "batteryCapacity": {
+        "value": 60,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceNote": "The article gives a 60 kWh LG nickel-manganese-cobalt battery. It does not say whether this is gross or usable energy."
+      },
+      "power": {
+        "value": 125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech"
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech"
+      },
+      "electricRange": {
+        "value": 420,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech",
+        "sourceNote": "A claimed WLTP range of 420 km, as the article gives it. Not comparable with an EPA figure."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "high-range-87kwh",
+      "name": "High range (87 kWh)",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "batteryCapacity": {
+        "value": 87,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceNote": "The article gives an 87 kWh LG nickel-manganese-cobalt battery. It does not say whether this is gross or usable energy."
+      },
+      "power": {
+        "value": 160,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech"
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic-e-tech",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/renault-scenic-e-tech/hero.webp",
+    "alt": "White Renault Scénic E-Tech Electric seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 951,
+    "caption": "The fifth-generation Scénic, a battery electric crossover, in Long Range Techno trim.",
+    "credit": {
+      "author": "© M 93",
+      "title": "File:Renault Scénic E-Tech Electric 220 Long Range Techno – f 30062024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_E-Tech_Electric_220_Long_Range_Techno_%E2%80%93_f_30062024.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-renault-scenic-e-tech"
+  ]
+}

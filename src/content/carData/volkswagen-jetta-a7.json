@@ -1,0 +1,136 @@
+{
+  "id": "volkswagen-jetta-a7",
+  "name": "Volkswagen Jetta (A7)",
+  "fullName": "Volkswagen Jetta (A7), 2018–present",
+  "kind": "generation",
+  "parent": "volkswagen-jetta",
+  "brandRef": "volkswagen",
+  "generationCode": "A7",
+  "productionYears": {
+    "start": 2018,
+    "end": null
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Klaus Bischoff and Jan Schmid",
+  "assembly": [
+    "Puebla, Mexico (Volkswagen de México)",
+    "Chengdu, China (FAW-VW)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4702,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a7"
+    },
+    "width": {
+      "value": 1799,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a7"
+    },
+    "height": {
+      "value": 1459,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a7"
+    },
+    "wheelbase": {
+      "value": 2686,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a7"
+    },
+    "kerbWeight": {
+      "value": 1310,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a7",
+      "sourceNote": "The infobox publishes a kerb weight range of 1,310–1,347 kg for the line-up, not per trim. The lowest is stored; the figure is not assigned to any trim."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-4-tsi",
+      "name": "1.4 TSI",
+      "productionYears": {
+        "start": 2018,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 109.63,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-jetta-a7",
+        "sourceNote": "Published as 147 hp, converted at 1 hp = 0.745699872 kW (mechanical horsepower)."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "gli",
+      "name": "GLI 2.0 TSI",
+      "productionYears": {
+        "start": 2019,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EA888",
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 170.02,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-jetta-a7",
+        "sourceNote": "Published as 228 hp, converted at 1 hp = 0.745699872 kW (mechanical horsepower)."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-jetta-a7/hero.webp",
+    "alt": "Front right view of an orange 2019 Volkswagen Jetta S 1.4T R-Line saloon",
+    "width": 1600,
+    "height": 1058,
+    "caption": "The seventh-generation Jetta in R-Line trim, on the MQB platform shared with the Golf.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2019 Volkswagen Jetta S 1.4T R-Line in Habañero Orange Metallic, front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Jetta_S_1.4T_R-Line_in_Habañero_Orange_Metallic,_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-jetta-a7",
+    "wikipedia-volkswagen-jetta"
+  ]
+}

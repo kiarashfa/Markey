@@ -1,0 +1,138 @@
+{
+  "id": "volkswagen-jetta-a1",
+  "name": "Volkswagen Jetta (A1)",
+  "fullName": "Volkswagen Jetta (A1), 1979–1984",
+  "kind": "generation",
+  "parent": "volkswagen-jetta",
+  "brandRef": "volkswagen",
+  "generationCode": "A1 (Typ 16)",
+  "productionYears": {
+    "start": 1979,
+    "end": 1984
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Giorgetto Giugiaro at Italdesign",
+  "assembly": [
+    "Wolfsburg, Germany",
+    "Puebla, Mexico",
+    "Uitenhage, South Africa",
+    "Sarajevo, Yugoslavia (TAS)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4270,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a1"
+    },
+    "width": {
+      "value": 1600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a1"
+    },
+    "height": {
+      "value": 1410,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a1"
+    },
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-jetta-a1"
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-1",
+      "name": "1.1 petrol",
+      "productionYears": {
+        "start": 1979,
+        "end": 1984
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 37,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-jetta-a1",
+        "sourceNote": "Published as 37 kW for the 1.1-litre four-cylinder, the smallest petrol engine offered."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-8",
+      "name": "1.8 petrol",
+      "productionYears": {
+        "start": 1979,
+        "end": 1984
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 82,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-jetta-a1",
+        "sourceNote": "Published as 82 kW for the 1.8-litre four-cylinder, the largest petrol engine offered."
+      },
+      "torque": {
+        "value": 150,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-jetta-a1",
+        "sourceNote": "Published alongside the 82 kW figure for the 1.8-litre engine."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-jetta-a1/hero.webp",
+    "alt": "Front three-quarter view of a 1983 first-generation Volkswagen Jetta saloon with square headlamps",
+    "width": 1600,
+    "height": 993,
+    "caption": "A 1983 Jetta 1.3 C: a Golf Mk1 with a boot grafted on.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "File:1983 Volkswagen Jetta 1.3 C front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1983_Volkswagen_Jetta_1.3_C_front.jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-jetta-a1",
+    "wikipedia-volkswagen-jetta"
+  ]
+}

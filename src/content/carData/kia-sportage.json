@@ -1,0 +1,18 @@
+{
+  "id": "kia-sportage",
+  "name": "Kia Sportage",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "kia",
+  "productionYears": {
+    "start": 1993,
+    "end": null
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sportage"
+  ]
+}

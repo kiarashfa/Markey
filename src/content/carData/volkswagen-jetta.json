@@ -1,0 +1,20 @@
+{
+  "id": "volkswagen-jetta",
+  "name": "Volkswagen Jetta",
+  "fullName": "Volkswagen Jetta, 1979–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 1979,
+    "end": null
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-jetta"
+  ]
+}

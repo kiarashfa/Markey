@@ -1,0 +1,123 @@
+{
+  "id": "mitsubishi-lancer-evolution-x",
+  "name": "Mitsubishi Lancer Evolution X",
+  "fullName": "Mitsubishi Lancer Evolution X, 2007–2016",
+  "kind": "generation",
+  "parent": "mitsubishi-lancer-evolution",
+  "brandRef": "mitsubishi",
+  "productionYears": {
+    "start": 2007,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Kurashiki, Okayama, Japan (Mizushima Plant)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4495,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-evolution"
+    },
+    "width": {
+      "value": 1810,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-evolution"
+    },
+    "height": {
+      "value": 1480,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-evolution"
+    },
+    "wheelbase": {
+      "value": 2650,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-evolution"
+    },
+    "kerbWeight": {
+      "value": 1420,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-evolution",
+      "sourceNote": "The infobox gives a weight range of 1420–1600 kg across variants, without saying which is kerb weight. The lowest figure is stored; the full range is recorded here."
+    }
+  },
+  "trims": [
+    {
+      "id": "2-0-mivec-turbo",
+      "name": "2.0 MIVEC turbo (4B11T)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2016
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "4B11T",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mitsubishi-lancer-evolution"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 216.97,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer-evolution",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+        "sourceNote": "The infobox gives 295 PS for the Evolution X, with PS first in the article's own unit template. Converted at 1 PS = 0.73549875 kW, giving 216.97 kW. The article gives one figure for the generation, not one per variant, so the entry records it once against the only engine it names."
+      },
+      "torque": {
+        "value": 407,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer-evolution",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+        "sourceNote": "Published as 407 Nm in the infobox. The article gives one figure for the generation, as for power."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer-evolution-x/hero.webp",
+    "alt": "Silver Mitsubishi Lancer Evolution X sedan seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 944,
+    "caption": "The Evolution X, the last generation Mitsubishi built, in United States-market form.",
+    "credit": {
+      "author": "Greg Gjerdingen",
+      "title": "File:Mitsubishi Lancer Evolution X front view (United States) (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_X_front_view_(United_States)_(2).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mitsubishi-lancer-evolution"
+  ]
+}

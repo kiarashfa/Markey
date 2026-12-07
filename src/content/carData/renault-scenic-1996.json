@@ -1,0 +1,202 @@
+{
+  "id": "renault-scenic-1996",
+  "name": "Renault Scénic (1996–2003)",
+  "fullName": "Renault Scénic (first generation), 1996–2003",
+  "kind": "generation",
+  "parent": "renault-scenic",
+  "brandRef": "renault",
+  "productionYears": {
+    "start": 1996,
+    "end": 2003
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4168,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic"
+    },
+    "width": {
+      "value": 1719,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic"
+    },
+    "height": {
+      "value": 1609,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic"
+    },
+    "wheelbase": {
+      "value": 2580,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-scenic"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-16v-k4m",
+      "name": "1.6 16V (K4M)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "K4M",
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-renault-scenic"
+        }
+      },
+      "power": {
+        "value": 81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "torque": {
+        "value": 148,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "topSpeed": {
+        "value": 185,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-f3r",
+      "name": "2.0 (F3R)",
+      "productionYears": {
+        "start": 1996,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "F3R",
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-renault-scenic"
+        }
+      },
+      "power": {
+        "value": 84,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "torque": {
+        "value": 168,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "topSpeed": {
+        "value": 185,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-9-dti-f9q",
+      "name": "1.9 dTi (F9Q)",
+      "productionYears": {
+        "start": 1996,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "F9Q",
+        "displacement": {
+          "value": 1870,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-renault-scenic"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 73,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "topSpeed": {
+        "value": 173,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-scenic",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_Scénic"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/renault-scenic-1996/hero.webp",
+    "alt": "Silver Renault Scénic (first generation) seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 878,
+    "caption": "A 2002 Scénic Privilege, from the first generation's final years.",
+    "credit": {
+      "author": "DieselFordMondeo",
+      "title": "File:2002 Renault Scénic Privilege+ 1.9DCi (Front).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2002_Renault_Sc%C3%A9nic_Privilege%2B_1.9DCi_(Front).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-renault-scenic"
+  ]
+}

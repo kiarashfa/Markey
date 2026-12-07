@@ -1,0 +1,18 @@
+{
+  "id": "opel-calibra",
+  "name": "Opel Calibra",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1989,
+    "end": 1997
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-calibra"
+  ]
+}

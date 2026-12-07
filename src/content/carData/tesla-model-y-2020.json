@@ -1,0 +1,54 @@
+{
+  "id": "tesla-model-y-2020",
+  "name": "Tesla Model Y (2020)",
+  "fullName": "Tesla Model Y, 2020–2024",
+  "kind": "generation",
+  "parent": "tesla-model-y",
+  "brandRef": "tesla",
+  "productionYears": {
+    "start": 2020,
+    "end": 2024
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "bev"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "premium",
+  "designer": "Franz von Holzhausen",
+  "assembly": [
+    "Fremont, California, USA (Fremont Factory)",
+    "Austin, Texas, USA (Gigafactory Texas)",
+    "Shanghai, China (Gigafactory Shanghai)",
+    "Grünheide, Germany (Gigafactory Berlin-Brandenburg)"
+  ],
+  "spotlight": false,
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/tesla-model-y-2020/hero.webp",
+    "alt": "White Tesla Model Y seen from the front three-quarter angle, with its closed nose and the dark wheel covers of a standard car",
+    "width": 1600,
+    "height": 800,
+    "caption": "A pre-refresh Model Y from 2024, the generation before the January 2025 update.",
+    "credit": {
+      "author": "LuvsMG481",
+      "title": "File:2024 Tesla Model Y RWD front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Model_Y_RWD_front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-tesla-model-y"
+  ]
+}

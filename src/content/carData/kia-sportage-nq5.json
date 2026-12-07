@@ -1,0 +1,91 @@
+{
+  "id": "kia-sportage-nq5",
+  "name": "Kia Sportage (NQ5)",
+  "fullName": "Kia Sportage (NQ5), 2021–present",
+  "kind": "generation",
+  "parent": "kia-sportage",
+  "brandRef": "kia",
+  "generationCode": "NQ5",
+  "productionYears": {
+    "start": 2021,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "hybrid",
+    "phev",
+    "lpg"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "Gregory Guillaume and Jochen Paesen",
+  "assembly": [],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4515,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage",
+      "sourceNote": "The infobox gives 4515 mm for the short-wheelbase car and 4660 mm for the long-wheelbase car. The lowest figure, the short-wheelbase car's, is stored; the full range is recorded here."
+    },
+    "width": {
+      "value": 1865,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage"
+    },
+    "height": {
+      "value": 1650,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage",
+      "sourceNote": "The infobox gives 1650–1660 mm across variants. The lowest figure is stored; the full range is recorded here."
+    },
+    "wheelbase": {
+      "value": 2680,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage",
+      "sourceNote": "The infobox gives 2680 mm for the short-wheelbase car and 2755 mm for the long-wheelbase car. The lowest figure, the short-wheelbase car's, is stored; the full range is recorded here."
+    },
+    "kerbWeight": {
+      "value": 1525,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage",
+      "sourceNote": "The infobox gives 1525–1615 kg for the 1.6 T-GDi and 1615–1715 kg for the 2.0 diesel. The lowest figure, for the 1.6 T-GDi, is stored. The article does not label the range as kerb or dry weight."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/kia-sportage-nq5/hero.webp",
+    "alt": "White fifth-generation Kia Sportage seen from the front three-quarter angle, with its angular front lamps and grille",
+    "width": 1600,
+    "height": 830,
+    "caption": "The fifth-generation Sportage in GT-Line hybrid form, photographed in Europe.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2022 Kia Sportage GT-Line ISG HEV Automatic 1.6 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Kia_Sportage_GT-Line_ISG_HEV_Automatic_1.6_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sportage"
+  ]
+}

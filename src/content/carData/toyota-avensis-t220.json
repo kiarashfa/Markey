@@ -1,0 +1,146 @@
+{
+  "id": "toyota-avensis-t220",
+  "name": "Toyota Avensis (T220)",
+  "fullName": "Toyota Avensis (T220), 1997–2003",
+  "kind": "generation",
+  "parent": "toyota-avensis",
+  "brandRef": "toyota",
+  "generationCode": "T220",
+  "productionYears": {
+    "start": 1997,
+    "end": 2003
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4520,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis",
+      "sourceNote": "The article gives 4520 mm for the saloon and 4600 mm for the estate. The saloon figure is stored as the lower value, and the estate figure is recorded here only as the other end of the range."
+    },
+    "width": {
+      "value": 1710,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis"
+    },
+    "wheelbase": {
+      "value": 2630,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-8-vvti-1zz",
+      "name": "1.8 VVT-i (1ZZ-FE)",
+      "productionYears": {
+        "start": 1997,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "1ZZ-FE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 95,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-d4-vvti-1azfse",
+      "name": "2.0 D4 VVT-i (1AZ-FSE)",
+      "productionYears": {
+        "start": 1997,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "1AZ-FSE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-d-4d-1cdftv",
+      "name": "2.0 D-4D (1CD-FTV)",
+      "productionYears": {
+        "start": 1997,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "1CD-FTV",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-avensis-t220/hero.webp",
+    "alt": "Red first-generation Toyota Avensis GS 1.6 seen from the front three-quarter angle, with its clear headlamps and the 2000 facelift front bumper",
+    "width": 1600,
+    "height": 788,
+    "caption": "The T220 as photographed in 2000, the year of its first facelift.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2000 Toyota Avensis GS 1.6 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000_Toyota_Avensis_GS_1.6_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-avensis"
+  ]
+}

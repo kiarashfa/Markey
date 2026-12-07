@@ -1,0 +1,18 @@
+{
+  "id": "peugeot-508",
+  "name": "Peugeot 508",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 2010,
+    "end": 2025
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-508"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "bmw-x3-e83",
+  "name": "BMW X3 (E83)",
+  "fullName": "BMW X3 (E83), 2003–2010",
+  "kind": "generation",
+  "parent": "bmw-x3",
+  "brandRef": "bmw",
+  "generationCode": "E83",
+  "productionYears": {
+    "start": 2003,
+    "end": 2010
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "premium",
+  "designer": "Pascal Tanghe, Geoff Velasco",
+  "assembly": [
+    "Graz, Austria (Magna Steyr)",
+    "Rayong, Thailand (BMW Thailand)",
+    "6th of October City, Egypt (BAG)",
+    "Kaliningrad, Russia (Avtotor)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4564,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-x3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3",
+      "sourceNote": "The article publishes the length as a range of 4564–4570 mm across the first-generation body and market variants. The lowest figure, 4564 mm, is stored; the full range is recorded here. No conversion was needed, as the source publishes millimetres."
+    },
+    "wheelbase": {
+      "value": 2795,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-x3",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+    }
+  },
+  "trims": [
+    {
+      "id": "xdrive25i",
+      "name": "2.5si / xDrive25i",
+      "productionYears": {
+        "start": 2006,
+        "end": 2010
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "N52",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 160,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "xdrive30i",
+      "name": "3.0si / xDrive30i",
+      "productionYears": {
+        "start": 2006,
+        "end": 2010
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "N52",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 200,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "torque": {
+        "value": 315,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "xdrive20d-n47",
+      "name": "2.0d / xDrive20d (N47, 2007–2010)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2010
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "N47",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 130,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-x3-e83/hero.webp",
+    "alt": "Silver first-generation BMW X3 (E83) seen from the front three-quarter angle, showing the twin kidney grille and the high, upright body",
+    "width": 1600,
+    "height": 910,
+    "caption": "The E83 as it looked after its 2006 facelift, on the 3 Series platform.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:2006-2008 BMW X3 (E83) 2.5si wagon (2011-10-25) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-2008_BMW_X3_(E83)_2.5si_wagon_(2011-10-25)_01.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-x3"
+  ]
+}

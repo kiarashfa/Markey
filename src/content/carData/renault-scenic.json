@@ -1,0 +1,19 @@
+{
+  "id": "renault-scenic",
+  "name": "Renault Scénic",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "renault",
+  "productionYears": {
+    "start": 1996,
+    "end": null
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-renault-scenic",
+    "wikipedia-renault-scenic-e-tech"
+  ]
+}

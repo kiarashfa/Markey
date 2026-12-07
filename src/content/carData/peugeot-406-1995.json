@@ -1,0 +1,263 @@
+{
+  "id": "peugeot-406-1995",
+  "name": "Peugeot 406 (1995–2004)",
+  "fullName": "Peugeot 406, 1995–2004",
+  "kind": "generation",
+  "parent": "peugeot-406",
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 1995,
+    "end": 2004
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Laurent Rossi (saloon); Davide Arcangeli and Lorenzo Ramaciotti at Pininfarina (coupé)",
+  "assembly": [
+    "Sochaux, France (Sochaux Plant)",
+    "Grugliasco and San Giorgio, Italy (Pininfarina, coupé)",
+    "Cairo, Egypt (AAV)",
+    "Jakarta, Indonesia (Gaya Motor)",
+    "Kaduna, Nigeria (PAN)",
+    "Lat Krabang, Thailand (Yontrakit)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4555,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-406",
+      "sourceNote": "The infobox gives 4555 mm for the saloon, 4736 mm for the estate and 4615 mm for the coupé. The lowest figure, the saloon's, is stored; the full range is recorded here."
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-406",
+      "sourceNote": "The infobox gives 1764 mm for the saloon, 1760 mm for the estate and 1781 mm for the coupé. The lowest figure, the estate's, is stored; the full range is recorded here."
+    },
+    "height": {
+      "value": 1396,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-406"
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-406"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-8-16v-ew7",
+      "name": "1.8 16V (EW7 J4)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2004
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EW7 J4",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1749,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-406"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 86.05,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 117 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 86.05 kW."
+      },
+      "torque": {
+        "value": 160,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 160 Nm at 4,000 rpm."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-16v-ew10",
+      "name": "2.0 16V (EW10 J4, RFN)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EW10 J4 (RFN)",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-406"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 100.03,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 136 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW, giving 100.03 kW."
+      },
+      "torque": {
+        "value": 190,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 190 Nm at 4,100 rpm."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-hdi-dw10-rhz",
+      "name": "2.0 HDi (DW10 ATED, RHZ)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2004
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DW10 ATED (RHZ)",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-406"
+        }
+      },
+      "power": {
+        "value": 80.17,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 109 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW, giving 80.17 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 250 Nm at 1,750 rpm."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "3-0-v6-es9-xfx",
+      "name": "3.0 V6 (ES9 J4S, XFX)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "ES9 J4S (XFX)",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2946,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-406",
+          "sourceNote": "The engine table gives 2946 cc. The article's infobox and text call the same engine 3.0 L."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 152.25,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 207 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW, giving 152.25 kW."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-406",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_406",
+        "sourceNote": "Published as 280 Nm at 3,750 rpm."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-406-1995/hero.webp",
+    "alt": "Blue-grey Peugeot 406 saloon seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 1018,
+    "caption": "A 406 saloon photographed as a 2002 ST 1.8.",
+    "credit": {
+      "author": "order_242 from Chile",
+      "title": "File:Peugeot 406 ST 1.8 2002 (12759197403).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_406_ST_1.8_2002_(12759197403).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/peugeot-406-1995/gallery-1.webp",
+      "alt": "Dark blue Peugeot 406 estate seen from the rear, with its roof rails and the Peugeot badge on the tailgate",
+      "width": 1200,
+      "height": 662,
+      "caption": "The estate body, which the article gives a longer length for than the saloon.",
+      "credit": {
+        "author": "Rudolf Stricker",
+        "title": "File:Peugeot 406 Kombi rear 20080312.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_406_Kombi_rear_20080312.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-406"
+  ]
+}

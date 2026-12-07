@@ -1,0 +1,20 @@
+{
+  "id": "audi-a2",
+  "name": "Audi A2",
+  "fullName": "Audi A2, 1999–2005",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "audi",
+  "productionYears": {
+    "start": 1999,
+    "end": 2005
+  },
+  "segment": "b-segment",
+  "positioning": "premium",
+  "trims": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a2"
+  ]
+}

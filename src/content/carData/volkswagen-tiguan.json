@@ -1,0 +1,20 @@
+{
+  "id": "volkswagen-tiguan",
+  "name": "Volkswagen Tiguan",
+  "fullName": "Volkswagen Tiguan, 2007–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 2007,
+    "end": null
+  },
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-tiguan"
+  ]
+}

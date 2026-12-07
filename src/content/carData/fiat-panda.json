@@ -1,0 +1,18 @@
+{
+  "id": "fiat-panda",
+  "name": "Fiat Panda",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1980,
+    "end": null
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-panda"
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "audi-a2-8z",
+  "name": "Audi A2 (8Z)",
+  "fullName": "Audi A2 (8Z), 1999–2005",
+  "kind": "generation",
+  "parent": "audi-a2",
+  "brandRef": "audi",
+  "generationCode": "8Z",
+  "productionYears": {
+    "start": 1999,
+    "end": 2005
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "premium",
+  "designer": "Luc Donckerwolke",
+  "assembly": [
+    "Neckarsulm, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 3826,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a2"
+    },
+    "width": {
+      "value": 1673,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a2"
+    },
+    "height": {
+      "value": 1553,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a2"
+    },
+    "wheelbase": {
+      "value": 2405,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a2"
+    },
+    "kerbWeight": {
+      "value": 895,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a2",
+      "sourceNote": "Published as 895–1,030 kg across the range, not per engine; the lowest is stored at generation level and not assigned to a trim."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-2-tdi-3l",
+      "name": "1.2 TDI 3L",
+      "productionYears": {
+        "start": 2001,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "gears": 5,
+      "engine": {
+        "configuration": "inline-3 turbodiesel",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1191,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a2"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table of the generation article."
+      },
+      "torque": {
+        "value": 140,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 14.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "0–100 km/h from the engine table; test conditions not stated."
+      },
+      "topSpeed": {
+        "value": 168,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "From the engine table."
+      },
+      "fuelEconomy": {
+        "value": 3,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Consumption from the engine table; the article does not say which cycle (it was a European figure of the period)."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-4-16v",
+      "name": "1.4 16v",
+      "productionYears": {
+        "start": 2000,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "gears": 5,
+      "engine": {
+        "configuration": "inline-4, 16 valve",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a2"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 55,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table of the generation article."
+      },
+      "torque": {
+        "value": 126,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "0–100 km/h from the engine table; test conditions not stated."
+      },
+      "topSpeed": {
+        "value": 173,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "From the engine table."
+      },
+      "fuelEconomy": {
+        "value": 6,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Consumption from the engine table; the article does not say which cycle (it was a European figure of the period)."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-4-tdi-55",
+      "name": "1.4 TDI 55 kW",
+      "productionYears": {
+        "start": 2000,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "gears": 5,
+      "engine": {
+        "configuration": "inline-3 turbodiesel",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1422,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a2"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 55,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table of the generation article."
+      },
+      "torque": {
+        "value": 195,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "0–100 km/h from the engine table; test conditions not stated."
+      },
+      "topSpeed": {
+        "value": 173,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "From the engine table."
+      },
+      "fuelEconomy": {
+        "value": 4.3,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Consumption from the engine table; the article does not say which cycle (it was a European figure of the period)."
+      },
+      "dragCoefficient": {
+        "value": 0.28,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-drag-coefficients",
+        "sourceNote": "Listed as the Audi A2 1.4 TDI, 2000."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-6-fsi",
+      "name": "1.6 FSI",
+      "productionYears": {
+        "start": 2002,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "gears": 5,
+      "engine": {
+        "configuration": "inline-4, 16 valve, direct injection",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a2"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table of the generation article."
+      },
+      "torque": {
+        "value": 155,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Published in the engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 9.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "0–100 km/h from the engine table; test conditions not stated."
+      },
+      "topSpeed": {
+        "value": 202,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "From the engine table."
+      },
+      "fuelEconomy": {
+        "value": 5.9,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-audi-a2",
+        "sourceNote": "Consumption from the engine table; the article does not say which cycle (it was a European figure of the period)."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a2-8z/hero.webp",
+    "alt": "Front three-quarter view of a 2004 Audi A2 Sport 1.4 five-door hatchback",
+    "width": 1600,
+    "height": 991,
+    "caption": "A 2004 A2 Sport 1.4: a tall, short supermini with an aluminium body.",
+    "credit": {
+      "author": "Makizox",
+      "title": "File:2004 Audi A2 Sport 1.4 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Audi_A2_Sport_1.4_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a2",
+    "wikipedia-drag-coefficients"
+  ]
+}

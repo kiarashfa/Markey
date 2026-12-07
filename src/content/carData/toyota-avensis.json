@@ -1,0 +1,18 @@
+{
+  "id": "toyota-avensis",
+  "name": "Toyota Avensis",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "toyota",
+  "productionYears": {
+    "start": 1997,
+    "end": 2018
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-avensis"
+  ]
+}

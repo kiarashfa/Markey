@@ -1,0 +1,18 @@
+{
+  "id": "tesla-model-y",
+  "name": "Tesla Model Y",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "tesla",
+  "productionYears": {
+    "start": 2020,
+    "end": null
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-tesla-model-y"
+  ]
+}

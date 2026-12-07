@@ -1,0 +1,226 @@
+{
+  "id": "opel-calibra-1989",
+  "name": "Opel Calibra (1989–1997)",
+  "fullName": "Opel Calibra, 1989–1997",
+  "kind": "generation",
+  "parent": "opel-calibra",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1989,
+    "end": 1997
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Erhard Schnell, Steve Lewis",
+  "assembly": [
+    "Rüsselsheim, Germany (Opel Automobile GmbH)",
+    "Uusikaupunki, Finland (Valmet Automotive)"
+  ],
+  "spotlight": false,
+  "trims": [
+    {
+      "id": "2-0-8v-c20ne",
+      "name": "2.0 8V (C20NE)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1996
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "C20NE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-calibra"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 85,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "The technical data table gives 85 kW (115 PS). The body text gives 117 PS, which is 86.04 kW at 1 PS = 0.73549875 kW. The two differ by about 1.7%. The table figure is recorded here, and both are stated."
+      },
+      "torque": {
+        "value": 170,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "Published as 170 Nm at 2,600 rpm in the technical data table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-16v-c20xe",
+      "name": "2.0 16V (C20XE)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1994
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "C20XE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-calibra"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "The technical data table gives 110 kW (150 PS). The body text gives 152 PS, which is 111.82 kW at 1 PS = 0.73549875 kW. The two differ by about 1.6%. The table figure is recorded here, and both are stated."
+      },
+      "torque": {
+        "value": 196,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "Published as 196 Nm at 4,800 rpm in the technical data table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-16v-turbo-c20let",
+      "name": "2.0 16V Turbo (C20LET, 4x4)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1996
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Getrag manual",
+      "gears": 6,
+      "engine": {
+        "code": "C20LET",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-calibra"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 150,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "The technical data table gives 150 kW (204 PS). The body text gives 207 PS, which is 152.25 kW at 1 PS = 0.73549875 kW. The two differ by about 1.5%. The table figure is recorded here, and both are stated."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "Published as 280 Nm at 2,400 rpm in the technical data table."
+      },
+      "topSpeed": {
+        "value": 245,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "The body text gives a claimed top speed of 245 km/h for the turbo with four-wheel drive."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-5-v6-c25xe",
+      "name": "2.5 V6 (C25XE)",
+      "productionYears": {
+        "start": 1993,
+        "end": 1996
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "C25XE",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2498,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-calibra"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "Published as 125 kW (170 PS) in the technical data table, and as 170 PS in the body text. The two agree."
+      },
+      "torque": {
+        "value": 227,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-calibra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Calibra",
+        "sourceNote": "Published as 227 Nm at 4,200 rpm in the technical data table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-calibra-1989/hero.webp",
+    "alt": "White Opel Calibra V6 in Keke Rosberg edition seen from the front three-quarter angle, with its alloy wheels and long bonnet",
+    "width": 1600,
+    "height": 1067,
+    "caption": "A Keke Rosberg edition V6, the special edition the article says was first sold only in white.",
+    "credit": {
+      "author": "MatJo25",
+      "title": "File:CalibraV6Rosberg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CalibraV6Rosberg.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-calibra"
+  ]
+}

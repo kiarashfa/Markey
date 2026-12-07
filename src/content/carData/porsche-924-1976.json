@@ -1,0 +1,157 @@
+{
+  "id": "porsche-924-1976",
+  "name": "Porsche 924 (1976–1988)",
+  "fullName": "Porsche 924, 1976–1988",
+  "kind": "generation",
+  "parent": "porsche-924",
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1976,
+    "end": 1988
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Harm Lagaay (Porsche AG)",
+  "assembly": [
+    "Neckarsulm, Germany",
+    "Stuttgart, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4200,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-924"
+    },
+    "width": {
+      "value": 1685,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-924"
+    },
+    "height": {
+      "value": 1270,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-924"
+    },
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-924"
+    },
+    "kerbWeight": {
+      "value": 1242,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-924",
+      "sourceNote": "Given in the infobox as 1242 kg. The article does not label it kerb or dry weight, so it is recorded as the weight the article publishes for the car."
+    }
+  },
+  "trims": [
+    {
+      "id": "turbo",
+      "name": "924 Turbo",
+      "productionYears": {
+        "start": 1978,
+        "end": 1981
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, Porsche dog-leg unit",
+      "gears": 5,
+      "engine": {
+        "code": "EA831",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 125.03,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-924",
+        "sourceNote": "Published as 170 PS at 5,500 rpm for the original European 924 Turbo. Converted at 1 PS = 0.73549875 kW, giving 125.03 kW. The article gives 177 PS for the 1981 Series 2 and 143 hp for the 1980 US-market car, neither of which is used here.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_924"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "carrera-gt",
+      "name": "924 Carrera GT",
+      "productionYears": {
+        "start": 1980,
+        "end": 1981
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, Porsche dog-leg unit",
+      "gears": 5,
+      "engine": {
+        "code": "EA831",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 154.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-924",
+        "sourceNote": "Road-homologated Carrera GT, published as 210 PS. Converted at 1 PS = 0.73549875 kW, giving 154.45 kW. The article gives 245 PS for the later Carrera GTS, which is not recorded as a separate trim.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_924"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-924/hero.webp",
+    "alt": "Pale-coloured 1980 Porsche 924 Carrera GT seen from the front three-quarter angle, with its wide flared arches and front spoiler",
+    "width": 1600,
+    "height": 1200,
+    "caption": "The Carrera GT, the intercooled road-going model that Porsche built to homologate the 924 for competition.",
+    "credit": {
+      "author": "Pelicanactor",
+      "title": "File:1980 Porsche 924 Carrera GT front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_Porsche_924_Carrera_GT_front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/porsche-924/gallery-1.webp",
+      "alt": "Pale green Porsche 924 seen from the front three-quarter angle, photographed outdoors on a tree-lined street",
+      "width": 1200,
+      "height": 900,
+      "caption": "The wedge profile and grille-less nose that the article credits to the styling team.",
+      "credit": {
+        "author": "dave_7 from Lethbridge, Canada",
+        "title": "File:Porsche 924 Turbo (3740494673).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_924_Turbo_(3740494673).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-924"
+  ]
+}

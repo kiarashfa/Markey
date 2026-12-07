@@ -1,0 +1,149 @@
+{
+  "id": "bmw-m1-e26",
+  "name": "BMW M1 (E26)",
+  "fullName": "BMW M1 (E26), 1978–1981",
+  "kind": "generation",
+  "parent": "bmw-m1",
+  "brandRef": "bmw",
+  "generationCode": "E26",
+  "productionYears": {
+    "start": 1978,
+    "end": 1981
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Giorgetto Giugiaro at Italdesign",
+  "assembly": [
+    "Turin, Italy (Italdesign, body completion and interior)",
+    "Germany (Baur, final assembly by hand; the infobox gives Munich)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4361,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m1"
+    },
+    "width": {
+      "value": 1824,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m1"
+    },
+    "height": {
+      "value": 1140,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m1"
+    },
+    "wheelbase": {
+      "value": 2600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m1"
+    },
+    "kerbWeight": {
+      "value": 1300,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-bmw-m1",
+      "sourceNote": "Given in the infobox as 1300 kg. The article does not label it kerb or dry weight, so it is recorded as the weight the article publishes for the car."
+    }
+  },
+  "trims": [
+    {
+      "id": "road",
+      "name": "M1 (road car)",
+      "productionYears": {
+        "start": 1978,
+        "end": 1981
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, ZF, with a 40% locking limited-slip differential",
+      "gears": 5,
+      "engine": {
+        "code": "M88/1",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3453,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-bmw-m1"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 203.73,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-m1",
+        "sourceNote": "Published in the road version as 277 PS at 6,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 203.73 kW."
+      },
+      "torque": {
+        "value": 330,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-m1",
+        "sourceNote": "Road version, published as 330 Nm at 5,000 rpm."
+      },
+      "topSpeed": {
+        "value": 265,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-bmw-m1",
+        "sourceNote": "Road version, as published in the article."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-m1-e26/hero.webp",
+    "alt": "Orange BMW M1 seen from the front right, showing its low wedge nose and the wide body over the rear wheels",
+    "width": 1600,
+    "height": 969,
+    "caption": "The M1 was hand-built in small numbers: 453 cars, of which 399 were road-going.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:BMW M1, front right (Brooklyn).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/bmw-m1-e26/gallery-1.webp",
+      "alt": "The M88/1 straight-six of the BMW M1, shown with its row of individual red throttle bodies",
+      "width": 1200,
+      "height": 900,
+      "caption": "The M88/1: a naturally aspirated straight-six with six separate throttle bodies, developed by Paul Rosche.",
+      "credit": {
+        "author": "Buschtrommler",
+        "title": "File:BMW Engine M88 from a M1.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_Engine_M88_from_a_M1.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-m1"
+  ]
+}

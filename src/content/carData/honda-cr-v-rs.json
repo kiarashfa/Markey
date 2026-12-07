@@ -1,0 +1,122 @@
+{
+  "id": "honda-cr-v-rs",
+  "name": "Honda CR-V (RS)",
+  "fullName": "Honda CR-V (RS), 2022–present",
+  "kind": "generation",
+  "parent": "honda-cr-v",
+  "brandRef": "honda",
+  "generationCode": "RS",
+  "productionYears": {
+    "start": 2022,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "phev",
+    "fcev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "assembly": [
+    "East Liberty, Ohio, USA (ELAP)",
+    "Greensburg, Indiana, USA (HMIN)",
+    "Alliston, Ontario, Canada (HCM)",
+    "Wuhan, Hubei, China (Dongfeng Honda)",
+    "Guangzhou, Guangdong, China (GAC Honda, Breeze)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4694,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-cr-v-sixth-generation",
+      "sourceNote": "The article gives a length of 4694–4703 mm across markets and variants. The lowest figure, 4694 mm, is stored; the full range is recorded here. The Breeze in China is listed separately at 4716 mm and is not used. No conversion was needed, as the source publishes millimetres."
+    },
+    "width": {
+      "value": 1866,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-cr-v-sixth-generation"
+    },
+    "height": {
+      "value": 1682,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-cr-v-sixth-generation",
+      "sourceNote": "The article gives a height of 1682–1690 mm across markets and variants. The lowest figure, 1682 mm, is stored; the full range is recorded here."
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-cr-v-sixth-generation"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-5-turbo",
+      "name": "1.5 Turbo (L15BE)",
+      "productionYears": {
+        "start": 2022,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "L15BE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 139.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-cr-v-sixth-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V_(sixth_generation)",
+        "sourceNote": "Published as 187 hp at 6,000 rpm, with no PS or kW qualifier. Read as mechanical horsepower, the reading the article's own unit template uses, and converted at 1 hp = 0.745699872 kW, giving 139.45 kW. The article describes the 1.5-litre grades as 2WD in its Argentine passage, so the front-wheel-drive setting is taken from that; the table row itself does not state a drivetrain."
+      },
+      "torque": {
+        "value": 242.69,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-honda-cr-v-sixth-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V_(sixth_generation)",
+        "sourceNote": "Published as 179 lb-ft at 1,700–5,000 rpm, converted at 1 lb-ft = 1.3558179483 N⋅m, giving 242.69 N⋅m."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/honda-cr-v-rs/hero.webp",
+    "alt": "White Chinese-market sixth-generation Honda CR-V seen from the front three-quarter angle, with its angular front end and headlamps",
+    "width": 1600,
+    "height": 1019,
+    "caption": "The sixth-generation CR-V, here in its China-market form.",
+    "credit": {
+      "author": "Dinkun Chen",
+      "title": "File:HONDA CR-V SIXTH GENERATION China (36).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HONDA_CR-V_SIXTH_GENERATION_China_(36).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-honda-cr-v",
+    "wikipedia-honda-cr-v-sixth-generation"
+  ]
+}

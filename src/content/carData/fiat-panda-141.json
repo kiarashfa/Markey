@@ -1,0 +1,86 @@
+{
+  "id": "fiat-panda-141",
+  "name": "Fiat Panda (141)",
+  "fullName": "Fiat Panda (141), 1980–2003",
+  "kind": "generation",
+  "parent": "fiat-panda",
+  "brandRef": "fiat",
+  "generationCode": "141",
+  "productionYears": {
+    "start": 1980,
+    "end": 2003
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "a-segment",
+  "positioning": "economy",
+  "assembly": [],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 3380,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox dimensions are for the 1980 Panda 750, the launch model, not for the whole 1980–2003 run."
+    },
+    "width": {
+      "value": 1460,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox dimensions are for the 1980 Panda 750, the launch model, not for the whole 1980–2003 run."
+    },
+    "height": {
+      "value": 1445,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox dimensions are for the 1980 Panda 750, the launch model, not for the whole 1980–2003 run."
+    },
+    "wheelbase": {
+      "value": 2160,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox dimensions are for the 1980 Panda 750, the launch model, not for the whole 1980–2003 run."
+    },
+    "kerbWeight": {
+      "value": 715,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox gives 715 kg for the 1980 Panda 750, the launch model. The article does not label it kerb or dry weight."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/fiat-panda-141/hero.webp",
+    "alt": "Pale green first-generation Fiat Panda seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 1182,
+    "caption": "The 141 Panda, the two-box car of 1980 that Fiat kept for 23 years.",
+    "credit": {
+      "author": "Corvettec6r",
+      "title": "File:1997 Fiat Panda.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Fiat_Panda.JPG",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-panda"
+  ]
+}

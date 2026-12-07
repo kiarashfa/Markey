@@ -1,0 +1,95 @@
+{
+  "id": "peugeot-508-2010",
+  "name": "Peugeot 508 (W23)",
+  "fullName": "Peugeot 508 (W23), 2010–2018",
+  "kind": "generation",
+  "parent": "peugeot-508",
+  "brandRef": "peugeot",
+  "generationCode": "W23",
+  "productionYears": {
+    "start": 2010,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "hybrid"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Rennes, France (Rennes Plant)",
+    "Wuhan, China (DPCA)",
+    "Gurun, Malaysia (NAM)",
+    "Kaduna, Nigeria",
+    "Kostanay, Kazakhstan (Saryarka AvtoProm)",
+    "Thika, Kenya (KVM)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4792,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-508",
+      "sourceNote": "The infobox gives 4792 mm for the saloon and 4828 mm for the RXH estate. The lowest figure, the saloon's, is stored; the RXH figure is recorded here as the other end of the range."
+    },
+    "width": {
+      "value": 1853,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-508",
+      "sourceNote": "The infobox gives 1853 mm for the standard car and 1864 mm for the RXH. The lowest figure is stored; the RXH figure is the other end of the range."
+    },
+    "height": {
+      "value": 1456,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-508",
+      "sourceNote": "The infobox gives 1456 mm for the standard car and 1525 mm for the RXH. The lowest figure is stored; the RXH figure is the other end of the range."
+    },
+    "wheelbase": {
+      "value": 2817,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-508"
+    },
+    "kerbWeight": {
+      "value": 1390,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-peugeot-508",
+      "sourceNote": "The infobox gives a weight range of 1390–1770 kg across variants, without saying which is kerb weight. The lowest figure is stored, and the article does not label the range as kerb or dry weight."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/peugeot-508-2010/hero.webp",
+    "alt": "Silver first-generation Peugeot 508 saloon seen from the front three-quarter angle, with its chrome-trimmed grille and sweeping bonnet",
+    "width": 1600,
+    "height": 790,
+    "caption": "A 2014 508 Allure in the pre-facelift styling, before the 2015 change to the grille and lights.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2014 Peugeot 508 Allure HDi Automatic 2.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Peugeot_508_Allure_HDi_Automatic_2.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-508"
+  ]
+}

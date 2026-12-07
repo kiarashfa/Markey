@@ -1,0 +1,85 @@
+{
+  "id": "volkswagen-tiguan-ct1",
+  "name": "Volkswagen Tiguan (CT1)",
+  "fullName": "Volkswagen Tiguan (CT1), 2024–present",
+  "kind": "generation",
+  "parent": "volkswagen-tiguan",
+  "brandRef": "volkswagen",
+  "generationCode": "CT1",
+  "productionYears": {
+    "start": 2024,
+    "end": null
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "assembly": [
+    "Wolfsburg, Germany",
+    "Anting, China (SAIC-VW, long-wheelbase only)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4551,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "European short-wheelbase car; US cars are 4,683 mm and Chinese cars 4,735 mm."
+    },
+    "width": {
+      "value": 1842,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "European car; the US and Chinese cars are 1,859 mm."
+    },
+    "height": {
+      "value": 1640,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "European car; the US and Chinese cars are 1,682–1,684 mm."
+    },
+    "wheelbase": {
+      "value": 2681,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "European short-wheelbase car; US and Chinese cars are 2,791 mm."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/volkswagen-tiguan-ct1/hero.webp",
+    "alt": "Front three-quarter view of a third-generation Volkswagen Tiguan",
+    "width": 1600,
+    "height": 923,
+    "caption": "The third-generation Tiguan, on the MQB Evo platform.",
+    "credit": {
+      "author": "Alexander Migl",
+      "title": "File:Volkswagen Tiguan III DSC 7193 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7193_(cropped).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-tiguan"
+  ]
+}

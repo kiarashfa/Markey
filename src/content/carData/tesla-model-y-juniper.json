@@ -1,0 +1,134 @@
+{
+  "id": "tesla-model-y-juniper",
+  "name": "Tesla Model Y (Juniper)",
+  "fullName": "Tesla Model Y (Juniper refresh), 2025–present",
+  "kind": "generation",
+  "parent": "tesla-model-y",
+  "brandRef": "tesla",
+  "generationCode": "Juniper",
+  "productionYears": {
+    "start": 2025,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "bev"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "premium",
+  "designer": "Franz von Holzhausen",
+  "assembly": [
+    "Fremont, California, USA (Fremont Factory)",
+    "Austin, Texas, USA (Gigafactory Texas)",
+    "Shanghai, China (Gigafactory Shanghai)",
+    "Grünheide, Germany (Gigafactory Berlin-Brandenburg)"
+  ],
+  "spotlight": false,
+  "trims": [
+    {
+      "id": "performance-2025",
+      "name": "Performance (2025 refresh)",
+      "productionYears": {
+        "start": 2025,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "bev",
+      "power": {
+        "value": 343.02,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+        "sourceNote": "Dual-motor system output, published as 460 hp. Read as mechanical horsepower, the reading the article's own unit template uses, and converted at 1 hp = 0.745699872 kW, giving 343.02 kW. This is the car's published system output, not a sum of the two motors' figures."
+      },
+      "zeroToHundredKph": {
+        "value": 3.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+        "sourceNote": "The article gives 0–100 km/h in 3.5 seconds and does not say whether it is a manufacturer claim or a measured figure."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y"
+      },
+      "electricRange": {
+        "value": 580,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+        "sourceNote": "WLTP range, as the article gives it: 580 km, against 600 km for the Long Range AWD. WLTP is not comparable with the EPA figure in the infobox."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "long-range-awd-2025",
+      "name": "Long Range AWD (2025 refresh)",
+      "productionYears": {
+        "start": 2025,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "bev",
+      "zeroToHundredKph": {
+        "value": 4.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+        "sourceNote": "The article gives 0–100 km/h in 4.8 seconds for the Long Range AWD, as a comparison with the Performance. It does not say whether the figure is a manufacturer claim or a measured one."
+      },
+      "topSpeed": {
+        "value": 201,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y"
+      },
+      "electricRange": {
+        "value": 600,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-tesla-model-y",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+        "sourceNote": "WLTP range, as the article gives it: 600 km. WLTP is not comparable with the EPA figure in the infobox."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/tesla-model-y-juniper/hero.webp",
+    "alt": "White Tesla Model Y (Juniper refresh) seen from the front three-quarter angle, with its streamlined nose and light bar",
+    "width": 1600,
+    "height": 832,
+    "caption": "The Juniper refresh of January 2025, with a sleeker nose and a light bar across the hood.",
+    "credit": {
+      "author": "© M 93",
+      "title": "File:Tesla Model Y (Facelift) – f 05052026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(Facelift)_–_f_05052026.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-tesla-model-y"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "ford-escort-europe-mk1",
+  "name": "Ford Escort Mk1 (Europe)",
+  "fullName": "Ford Escort Mk1 (Europe), 1968–1974",
+  "kind": "generation",
+  "parent": "ford-escort-europe",
+  "brandRef": "ford",
+  "generationCode": "Mk1",
+  "productionYears": {
+    "start": 1968,
+    "end": 1974
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4044.95,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "Published as 159.25 in (saloon); the estate is 160.8 in. Converted at 1 in = 25.4 mm, giving 4044.95 mm for the saloon, the lower of the two."
+    },
+    "width": {
+      "value": 1569.72,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "Published as 61.8 in, converted at 1 in = 25.4 mm, giving 1569.72 mm."
+    },
+    "height": {
+      "value": 1485.9,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "Published as 58.5 in, converted at 1 in = 25.4 mm, giving 1485.9 mm."
+    },
+    "wheelbase": {
+      "value": 2400.3,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "Published as 94.5 in, converted at 1 in = 25.4 mm, giving 2400.3 mm."
+    },
+    "kerbWeight": {
+      "value": 766.57,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "Published as 1690 lb in the infobox, converted at 1 lb = 0.45359237 kg, giving 766.57 kg. The article does not label it kerb or dry weight."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/ford-escort-europe-mk1/hero.webp",
+    "alt": "Green first-generation Ford Escort Mk1 four-door saloon seen from the rear three-quarter angle",
+    "width": 1600,
+    "height": 1070,
+    "caption": "A Mk1 Escort XL saloon, the rear-wheel-drive car that launched in 1968.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:1972 Ford Escort (Mark I) XL 4-door sedan (2015-06-18) 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Ford_Escort_(Mark_I)_XL_4-door_sedan_(2015-06-18)_02.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-escort-europe"
+  ]
+}

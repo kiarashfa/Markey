@@ -1,0 +1,249 @@
+{
+  "id": "fiat-panda-312",
+  "name": "Fiat Panda (312)",
+  "fullName": "Fiat Panda (312), 2011–present",
+  "kind": "generation",
+  "parent": "fiat-panda",
+  "brandRef": "fiat",
+  "generationCode": "312",
+  "productionYears": {
+    "start": 2011,
+    "end": null
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "lpg",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "a-segment",
+  "positioning": "mainstream",
+  "assembly": [],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 3653,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox gives a length range of 3653–3686 mm across variants. The lowest figure is stored; the full range is recorded here."
+    },
+    "width": {
+      "value": 1643,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox gives a width range of 1643–1672 mm across variants, with the 4x4 at the wider end. The lowest figure is stored; the full range is recorded here."
+    },
+    "height": {
+      "value": 1551,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox gives a height range of 1551–1605 mm across variants. The lowest figure is stored; the full range is recorded here."
+    },
+    "wheelbase": {
+      "value": 2300,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda"
+    },
+    "kerbWeight": {
+      "value": 940,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-panda",
+      "sourceNote": "The infobox gives a weight range of 940–1115 kg across variants, without saying which is kerb weight. The lowest figure is stored; the full range is recorded here."
+    }
+  },
+  "trims": [
+    {
+      "id": "0-9-twinair-turbo",
+      "name": "0.9 TwinAir Turbo",
+      "productionYears": {
+        "start": 2011,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-2",
+        "cylinders": 2,
+        "displacement": {
+          "value": 875,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-panda"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 62.52,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 85 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 62.52 kW."
+      },
+      "torque": {
+        "value": 145,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 145 Nm at 1,900 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 11.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "topSpeed": {
+        "value": 177,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-2-fire-8v",
+      "name": "1.2 Fire 8v",
+      "productionYears": {
+        "start": 2011,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "Fire",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1242,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-panda"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 50.75,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 69 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 50.75 kW."
+      },
+      "torque": {
+        "value": 102,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 102 Nm at 3,000 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 14.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "topSpeed": {
+        "value": 164,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-3-multijet-ii",
+      "name": "1.3 Multijet II",
+      "productionYears": {
+        "start": 2011,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1248,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-panda"
+        }
+      },
+      "power": {
+        "value": 55.16,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 75 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW, giving 55.16 kW."
+      },
+      "torque": {
+        "value": 190,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda",
+        "sourceNote": "Published as 190 Nm at 1,500 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 12.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "topSpeed": {
+        "value": 168,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-panda",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_Panda"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-panda-312/hero.webp",
+    "alt": "Red third-generation Fiat Panda seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 954,
+    "caption": "The 312 Panda, photographed in 2018.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 Fiat Panda Easy 1.2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Fiat_Panda_Easy_1.2.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-panda"
+  ]
+}

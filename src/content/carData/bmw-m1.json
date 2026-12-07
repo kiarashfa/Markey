@@ -1,0 +1,18 @@
+{
+  "id": "bmw-m1",
+  "name": "BMW M1",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "bmw",
+  "productionYears": {
+    "start": 1978,
+    "end": 1981
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-m1"
+  ]
+}

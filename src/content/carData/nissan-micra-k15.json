@@ -1,0 +1,144 @@
+{
+  "id": "nissan-micra-k15",
+  "name": "Nissan Micra (K15)",
+  "fullName": "Nissan Micra (K15, electric), 2025–present",
+  "kind": "generation",
+  "parent": "nissan-micra",
+  "brandRef": "nissan",
+  "generationCode": "K15",
+  "productionYears": {
+    "start": 2025,
+    "end": null
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 3999,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra"
+    },
+    "width": {
+      "value": 1750,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra"
+    },
+    "height": {
+      "value": 1505,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra"
+    },
+    "wheelbase": {
+      "value": 2540,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra"
+    }
+  },
+  "trims": [
+    {
+      "id": "40-kwh-lfp",
+      "name": "40 kWh (LFP)",
+      "productionYears": {
+        "start": 2025,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "batteryCapacity": {
+        "value": 40,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceNote": "A 40 kWh lithium iron phosphate battery, as the article gives it. It does not say whether this is gross or usable energy."
+      },
+      "power": {
+        "value": 90,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Micra",
+        "sourceNote": "Published as 90 kW (121 bhp) for the front-mounted motor. The article gives no separate torque figure for this version. Front-wheel drive is recorded from the front-mounted motor, as the article does not state the drive layout in terms of wheels."
+      },
+      "electricRange": {
+        "value": 309,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Micra",
+        "sourceNote": "WLTP range, as the article gives it: 309 km (192 mi). WLTP is not comparable with an EPA figure."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "52-kwh-nmc",
+      "name": "52 kWh (NMC)",
+      "productionYears": {
+        "start": 2025,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "batteryCapacity": {
+        "value": 52,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceNote": "A 52 kWh nickel manganese cobalt battery, as the article gives it. It does not say whether this is gross or usable energy."
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Micra",
+        "sourceNote": "Published as 110 kW (148 bhp) for the front-mounted motor. The article gives no separate torque figure for this version. Front-wheel drive is recorded from the front-mounted motor, as the article does not state the drive layout in terms of wheels."
+      },
+      "electricRange": {
+        "value": 408,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-nissan-micra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Micra",
+        "sourceNote": "WLTP range, given by the article as up to 408 km (253 mi). The figure is a maximum, not a typical value."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-micra-k15/hero.webp",
+    "alt": "Grey sixth-generation Nissan Micra electric seen from the front three-quarter angle, with its wide wheels and sharp front lamps",
+    "width": 1600,
+    "height": 862,
+    "caption": "The sixth-generation Micra, a battery electric car, in Evolve trim.",
+    "credit": {
+      "author": "© M 93",
+      "title": "File:Nissan Micra Evolve (VI) – f 11042026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Micra_Evolve_(VI)_–_f_11042026.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-micra"
+  ]
+}

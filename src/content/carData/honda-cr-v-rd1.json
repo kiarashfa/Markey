@@ -1,0 +1,125 @@
+{
+  "id": "honda-cr-v-rd1",
+  "name": "Honda CR-V (RD1)",
+  "fullName": "Honda CR-V (RD1), 1995–2001",
+  "kind": "generation",
+  "parent": "honda-cr-v",
+  "brandRef": "honda",
+  "generationCode": "RD1",
+  "productionYears": {
+    "start": 1995,
+    "end": 2001
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "Hiroyuki Kawase",
+  "assembly": [],
+  "spotlight": false,
+  "trims": [
+    {
+      "id": "b20b",
+      "name": "2.0 LX (B20B)",
+      "productionYears": {
+        "start": 1995,
+        "end": 2001
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "B20B",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1973,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-cr-v",
+          "sourceNote": "Engine table capacity for the B20B, given as 1,973 cc. The body text rounds it to 2.0 L."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 95.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-cr-v",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V",
+        "sourceNote": "Published as 128 hp in the engine table, with no PS or kW qualifier. Read as mechanical horsepower, the reading the article's own unit template uses, and converted at 1 hp = 0.745699872 kW, giving 95.45 kW. Read as metric PS it would be about 1.4% lower."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "b20z",
+      "name": "2.0 (B20Z, from the 2000 model year)",
+      "productionYears": {
+        "start": 2000,
+        "end": 2001
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "B20Z",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1973,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-cr-v",
+          "sourceNote": "Engine table capacity for the B20Z1, given as 1,973 cc."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 109.62,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-cr-v",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V",
+        "sourceNote": "Published as 147 hp in the facelift section, with no PS or kW qualifier. Read as mechanical horsepower, as above, and converted at 1 hp = 0.745699872 kW, giving 109.62 kW. The engine table dates the B20Z1 to 1999–2002, while the text dates the change to the 2000 model year; the text is used here."
+      },
+      "torque": {
+        "value": 180.32,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-honda-cr-v",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V",
+        "sourceNote": "Published as 133 lb-ft at 4,500 rpm, converted at 1 lb-ft = 1.3558179483 N⋅m, giving 180.32 N⋅m."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/honda-cr-v-rd1/hero.webp",
+    "alt": "Silver first-generation Honda CR-V (RD1) seen from the front right, showing its tall, upright body and small wheels",
+    "width": 1600,
+    "height": 826,
+    "caption": "The RD1 was Honda's first in-house sport utility vehicle, launched with a single trim.",
+    "credit": {
+      "author": "Guyon from Richmond, VA, United States of America",
+      "title": "File:1996 Honda CR-V (RD1), front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Honda_CR-V_(RD1),_front_right.jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-honda-cr-v"
+  ]
+}

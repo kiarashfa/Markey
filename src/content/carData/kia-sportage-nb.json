@@ -1,0 +1,68 @@
+{
+  "id": "kia-sportage-nb",
+  "name": "Kia Sportage (NB)",
+  "fullName": "Kia Sportage (NB), 1993–2002",
+  "kind": "generation",
+  "parent": "kia-sportage",
+  "brandRef": "kia",
+  "generationCode": "NB",
+  "productionYears": {
+    "start": 1993,
+    "end": 2002
+  },
+  "bodyStyles": [
+    "suv",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "4wd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4030,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage",
+      "sourceNote": "The infobox gives 4030 mm for the three-door, 4245 mm for the five-door and 4440 mm for the Grand Wagon. The lowest figure, the three-door's, is stored; the full range is recorded here."
+    },
+    "width": {
+      "value": 1855,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage"
+    },
+    "height": {
+      "value": 1635,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sportage"
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/kia-sportage-nb/hero.webp",
+    "alt": "White first-generation Kia Sportage five-door seen from the front three-quarter angle, with its square body and chrome bumper",
+    "width": 1600,
+    "height": 936,
+    "caption": "A late first-generation Sportage, the NB that Kia sold from 1993 to 2002.",
+    "credit": {
+      "author": "IFCAR",
+      "title": "File:1st Kia Sportage 4-door.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1st_Kia_Sportage_4-door.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sportage"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "volkswagen-new-beetle-9c",
+  "name": "Volkswagen New Beetle (9C)",
+  "fullName": "Volkswagen New Beetle, 1997–2011",
+  "kind": "generation",
+  "parent": "volkswagen-new-beetle",
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 1997,
+    "end": 2011
+  },
+  "bodyStyles": [
+    "hatchback",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "J Mays, Freeman Thomas and Peter Schreyer",
+  "assembly": [
+    "Wolfsburg, Germany (1997–1999)",
+    "Puebla, Mexico (1999–2011)",
+    "Hai Phong, Vietnam (CKD, 2011–2019)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4081,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-new-beetle",
+      "sourceNote": "Published as 4,081–4,129 mm across years and body styles; the lowest is stored."
+    },
+    "width": {
+      "value": 1721,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-new-beetle"
+    },
+    "height": {
+      "value": 1498,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-new-beetle",
+      "sourceNote": "The 2003–2011 hatchback; the infobox gives 1,511 mm for 1998–2000 cars and 1,501 mm for the convertible."
+    },
+    "wheelbase": {
+      "value": 2515,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-new-beetle"
+    },
+    "kerbWeight": {
+      "value": 1230,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-new-beetle",
+      "sourceNote": "Curb weight from the article's specifications list; it does not say which engine or year it describes."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-4",
+      "name": "1.4 (BCA)",
+      "productionYears": {
+        "start": 2001,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "BCA",
+        "configuration": "inline-4, 16 valve",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-new-beetle"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 55.16,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-new-beetle",
+        "sourceNote": "75 PS at 5,000 rpm, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 126,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-new-beetle",
+        "sourceNote": "At 3,800 rpm."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-8t",
+      "name": "1.8 T (APH family)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2002
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "APH",
+        "configuration": "inline-4 turbo, 20 valve",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1781,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-new-beetle"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110.32,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-new-beetle",
+        "sourceNote": "150 PS at 5,800 rpm, converted at 1 PS = 0.73549875 kW. The earlier AGU engine is listed at 150 PS and 210 Nm; this entry uses the later APH-family row."
+      },
+      "torque": {
+        "value": 220,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-new-beetle",
+        "sourceNote": "At 2,000–4,200 rpm."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-new-beetle-9c/hero.webp",
+    "alt": "Side three-quarter view of a 2002 Volkswagen New Beetle 2.0 with its round, domed roofline",
+    "width": 1600,
+    "height": 857,
+    "caption": "A 2002 New Beetle 2.0: the Beetle outline redrawn over Golf mechanicals.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:2002 Volkswagen New Beetle (9C MY02.5) 2.0 coupe (2010-10-01) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-new-beetle",
+    "wikipedia-drag-coefficients"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "toyota-avensis-t270",
+  "name": "Toyota Avensis (T270)",
+  "fullName": "Toyota Avensis (T270), 2008–2018",
+  "kind": "generation",
+  "parent": "toyota-avensis",
+  "brandRef": "toyota",
+  "generationCode": "T270",
+  "productionYears": {
+    "start": 2008,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Toyota ED² (initial design)",
+  "assembly": [
+    "Burnaston, Derbyshire, UK (Toyota Manufacturing UK)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis",
+      "sourceNote": "The article gives 4695 mm for the saloon and 4780 mm for the estate. The saloon figure is stored as the lower value, and the estate figure is recorded here only as the other end of the range."
+    },
+    "width": {
+      "value": 1810,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis"
+    },
+    "height": {
+      "value": 1480,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis"
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-avensis"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-8-vvti-2zrfae",
+      "name": "1.8 VVT-i (2ZR-FAE)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "2ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 108,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-vvti-3zrfae",
+      "name": "2.0 VVT-i (3ZR-FAE)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "3ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 112,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-2-d-4d-2adftv",
+      "name": "2.2 D-4D (2AD-FTV)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "2AD-FTV",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-avensis",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Avensis"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-avensis-t270/hero.webp",
+    "alt": "Silver third-generation Toyota Avensis saloon seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 858,
+    "caption": "The T270 saloon. The article says the car was built at Burnaston in Derbyshire.",
+    "credit": {
+      "author": "Cutlass",
+      "title": "File:2011 Toyota Avensis in Aspen Grey, front left, 06-06-2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Toyota_Avensis_in_Aspen_Grey,_front_left,_06-06-2025.jpg",
+      "licenseType": "cc0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-avensis"
+  ]
+}

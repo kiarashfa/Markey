@@ -1,0 +1,172 @@
+{
+  "id": "bmw-x3-g45",
+  "name": "BMW X3 (G45)",
+  "fullName": "BMW X3 (G45), 2024–present",
+  "kind": "generation",
+  "parent": "bmw-x3",
+  "brandRef": "bmw",
+  "generationCode": "G45",
+  "productionYears": {
+    "start": 2024,
+    "end": null
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "mild-hybrid",
+    "phev"
+  ],
+  "drivetrains": [
+    "awd",
+    "rwd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "premium",
+  "designer": "Jacek Pepłowski, Martin Simmet, Serkan Budur (exterior)",
+  "assembly": [
+    "Greer, South Carolina, USA (Spartanburg)",
+    "Rosslyn, South Africa (BMW SA)",
+    "Dadong, China (BBA)"
+  ],
+  "spotlight": false,
+  "trims": [
+    {
+      "id": "20-xdrive",
+      "name": "20 xDrive",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "mild-hybrid",
+      "transmission": "8-speed ZF 8HP automatic",
+      "gears": 8,
+      "engine": {
+        "code": "B48",
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 139.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)",
+        "sourceNote": "Published as 187 hp at 4,400–6,500 rpm for the engine alone. Converted at 1 hp = 0.745699872 kW (mechanical horsepower, the reading the article's own unit template uses), giving 139.45 kW. The 48 V mild-hybrid motor's 18 hp and the 205 hp combined system output are not recorded here."
+      },
+      "torque": {
+        "value": 310,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)",
+        "sourceNote": "Engine torque at 1,500–4,000 rpm. The motor's 200 Nm is not added to it, as the two cannot be summed into one figure."
+      },
+      "zeroToHundredKph": {
+        "value": 7.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)"
+      },
+      "topSpeed": {
+        "value": 215,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "30-xdrive",
+      "name": "30 xDrive",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "mild-hybrid",
+      "transmission": "8-speed ZF 8HP automatic",
+      "gears": 8,
+      "engine": {
+        "code": "B48",
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 187.17,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)",
+        "sourceNote": "Published as 251 hp at 4,700–6,500 rpm for the engine alone. Converted at 1 hp = 0.745699872 kW (mechanical horsepower, the reading the article's own unit template uses), giving 187.17 kW. The 251 hp combined system output is not recorded here."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)",
+        "sourceNote": "Engine torque at 1,600–4,500 rpm. The motor's 200 Nm is not added to it, as the two cannot be summed into one figure."
+      },
+      "zeroToHundredKph": {
+        "value": 6.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)"
+      },
+      "topSpeed": {
+        "value": 210,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-bmw-x3-g45",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_X3_(G45)"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-x3-g45/hero.webp",
+    "alt": "Dark grey BMW X3 (G45) seen from the front three-quarter angle, with the vertical twin kidney grille and the wide, square-cut body",
+    "width": 1600,
+    "height": 1069,
+    "caption": "The fourth-generation X3, unveiled in June 2024, shown in 20 form.",
+    "credit": {
+      "author": "Alexander Migl",
+      "title": "File:BMW G45 20 DSC 7119.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_DSC_7119.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/bmw-x3-g45/gallery-1.webp",
+      "alt": "Pale beige BMW X3 30 xDrive (G45) seen from the rear three-quarter angle, with its horizontal tail light bar",
+      "width": 1200,
+      "height": 646,
+      "caption": "A 30 xDrive, the higher of the two petrol mild-hybrid versions recorded in this entry.",
+      "credit": {
+        "author": "Alexander Migl",
+        "title": "File:BMW G45 30 DSC 7196.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G45_30_DSC_7196.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-x3-g45"
+  ]
+}

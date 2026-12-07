@@ -1,0 +1,142 @@
+{
+  "id": "audi-a5-b10",
+  "name": "Audi A5 (B10)",
+  "fullName": "Audi A5 (B10), 2024–present",
+  "kind": "generation",
+  "parent": "audi-a5",
+  "brandRef": "audi",
+  "generationCode": "B10",
+  "productionYears": {
+    "start": 2024,
+    "end": null
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "premium",
+  "assembly": [
+    "Neckarsulm, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4829,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Standard car; the long-wheelbase Chinese A5L saloon is 4,908 mm."
+    },
+    "width": {
+      "value": 1860,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5"
+    },
+    "height": {
+      "value": 1440,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5"
+    },
+    "wheelbase": {
+      "value": 2900,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Standard car; the Chinese A5L saloon is 2,969 mm."
+    },
+    "kerbWeight": {
+      "value": 1770,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "The infobox gives 1,770–2,040 kg for the line-up, not per engine; the lowest is stored at generation level and not assigned to a trim."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "2-0-tfsi-150ps",
+      "name": "2.0 TFSI 150 PS",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EA888",
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a5",
+          "sourceNote": "Published as 1.984 litres in the engine table."
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110.32,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "150 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a5"
+      },
+      "zeroToHundredKph": {
+        "value": 9.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "Listed for both saloon and Avant in the engine table; test conditions not stated."
+      },
+      "topSpeed": {
+        "value": 216,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "Saloon; the Avant is listed at 214 km/h."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a5-b10/hero.webp",
+    "alt": "Front three-quarter view of a third-generation Audi A5 B10",
+    "width": 1600,
+    "height": 858,
+    "caption": "The B10 A5, the first car on the Premium Platform Combustion.",
+    "credit": {
+      "author": "Alexander Migl",
+      "title": "File:Audi A5 B10 DSC 7314.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a5"
+  ]
+}

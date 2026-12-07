@@ -1,0 +1,169 @@
+{
+  "id": "audi-a5-8t",
+  "name": "Audi A5 (8T/8F)",
+  "fullName": "Audi A5 (8T/8F), 2007–2016",
+  "kind": "generation",
+  "parent": "audi-a5",
+  "brandRef": "audi",
+  "generationCode": "8T/8F",
+  "productionYears": {
+    "start": 2007,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "coupe",
+    "convertible",
+    "liftback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "premium",
+  "designer": "Walter de Silva and Satoshi Wada (2003 design); Achim Badstübner (facelift)",
+  "assembly": [
+    "Ingolstadt, Germany (Coupé and Sportback)",
+    "Neckarsulm, Germany (Cabriolet)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4626,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Coupé and Cabriolet; the Sportback is 4,712 mm."
+    },
+    "width": {
+      "value": 1854,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5"
+    },
+    "height": {
+      "value": 1372,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Coupé; the Cabriolet is 1,383 mm and the Sportback 1,391 mm."
+    },
+    "wheelbase": {
+      "value": 2751,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Coupé and Cabriolet; the Sportback is 2,811 mm."
+    },
+    "kerbWeight": {
+      "value": 1500,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a5",
+      "sourceNote": "Coupé, as published in the infobox; the Sportback is 1,565 kg and the Cabriolet 1,695 kg. The article does not say which engine."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "2-0-tfsi-quattro",
+      "name": "2.0 TFSI quattro (155 kW)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2016
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EA888",
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a5"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 155,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "At 6,000 rpm."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "At 1,500–4,200 rpm."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "3-0-tdi-quattro",
+      "name": "3.0 TDI quattro (176 kW)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2011
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "CAPA",
+        "configuration": "V6 turbodiesel",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2967,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a5"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 176,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "At 4,000–4,400 rpm."
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a5",
+        "sourceNote": "At 1,500–3,000 rpm."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a5-8t/hero.webp",
+    "alt": "Front view of a 2010 first-generation Audi A5 SE TDi 2.0 coupé",
+    "width": 1600,
+    "height": 652,
+    "caption": "A 2010 A5 coupé: the third coupé in Audi's line-up after the TT and R8.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2010 Audi A5 SE TDi 2.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Audi_A5_SE_TDi_2.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a5"
+  ]
+}

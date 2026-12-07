@@ -1,0 +1,18 @@
+{
+  "id": "ford-escort-europe",
+  "name": "Ford Escort (Europe)",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 1968,
+    "end": 2004
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-escort-europe"
+  ]
+}

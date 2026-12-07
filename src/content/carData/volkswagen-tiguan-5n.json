@@ -1,0 +1,131 @@
+{
+  "id": "volkswagen-tiguan-5n",
+  "name": "Volkswagen Tiguan (5N)",
+  "fullName": "Volkswagen Tiguan (5N), 2007–2018",
+  "kind": "generation",
+  "parent": "volkswagen-tiguan",
+  "brandRef": "volkswagen",
+  "generationCode": "5N",
+  "productionYears": {
+    "start": 2007,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "Klaus Bischoff, Marc Lichte and Andreas Mindt",
+  "assembly": [
+    "Wolfsburg, Germany",
+    "Anting, China (SAIC-VW)",
+    "Kaluga, Russia"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4427,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "Published as 4,427–4,432 mm across variants; the lowest is stored."
+    },
+    "width": {
+      "value": 1809,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan"
+    },
+    "height": {
+      "value": 1666,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "Published as 1,666–1,686 mm across variants; the lowest is stored."
+    },
+    "wheelbase": {
+      "value": 2604,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-tiguan",
+      "sourceNote": "Published as 2,604–2,684 mm across variants; the lowest is stored."
+    }
+  },
+  "trims": [
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "2-0-tdi-140",
+      "name": "2.0 TDI 140 PS",
+      "productionYears": {
+        "start": 2007,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4 turbodiesel",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 102.97,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-tiguan",
+        "sourceNote": "Launch diesel, 140 PS at 1 PS = 0.73549875 kW. Wikipedia names it as one of the two launch engines in Europe."
+      }
+    },
+    {
+      "prices": [],
+      "marketVariants": [],
+      "id": "1-4-tsi-150",
+      "name": "1.4 TSI 150 PS",
+      "productionYears": {
+        "start": 2007,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4 turbo",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110.32,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-tiguan",
+        "sourceNote": "Launch petrol, 150 PS at 1 PS = 0.73549875 kW."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-tiguan-5n/hero.webp",
+    "alt": "Front three-quarter view of a first-generation Volkswagen Tiguan compact SUV parked outdoors",
+    "width": 1600,
+    "height": 1065,
+    "caption": "The first Tiguan, on the PQ46 platform it shared with the Passat B6.",
+    "credit": {
+      "author": "IFCAR",
+      "title": "File:2010 Volkswagen Tiguan -- 04-24-2010.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Tiguan_--_04-24-2010.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-tiguan"
+  ]
+}

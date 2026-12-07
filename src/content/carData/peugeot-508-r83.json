@@ -1,0 +1,234 @@
+{
+  "id": "peugeot-508-r83",
+  "name": "Peugeot 508 (R83)",
+  "fullName": "Peugeot 508 (R83), 2018–2025",
+  "kind": "generation",
+  "parent": "peugeot-508",
+  "brandRef": "peugeot",
+  "generationCode": "R83",
+  "productionYears": {
+    "start": 2018,
+    "end": 2025
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "trims": [
+    {
+      "id": "1-6-puretech-225",
+      "name": "1.6 PureTech (225 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2021
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "8-speed Aisin EAT8 automatic",
+      "gears": 8,
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-508"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 165.49,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 225 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 165.49 kW. The engine table does not state a drivetrain; front-wheel drive is recorded because it is the base layout the infobox gives, and the all-wheel-drive version is not recorded."
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 300 Nm at 1,900 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 7.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508"
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-5-bluehdi-130",
+      "name": "1.5 BlueHDi (130 PS, EAT8)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2024
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "8-speed Aisin EAT8 automatic",
+      "gears": 8,
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1499,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-508"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 95.61,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 130 PS at 3,750 rpm. Converted at 1 PS = 0.73549875 kW, giving 95.61 kW. The engine table does not state a drivetrain; front-wheel drive is recorded for the reason given on the 225 PS trim."
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 300 Nm at 1,750 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 10,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508"
+      },
+      "topSpeed": {
+        "value": 208,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "The article marks this as electronically limited."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-bluehdi-180",
+      "name": "2.0 BlueHDi (180 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2020
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "8-speed Aisin EAT8 automatic",
+      "gears": 8,
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-508"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 132.39,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 180 PS at 3,750 rpm. Converted at 1 PS = 0.73549875 kW, giving 132.39 kW. The engine table does not state a drivetrain; front-wheel drive is recorded for the reason given on the 225 PS trim."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508",
+        "sourceNote": "Published as 400 Nm at 2,000 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 8.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508"
+      },
+      "topSpeed": {
+        "value": 235,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-508",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_508"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-508-r83/hero.webp",
+    "alt": "Dark grey Peugeot 508 saloon seen from the rear three-quarter angle, with its wide tail lamps and twin exhaust tips",
+    "width": 1600,
+    "height": 797,
+    "caption": "The second-generation 508 saloon, in GT Blue HDi form.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 Peugeot 508 GT Blue HDi Automatic 2.0.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Peugeot_508_GT_Blue_HDi_Automatic_2.0.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/peugeot-508-r83/gallery-1.webp",
+      "alt": "Silver Peugeot 508 SW estate seen from the front three-quarter angle, with its sloping roofline and alloy wheels",
+      "width": 1200,
+      "height": 618,
+      "caption": "The estate version, the SW, in the facelifted styling.",
+      "credit": {
+        "author": "Vauxford",
+        "title": "File:2018 Peugeot 508 GT SW HDi Automatic 2.0 Front.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Peugeot_508_GT_SW_HDi_Automatic_2.0_Front.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-508"
+  ]
+}

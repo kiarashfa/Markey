@@ -1,0 +1,20 @@
+{
+  "id": "volkswagen-new-beetle",
+  "name": "Volkswagen New Beetle",
+  "fullName": "Volkswagen New Beetle, 1997–2011",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 1997,
+    "end": 2011
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-new-beetle"
+  ]
+}

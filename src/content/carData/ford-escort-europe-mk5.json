@@ -1,0 +1,177 @@
+{
+  "id": "ford-escort-europe-mk5",
+  "name": "Ford Escort Mk5 (Europe)",
+  "fullName": "Ford Escort Mk5 (Europe), 1990–1995",
+  "kind": "generation",
+  "parent": "ford-escort-europe",
+  "brandRef": "ford",
+  "generationCode": "Mk5",
+  "productionYears": {
+    "start": 1990,
+    "end": 1995
+  },
+  "bodyStyles": [
+    "hatchback",
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4036,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "The infobox gives 4036 mm for the hatchback, and 4268 mm for the saloon and estate. The lowest figure, the hatchback's, is stored; the full range is recorded here."
+    },
+    "width": {
+      "value": 1692,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe"
+    },
+    "height": {
+      "value": 1395,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe"
+    },
+    "wheelbase": {
+      "value": 2525,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe"
+    },
+    "kerbWeight": {
+      "value": 900,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ford-escort-europe",
+      "sourceNote": "The infobox gives a weight range of 900–1070 kg across variants, without saying which is kerb weight. The lowest figure is stored; the full range is recorded here."
+    }
+  },
+  "trims": [
+    {
+      "id": "2-0-efi-dohc",
+      "name": "2.0 EFi (DOHC, 150 PS)",
+      "productionYears": {
+        "start": 1990,
+        "end": 1995
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-escort-europe"
+        }
+      },
+      "power": {
+        "value": 110.32,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-escort-europe",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+        "sourceNote": "Published as 150 PS. Converted at 1 PS = 0.73549875 kW, giving 110.32 kW. The engine list gives no production years for each engine, so the trim carries the generation's span, which is an assignment and not a per-engine date from the source."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "rs-cosworth-ybt",
+      "name": "RS Cosworth (YBT, 227 PS)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1995
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "Cosworth YBT",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-escort-europe"
+        }
+      },
+      "power": {
+        "value": 166.96,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-escort-europe",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+        "sourceNote": "Published as 227 PS. Converted at 1 PS = 0.73549875 kW, giving 166.96 kW. The article's text dates the RS Cosworth's launch to early 1992. Its end year is the generation's end, an assignment rather than a source figure. Four-wheel drive is taken from the infobox's layout line for 1990–2004, which the article does not tie to this engine in the section read."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-8-td-endura-d",
+      "name": "1.8 TD Endura D (90 PS)",
+      "productionYears": {
+        "start": 1990,
+        "end": 1995
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "Endura D",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1753,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-escort-europe"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 66.19,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-escort-europe",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+        "sourceNote": "Published as 90 PS. Converted at 1 PS = 0.73549875 kW, giving 66.19 kW. The engine list gives no production years for each engine, so the trim carries the generation's span, which is an assignment and not a per-engine date from the source."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-escort-europe-mk5/hero.webp",
+    "alt": "Red fifth-generation Ford Escort Mk5 seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 1200,
+    "caption": "A Mk5 Escort, the generation launched in September 1990.",
+    "credit": {
+      "author": "Skish at English Wikipedia",
+      "title": "File:Escort Mk5b.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escort_Mk5b.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-escort-europe"
+  ]
+}

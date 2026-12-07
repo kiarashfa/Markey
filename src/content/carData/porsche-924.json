@@ -1,0 +1,18 @@
+{
+  "id": "porsche-924",
+  "name": "Porsche 924",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1976,
+    "end": 1988
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-924"
+  ]
+}

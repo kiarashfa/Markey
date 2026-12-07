@@ -1,0 +1,18 @@
+{
+  "id": "peugeot-406",
+  "name": "Peugeot 406",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 1995,
+    "end": 2008
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-406"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "nissan-micra-k10",
+  "name": "Nissan Micra (K10)",
+  "fullName": "Nissan Micra (K10), 1982–1992",
+  "kind": "generation",
+  "parent": "nissan-micra",
+  "brandRef": "nissan",
+  "generationCode": "K10",
+  "productionYears": {
+    "start": 1982,
+    "end": 1992
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "economy",
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 3785,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra",
+      "sourceNote": "The infobox dimensions are for the first-generation car at launch, as the infobox gives them. They are not a range across the K10's later variants."
+    },
+    "width": {
+      "value": 1560,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra",
+      "sourceNote": "The infobox dimensions are for the first-generation car at launch, as the infobox gives them. They are not a range across the K10's later variants."
+    },
+    "height": {
+      "value": 1395,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra",
+      "sourceNote": "The infobox dimensions are for the first-generation car at launch, as the infobox gives them. They are not a range across the K10's later variants."
+    },
+    "wheelbase": {
+      "value": 2300,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra",
+      "sourceNote": "The infobox dimensions are for the first-generation car at launch, as the infobox gives them. They are not a range across the K10's later variants."
+    },
+    "kerbWeight": {
+      "value": 635,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-nissan-micra",
+      "sourceNote": "Given in the infobox as 635 kg. The article does not label it kerb or dry weight, and it is the launch car's figure."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/nissan-micra-k10/hero.webp",
+    "alt": "Yellow first-generation Nissan Micra K10 three-door hatchback seen from the rear three-quarter angle",
+    "width": 1600,
+    "height": 922,
+    "caption": "A 1984 Micra GL, the K10 that went on sale in the UK in the summer of 1983.",
+    "credit": {
+      "author": "Rob from United Kingdom, cropped and levels altered by uploader Mr.choppers",
+      "title": "File:1984 Nissan Micra GL (K10).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Nissan_Micra_GL_(K10).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-micra"
+  ]
+}

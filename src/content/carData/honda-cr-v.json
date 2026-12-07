@@ -1,0 +1,18 @@
+{
+  "id": "honda-cr-v",
+  "name": "Honda CR-V",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "honda",
+  "productionYears": {
+    "start": 1995,
+    "end": null
+  },
+  "spotlight": false,
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-honda-cr-v"
+  ]
+}
