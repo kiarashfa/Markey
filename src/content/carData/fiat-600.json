@@ -1,0 +1,16 @@
+{
+  "id": "fiat-600",
+  "name": "Fiat 600",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1955,
+    "end": 1969
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-600"
+  ]
+}

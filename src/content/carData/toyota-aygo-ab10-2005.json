@@ -1,0 +1,227 @@
+{
+  "id": "toyota-aygo-ab10-2005",
+  "name": "Toyota Aygo (AB10)",
+  "fullName": "Toyota Aygo (AB10), 2005–2014",
+  "kind": "generation",
+  "parent": "toyota-aygo",
+  "brandRef": "toyota",
+  "generationCode": "AB10",
+  "successor": "toyota-aygo-ab40-2014",
+  "productionYears": {
+    "start": 2005,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "economy",
+  "assembly": [
+    "Kolín, Czech Republic (TPCA/TMMCZ)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3405,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "width": {
+      "value": 1615,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "height": {
+      "value": 1465,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "wheelbase": {
+      "value": 2340,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "kerbWeight": {
+      "value": 835,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+      "sourceNote": "Lowest of the infobox range of 835 to 890 kg, which the article gives without naming the body or engine for either end. The weight is not qualified as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-0-vvt-i-69-ps",
+      "name": "1.0 VVT-i (69 PS)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2014
+      },
+      "engine": {
+        "code": "1KR-FE",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-aygo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 50.75,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 69 PS at 6,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 50.7494 kW, stored as 50.75 kW."
+      },
+      "torque": {
+        "value": 93,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 93 Nm at 3,600 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 0 to 100 km/h in 12.3 s."
+      },
+      "topSpeed": {
+        "value": 157.72,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 98 mph, converted at 1 mile = 1.609344 km, giving 157.7 km/h. This is a speed converted between units, not a different test."
+      },
+      "fuelEconomy": {
+        "value": 4.3,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Fuel economy under the NEDC cycle, as the article's engine table names it."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-4-d-4d-56-ps",
+      "name": "1.4 D-4D (56 PS)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2007
+      },
+      "engine": {
+        "code": "DV4-TD",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1398,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-aygo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 41.19,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 56 PS at 4,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 41.1879 kW, stored as 41.19 kW."
+      },
+      "torque": {
+        "value": 130,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 130 Nm at 1,750 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 14.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 0 to 100 km/h in 14.8 s."
+      },
+      "topSpeed": {
+        "value": 154.49,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 96 mph, converted at 1 mile = 1.609344 km, giving 154.5 km/h. This is a speed converted between units, not a different test."
+      },
+      "fuelEconomy": {
+        "value": 4.0,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Fuel economy under the NEDC cycle, as the article's engine table names it."
+      },
+      "co2": {
+        "value": 109,
+        "unit": "g/km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "CO2 under the NEDC cycle, as the article's engine table gives it."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-aygo-ab10-2005/hero.webp",
+    "alt": "Blue five-door Toyota Aygo seen from the front three-quarter, with a Toyota badge in the grille and round headlamps on a gravel forecourt",
+    "width": 1600,
+    "height": 1041,
+    "caption": "A first-generation Aygo in blue, showing the car's rounded front and five-door body.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2010 Toyota Aygo Blue 1.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Toyota_Aygo_Blue_1.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-aygo"
+  ]
+}

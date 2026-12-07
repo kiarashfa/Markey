@@ -1,0 +1,17 @@
+{
+  "id": "porsche-boxster-cayman",
+  "name": "Porsche Boxster and Cayman",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1996,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-boxster-986",
+    "wikipedia-porsche-boxster-and-cayman-981"
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "id": "porsche-boxster-981-2012",
+  "name": "Porsche Boxster and Cayman (981)",
+  "fullName": "Porsche Boxster and Cayman (981), 2012–2016",
+  "kind": "generation",
+  "parent": "porsche-boxster-cayman",
+  "brandRef": "porsche",
+  "generationCode": "981",
+  "predecessor": "porsche-boxster-986-1996",
+  "productionYears": {
+    "start": 2012,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "roadster",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Tony Hatter (exterior); Hugh Robinson (Cayman, 2011)",
+  "assembly": [
+    "Stuttgart, Germany",
+    "Zuffenhausen, Germany",
+    "Osnabrück, Germany"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4374,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-981",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+      "sourceNote": "Boxster length. The Cayman is 4380 mm and the Boxster GTS 4404 mm."
+    },
+    "width": {
+      "value": 1801,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-981",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)"
+    },
+    "height": {
+      "value": 1282,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-981",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+      "sourceNote": "Boxster height. The Cayman is 1295 mm and the Boxster GTS 1273 mm."
+    },
+    "wheelbase": {
+      "value": 2475,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-981",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+      "sourceNote": "Same for the Boxster and the Cayman."
+    }
+  },
+  "trims": [
+    {
+      "id": "boxster-2-7-265-ps",
+      "name": "Boxster 2.7 (265 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2706,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-boxster-and-cayman-981",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 194.96,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 265 PS in the article's specification table. Converted at 1 PS = 0.73549875 kW, giving 194.9597 kW, stored as 194.96 kW."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 280 Nm in the article's specification table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's 0 to 100 km/h time from the article's table. The PDK version is 5.7 s."
+      },
+      "topSpeed": {
+        "value": 264,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's top speed from the article's table. The PDK version is 262 km/h."
+      },
+      "mass": {
+        "value": 1330,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The infobox's weight for the manual Boxster. The PDK Boxster is 1360 kg."
+      },
+      "dragCoefficient": {
+        "value": 0.3,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The article states a drag coefficient of 0.30 for the 2.7 Boxster."
+      },
+      "frontalArea": {
+        "value": 1.96,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.801 m x 1.282 m = 1.96 m2. Boxster height is used. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "boxster-s-3-4-315-ps",
+      "name": "Boxster S 3.4 (315 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3436,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-boxster-and-cayman-981",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 231.68,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 315 PS in the article's specification table. Converted at 1 PS = 0.73549875 kW, giving 231.6833 kW, stored as 231.68 kW."
+      },
+      "torque": {
+        "value": 360,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 360 Nm in the article's specification table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's 0 to 100 km/h time from the article's table. The PDK version is 5.0 s."
+      },
+      "topSpeed": {
+        "value": 279,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's top speed from the article's table. The PDK version is 277 km/h."
+      },
+      "mass": {
+        "value": 1340,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The infobox's weight for the manual Boxster S. The PDK Boxster S is 1370 kg."
+      },
+      "dragCoefficient": {
+        "value": 0.31,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The article states a drag coefficient of 0.31 for the S."
+      },
+      "frontalArea": {
+        "value": 1.96,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.801 m x 1.282 m = 1.96 m2. Boxster height is used. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "boxster-spyder-3-8-375-ps",
+      "name": "Boxster Spyder 3.8 (375 PS)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3800,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-boxster-and-cayman-981",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 275.81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 375 PS in the article's specification table. Converted at 1 PS = 0.73549875 kW, giving 275.8121 kW, stored as 275.81 kW."
+      },
+      "torque": {
+        "value": 420,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 420 Nm in the article's specification table."
+      },
+      "zeroToHundredKph": {
+        "value": 4.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "From the article's specification table, manual only, which is the only transmission the Spyder row lists."
+      },
+      "topSpeed": {
+        "value": 290,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "From the article's specification table, manual only."
+      },
+      "mass": {
+        "value": 1315,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The infobox's weight for the Boxster Spyder."
+      },
+      "dragCoefficient": {
+        "value": 0.33,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The article states a drag coefficient of 0.33 for the Spyder."
+      },
+      "frontalArea": {
+        "value": 1.96,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.801 m x 1.282 m = 1.96 m2. Boxster height is used. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "cayman-2-7-275-ps",
+      "name": "Cayman 2.7 (275 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 202.26,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 275 PS at 7,400 rpm in the article's Cayman table. Converted at 1 PS = 0.73549875 kW, giving 202.2597 kW, stored as 202.26 kW. The displacement is not stored, because the article gives it only as 2.7 L."
+      },
+      "torque": {
+        "value": 288.79,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "Published as 213 lb·ft in the article's Cayman table, converted at 1 lb·ft = 1.3558179 Nm, giving 288.79 Nm."
+      },
+      "zeroToHundredKph": {
+        "value": 5.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's 0 to 100 km/h time from the article's Cayman table. The PDK version is 5.6 s."
+      },
+      "topSpeed": {
+        "value": 265,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The manual version's top speed from the article's Cayman table. The PDK version is 264 km/h."
+      },
+      "mass": {
+        "value": 1310,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-981",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(981)",
+        "sourceNote": "The infobox's weight for the manual Cayman. The PDK Cayman is 1340 kg."
+      },
+      "frontalArea": {
+        "value": 1.96,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.801 m x 1.282 m = 1.96 m2. Boxster height is used, because the Cayman's own height of 1295 mm is not stored at generation level. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-boxster-981-2012/hero.webp",
+    "alt": "Yellow Porsche Boxster Spyder with its soft top up, seen from the front three-quarter on a grass verge beside a track",
+    "width": 1600,
+    "height": 900,
+    "caption": "A 2015 Boxster Spyder, the 3.8 litre model of the 981 generation.",
+    "credit": {
+      "author": "Edvvc on Flickr : https://www.flickr.com/photos/edvvc/",
+      "title": "File:2015 Porsche Boxster Spyder on track.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Porsche_Boxster_Spyder_on_track.jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-boxster-and-cayman-981"
+  ]
+}

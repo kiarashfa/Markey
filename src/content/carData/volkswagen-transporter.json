@@ -1,0 +1,16 @@
+{
+  "id": "volkswagen-transporter",
+  "name": "Volkswagen Transporter",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 1950,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-type-2"
+  ]
+}

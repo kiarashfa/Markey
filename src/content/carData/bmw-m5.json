@@ -1,0 +1,16 @@
+{
+  "id": "bmw-m5",
+  "name": "BMW M5",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "bmw",
+  "productionYears": {
+    "start": 1984,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-m5"
+  ]
+}

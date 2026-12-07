@@ -1,0 +1,343 @@
+{
+  "id": "skoda-superb-b8-2015",
+  "name": "Škoda Superb (B8)",
+  "fullName": "Škoda Superb (B8), 2015–2024",
+  "kind": "generation",
+  "parent": "skoda-superb",
+  "brandRef": "skoda-auto",
+  "generationCode": "B8",
+  "predecessor": "skoda-superb-b5-2001",
+  "productionYears": {
+    "start": 2015,
+    "end": 2024
+  },
+  "bodyStyles": [
+    "liftback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Omer Halilhodžić, Dalibor Pantůček, Antti Savio",
+  "assembly": [
+    "Kvasiny, Czech Republic (Škoda Auto Kvasiny)",
+    "Nanjing, China (SVW)",
+    "Aurangabad, India (Škoda India)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4861,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    },
+    "width": {
+      "value": 1864,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    },
+    "height": {
+      "value": 1468,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    },
+    "wheelbase": {
+      "value": 2841,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-5-tsi-110-kw",
+      "name": "1.5 TSI (110 kW)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2024
+      },
+      "engine": {
+        "code": "DADA/DPCA",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1498,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published in kW in the article's engine table."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 250 Nm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 8.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table's manual-gearbox row gives 8.7 s."
+      },
+      "topSpeed": {
+        "value": 217,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table's manual-gearbox row gives 217 km/h."
+      },
+      "frontalArea": {
+        "value": 2.12,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.468 m = 2.12 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-tsi-162-kw",
+      "name": "2.0 TSI (162 kW)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2024
+      },
+      "engine": {
+        "code": "CHHB/DKZA",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6/7-speed DSG",
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 162,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published in kW in the article's engine table."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 350 Nm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 7.0,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 7.0 s."
+      },
+      "topSpeed": {
+        "value": 245,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 245 km/h."
+      },
+      "frontalArea": {
+        "value": 2.12,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.468 m = 2.12 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-tsi-4x4-206-kw",
+      "name": "2.0 TSI 4x4 (206 kW)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2024
+      },
+      "engine": {
+        "code": "CHHB/DKZA",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6/7-speed DSG",
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 206,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published in kW in the article's engine table."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 400 Nm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 5.8 s for this row."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 250 km/h for this row."
+      },
+      "frontalArea": {
+        "value": 2.12,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.468 m = 2.12 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-2-0-tdi-140-kw",
+      "name": "2.0 TDI (140 kW)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "inline-4, turbodiesel",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6/7-speed DSG",
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 140,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published in kW in the article's engine table."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 400 Nm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 8.0,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 8.0 s for this row."
+      },
+      "topSpeed": {
+        "value": 237,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 237 km/h for this row."
+      },
+      "frontalArea": {
+        "value": 2.12,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.468 m = 2.12 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/skoda-superb-b8-2015/hero.webp",
+    "alt": "White Škoda Superb liftback seen from the front three-quarter, with a dark chrome radiator grille, alloy wheels and LED headlamps",
+    "width": 1600,
+    "height": 788,
+    "caption": "A 2018 Superb 162 TSI in the five-door liftback body of the third generation.",
+    "credit": {
+      "author": "EurovisionNim",
+      "title": "File:Skoda Superb 162TSI, 2018 front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_162TSI,_2018_front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-skoda-superb"
+  ]
+}

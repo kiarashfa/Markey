@@ -1,0 +1,187 @@
+{
+  "id": "bmw-m5-f90-2017",
+  "name": "BMW M5 (F90)",
+  "fullName": "BMW M5 (F90), 2017–2023",
+  "kind": "generation",
+  "parent": "bmw-m5",
+  "brandRef": "bmw",
+  "generationCode": "F90",
+  "predecessor": "bmw-m5-e39-1998",
+  "productionYears": {
+    "start": 2017,
+    "end": 2023
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "premium",
+  "designer": "Seungmo Lim",
+  "dimensions": {
+    "length": {
+      "value": 4964.94,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+      "sourceNote": "Published as 195.47 in, converted at 1 in = 25.4 mm. The article takes the figure from a BMW Blog comparison."
+    },
+    "width": {
+      "value": 1902.97,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+      "sourceNote": "Published as 74.92 in, converted at 1 in = 25.4 mm."
+    },
+    "height": {
+      "value": 1472.95,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+      "sourceNote": "Published as 57.99 in, converted at 1 in = 25.4 mm."
+    },
+    "wheelbase": {
+      "value": 2981.96,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bmw-m5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+      "sourceNote": "Published as 117.4 in, converted at 1 in = 25.4 mm."
+    }
+  },
+  "trims": [
+    {
+      "id": "m5-441-kw",
+      "name": "M5 (441 kW)",
+      "productionYears": {
+        "start": 2017,
+        "end": 2023
+      },
+      "engine": {
+        "code": "S63",
+        "configuration": "V8, twin-turbocharged",
+        "cylinders": 8,
+        "aspiration": "turbocharged"
+      },
+      "transmission": "8-speed ZF 8HP automatic",
+      "gears": 8,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 441,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "Published in kW as 441 kW. The article gives the engine's displacement only as 4.4 litres."
+      },
+      "torque": {
+        "value": 750,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "Published as 750 Nm. The article describes this as 70 Nm more than the previous M5."
+      },
+      "zeroToHundredKph": {
+        "value": 3.4,
+        "unit": "s",
+        "status": "conflicting-sources",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "The press kit gives 3.4 s for 0 to 100 km/h, which is stored. The article's Competition paragraph says the Competition's 3.1 s is 0.1 s faster than the regular M5, which implies 3.2 s. The two differ by 6%."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "The electronically limited top speed. The article gives 305 km/h with the optional M Driver's Pack, which is not stored."
+      },
+      "mass": {
+        "value": 1982,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "The infobox gives 1,982 kg, citing a Car Magazine review. The weight's basis, kerb or DIN, is not stated."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "m5-competition-460-kw",
+      "name": "M5 Competition (460 kW)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2023
+      },
+      "engine": {
+        "code": "S63",
+        "configuration": "V8, twin-turbocharged",
+        "cylinders": 8,
+        "aspiration": "turbocharged"
+      },
+      "transmission": "8-speed ZF 8HP automatic",
+      "gears": 8,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 460,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "Published in kW as 460 kW at 6,000 rpm, for the Competition Package introduced in August 2018."
+      },
+      "torque": {
+        "value": 750,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "Published as 750 Nm between 1,800 and 5,800 rpm, unchanged from the standard car."
+      },
+      "zeroToHundredKph": {
+        "value": 3.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-bmw-m5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
+        "sourceNote": "The official 0 to 100 km/h time for the Competition, according to BMW as the article reports it."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-m5-f90-2017/hero.webp",
+    "alt": "Blue BMW M5 F90 saloon seen from the front three-quarter, with black multi-spoke wheels and a blue-tinted front splitter",
+    "width": 1600,
+    "height": 852,
+    "caption": "A 2018 M5 in automatic form, the first M5 with all-wheel drive.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 BMW M5 Automatic 4.4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Automatic_4.4.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bmw-m5"
+  ]
+}

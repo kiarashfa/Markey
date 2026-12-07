@@ -1,0 +1,218 @@
+{
+  "id": "audi-a1-gb-2018",
+  "name": "Audi A1 (GB)",
+  "fullName": "Audi A1 (GB), 2018–2026",
+  "kind": "generation",
+  "parent": "audi-a1",
+  "brandRef": "audi",
+  "generationCode": "GB",
+  "predecessor": "audi-a1-8x-2010",
+  "productionYears": {
+    "start": 2018,
+    "end": 2026
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "premium",
+  "designer": "Doojin Choi",
+  "assembly": [
+    "Martorell, Spain (SEAT)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4029,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "width": {
+      "value": 1740,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "height": {
+      "value": 1409,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "wheelbase": {
+      "value": 2563,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "kerbWeight": {
+      "value": 1165,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+      "sourceNote": "Lowest of the infobox range of 1,165 to 1,335 kg, which the article gives without naming the variant for either end."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-0-tfsi-25-95-ps",
+      "name": "25 TFSI (95 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2026
+      },
+      "engine": {
+        "code": "CHZB",
+        "configuration": "inline-3, turbocharged",
+        "cylinders": 3,
+        "displacement": {
+          "value": 999,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "5-speed manual or 7-speed S tronic",
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 69.87,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 95 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 69.8724 kW, stored as 69.87 kW."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 175 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-5-tfsi-35-150-ps",
+      "name": "35 TFSI (150 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2026
+      },
+      "engine": {
+        "code": "DADA/DPCA/DXDB",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1498,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual or 7-speed S tronic",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 110.32,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 150 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 110.3248 kW, stored as 110.32 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 250 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-tfsi-40-200-ps",
+      "name": "40 TFSI (200 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2026
+      },
+      "engine": {
+        "code": "CZPC/DKZC",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed S tronic",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 147.1,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 200 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 147.0998 kW, stored as 147.10 kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 320 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a1-gb-2018/hero.webp",
+    "alt": "Blue Audi A1 Sportback with a black roof, seen from the front three-quarter, with the Audi rings on a black grille and S line bumpers",
+    "width": 1600,
+    "height": 863,
+    "caption": "A 2019 A1 Sportback in S line trim, the five-door second-generation GB.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2019 Audi A1 S Line 30 TFSi 1.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Audi_A1_S_Line_30_TFSi_1.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a1"
+  ]
+}

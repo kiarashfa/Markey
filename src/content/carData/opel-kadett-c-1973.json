@@ -1,0 +1,279 @@
+{
+  "id": "opel-kadett-c-1973",
+  "name": "Opel Kadett C (1973)",
+  "fullName": "Opel Kadett C (1973–1979)",
+  "kind": "generation",
+  "parent": "opel-kadett",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1973,
+    "end": 1979
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback",
+    "estate",
+    "coupe",
+    "targa"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Bochum, West Germany",
+    "Antwerp, Belgium"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4127,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+      "sourceNote": "The infobox gives 4127 mm without a body qualifier. The City is given as 3922 mm and the Caravan as 4140 mm."
+    },
+    "width": {
+      "value": 1580,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+    },
+    "height": {
+      "value": 1375,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+      "sourceNote": "The infobox gives 1375 mm without a body qualifier. The Coupé is given as 1340 mm and the Caravan as 1385 mm."
+    },
+    "wheelbase": {
+      "value": 2395,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-c",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2s-60-ps",
+      "name": "1.2S (60 PS)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1979
+      },
+      "engine": {
+        "code": "12S",
+        "configuration": "OHV inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1196,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-kadett-c",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 44.13,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "Published as 60 PS at 5,400 rpm. Converted at 1 PS = 0.73549875 kW, giving 44.1299 kW, stored as 44.13 kW. The 1.2N version of the same engine, at 52 and later 55 PS, is not stored here."
+      },
+      "zeroToHundredKph": {
+        "value": 17,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "The article gives 17.0 s for 0 to 100 km/h with the 1.2S in the saloon and coupé. The estate is given as 18.5 s."
+      },
+      "topSpeed": {
+        "value": 142,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "The article gives 142 km/h for the saloon and estate with the 1.2S. The coupé is given as 146 km/h."
+      },
+      "frontalArea": {
+        "value": 1.85,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.580 m x 1.375 m = 1.85 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-6s-75-ps",
+      "name": "1.6S (75 PS)",
+      "productionYears": {
+        "start": 1977,
+        "end": 1979
+      },
+      "engine": {
+        "code": "16S",
+        "configuration": "CIH inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1584,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-kadett-c",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 55.16,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "Published as 75 PS. Converted at 1 PS = 0.73549875 kW, giving 55.1624 kW, stored as 55.16 kW."
+      },
+      "topSpeed": {
+        "value": 160,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "The article says the 1.6S gave a listed top speed of 160 km/h in saloon bodywork."
+      },
+      "frontalArea": {
+        "value": 1.85,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.580 m x 1.375 m = 1.85 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-gt-e-105-ps",
+      "name": "GT/E (105 PS)",
+      "productionYears": {
+        "start": 1975,
+        "end": 1979
+      },
+      "engine": {
+        "code": "19E",
+        "configuration": "CIH inline-4, Bosch L-Jetronic fuel injection",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1897,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-kadett-c",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed dog-leg manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 77.23,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "Published as 105 PS at 5,400 rpm. Converted at 1 PS = 0.73549875 kW, giving 77.2274 kW, stored as 77.23 kW. The article introduces the GT/E in September 1975 but does not give the year the 1.9 engine ended, so the span is the generation's."
+      },
+      "frontalArea": {
+        "value": 1.85,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.580 m x 1.375 m = 1.85 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-rallye-2-0e-110-ps",
+      "name": "Rallye 2.0E (110 PS)",
+      "productionYears": {
+        "start": 1977,
+        "end": 1979
+      },
+      "engine": {
+        "code": "20E",
+        "configuration": "CIH inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1979,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-kadett-c",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 80.9,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C",
+        "sourceNote": "Published as 110 PS at 5,400 rpm. Converted at 1 PS = 0.73549875 kW, giving 80.9049 kW, stored as 80.90 kW."
+      },
+      "topSpeed": {
+        "value": 189,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-c",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_C"
+      },
+      "frontalArea": {
+        "value": 1.85,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.580 m x 1.375 m = 1.85 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-kadett-c-1973/hero.webp",
+    "alt": "Red two-door Opel Kadett C Coupé seen from the front three-quarter, with a chrome grille, a long bonnet and a small rear quarter window",
+    "width": 1600,
+    "height": 1035,
+    "caption": "The Kadett C coupé, from the generation the article calls the last small Opel with rear-wheel drive.",
+    "credit": {
+      "author": "Rudolf Stricker",
+      "title": "File:Opel Kadett C Coupe front 20080206.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_C_Coupe_front_20080206.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-kadett-c"
+  ]
+}

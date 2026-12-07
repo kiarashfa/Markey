@@ -1,0 +1,321 @@
+{
+  "id": "opel-corsa-f-2019",
+  "name": "Opel Corsa F (2019)",
+  "fullName": "Opel Corsa F (2019–present)",
+  "kind": "generation",
+  "parent": "opel-corsa",
+  "brandRef": "opel",
+  "generationCode": "P2JO",
+  "productionYears": {
+    "start": 2019,
+    "end": null
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "designer": "Martin Schaufler (exterior)",
+  "assembly": [
+    "Zaragoza, Spain (Opel Zaragoza)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4060,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    },
+    "width": {
+      "value": 1765,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    },
+    "height": {
+      "value": 1435,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    },
+    "wheelbase": {
+      "value": 2538,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    },
+    "kerbWeight": {
+      "value": 980,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+      "sourceNote": "Lowest of the infobox range of 980 to 1090 kg. The article gives the base Corsa-e at 1455 kg, which is outside this range; the Corsa-e trims carry their own figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2-75-ps",
+      "name": "1.2 (75 PS)",
+      "productionYears": {
+        "start": 2019,
+        "end": 2024
+      },
+      "engine": {
+        "code": "EB2FA",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1199,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-corsa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 55.16,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 75 PS at 5,750 rpm in the article's engine table, which draws on Vauxhall UK price lists. Converted at 1 PS = 0.73549875 kW, giving 55.1624 kW, stored as 55.16 kW."
+      },
+      "torque": {
+        "value": 118,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 118 Nm at 2,750 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.15,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.765 m x 1.435 m = 2.15 m2. No published frontal area was found."
+      },
+      "bootVolume": {
+        "value": 309,
+        "unit": "L",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article gives 309 L for the conventional Corsa, against 267 L for the electric version. The measuring basis is not stated."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-5-102-ps",
+      "name": "1.5 D (102 PS)",
+      "productionYears": {
+        "start": 2019,
+        "end": 2022
+      },
+      "engine": {
+        "code": "DV5",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1499,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-corsa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 75.02,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 102 PS at 3,500 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 75.0208 kW, stored as 75.02 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 250 Nm at 1,750 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.15,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.765 m x 1.435 m = 2.15 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "bev-corsa-e-50-kwh-136-ps",
+      "name": "Corsa-e 50 kWh (136 PS)",
+      "productionYears": {
+        "start": 2019,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "single motor, permanent-magnet synchronous"
+      },
+      "transmission": "1-speed fixed gear ratio",
+      "gears": 1,
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 100.03,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 136 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 100.0278 kW, stored as 100.03 kW."
+      },
+      "mass": {
+        "value": 1455,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article gives a kerb weight of 1455 kg for the base model of the Corsa-e."
+      },
+      "batteryCapacity": {
+        "value": 50,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Gross capacity. The article gives 45 kWh net for this battery."
+      },
+      "electricRange": {
+        "value": 330,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "WLTP range as the article states it, on the 50 kWh battery. The article's real-world test is a separate figure and is not stored."
+      },
+      "frontalArea": {
+        "value": 2.15,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.765 m x 1.435 m = 2.15 m2. No published frontal area was found."
+      },
+      "bootVolume": {
+        "value": 267,
+        "unit": "L",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article gives 267 L for the electric version against 309 L for the conventional car. The measuring basis is not stated."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "bev-corsa-e-54-kwh-156-ps",
+      "name": "Corsa-e 54 kWh (156 PS)",
+      "productionYears": {
+        "start": 2023,
+        "end": null
+      },
+      "engine": {
+        "configuration": "single motor, permanent-magnet synchronous"
+      },
+      "transmission": "1-speed fixed gear ratio",
+      "gears": 1,
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 114.76,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 156 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 114.7578 kW, stored as 114.76 kW."
+      },
+      "torque": {
+        "value": 260,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 260 Nm in the article's engine table."
+      },
+      "batteryCapacity": {
+        "value": 54,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Gross capacity of the larger battery. The article gives it as 54 kWh gross and 51 kWh net, and its engine table lists 51 kWh."
+      },
+      "electricRange": {
+        "value": 429,
+        "unit": "km",
+        "status": "conflicting-sources",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article's text gives 429 km WLTP for the larger battery, which is the figure recorded here. Its engine table gives 428 km for the same battery and power, and both are attributed to the manufacturer. The one-kilometre difference is a rounding question, not a different test."
+      },
+      "frontalArea": {
+        "value": 2.15,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.765 m x 1.435 m = 2.15 m2. No published frontal area was found."
+      },
+      "bootVolume": {
+        "value": 267,
+        "unit": "L",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article gives 267 L for the electric version against 309 L for the conventional car. The measuring basis is not stated."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-corsa-f-2019/hero.webp",
+    "alt": "Orange Opel Corsa F five-door hatchback with a black roof, photographed from the front three-quarter with its Opel grille and LED headlamps",
+    "width": 1600,
+    "height": 889,
+    "caption": "The pre-facelift Corsa F, the 2019 body on the PSA EMP1 platform.",
+    "credit": {
+      "author": "Alexander Migl",
+      "title": "File:Opel Corsa F IMG 5816 (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_F_IMG_5816_(2).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-corsa"
+  ]
+}

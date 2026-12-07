@@ -1,0 +1,276 @@
+{
+  "id": "ferrari-360-1999",
+  "name": "Ferrari 360 (1999)",
+  "fullName": "Ferrari 360 (1999–2004)",
+  "kind": "generation",
+  "parent": "ferrari-360",
+  "brandRef": "ferrari",
+  "generationCode": "F131",
+  "productionYears": {
+    "start": 1999,
+    "end": 2004
+  },
+  "bodyStyles": [
+    "coupe",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Goran Popović at Pininfarina",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4477,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-360",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360"
+    },
+    "width": {
+      "value": 1922,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-360",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360"
+    },
+    "height": {
+      "value": 1214,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-ferrari-360",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+      "sourceNote": "The infobox gives 1,214 mm, which is stored. The article's specification list gives 1,235 mm for the same car, a difference of 1.7%."
+    },
+    "wheelbase": {
+      "value": 2600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-360",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360"
+    }
+  },
+  "trims": [
+    {
+      "id": "modena-400-ps",
+      "name": "360 Modena (400 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2004
+      },
+      "engine": {
+        "code": "F131",
+        "configuration": "90° V8, flat-plane crankshaft",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3586,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-360",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual or 6-speed F1 automated manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 294.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "Published as 400 PS at 8,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 294.1995 kW, stored as 294.20 kW."
+      },
+      "torque": {
+        "value": 373,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "Published as 373 Nm at 4,750 rpm in the article's specification list."
+      },
+      "zeroToHundredKph": {
+        "value": 4.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The manufacturer's figure, given in the article as an improvement from 4.7 to 4.5 seconds. An independent 1999 test in the article gives 4.98 seconds, which is not stored."
+      },
+      "topSpeed": {
+        "value": 294.5,
+        "unit": "km/h",
+        "status": "conflicting-sources",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The article gives two figures. The manufacturer claim of 183 mph is stored, converted at 1 mile = 1.609344 km, giving 294.5 km/h. A road test gives 175 mph, limited by the redline, which is 281.6 km/h. The difference is 4.6%."
+      },
+      "mass": {
+        "value": 1492.77,
+        "unit": "kg",
+        "status": "conflicting-sources",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The infobox gives 3,291 lb for the Modena, converted at 1 lb = 0.45359237 kg, giving 1,492.77 kg. The specification list gives a curb weight of 1,553 kg for the Modena and Spider together, a difference of 4.0%."
+      },
+      "frontalArea": {
+        "value": 1.99,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.922 m x 1.214 m = 1.99 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "spider-400-ps",
+      "name": "360 Spider (400 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2004
+      },
+      "engine": {
+        "code": "F131",
+        "configuration": "90° V8, flat-plane crankshaft",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3586,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-360",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+          "sourceNote": "The article says the Spider uses the same V8 as the Modena."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual or 6-speed F1 automated manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 294.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The article gives the Spider the same 400 PS as the Modena. Converted at 1 PS = 0.73549875 kW, giving 294.20 kW."
+      },
+      "torque": {
+        "value": 373,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The article gives the same torque as the Modena, 373 Nm, for the shared engine."
+      },
+      "topSpeed": {
+        "value": 290,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The article gives 290 km/h for the Spider, reduced from the Modena because of its higher drag."
+      },
+      "mass": {
+        "value": 1553.1,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The infobox gives 3,424 lb for the Spider, converted at 1 lb = 0.45359237 kg, giving 1,553.1 kg. The specification list gives the same 1,553 kg as curb weight."
+      },
+      "frontalArea": {
+        "value": 1.99,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.922 m x 1.214 m = 1.99 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "challenge-stradale-425-ps",
+      "name": "Challenge Stradale (425 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2004
+      },
+      "engine": {
+        "code": "F131",
+        "configuration": "90° V8, flat-plane crankshaft",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3586,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-360",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 312.58,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "Published as 425 PS at 8,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 312.5846 kW, stored as 312.58 kW."
+      },
+      "torque": {
+        "value": 372.65,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "Published as 38 kgf·m at 4,750 rpm. Converted at 1 kgf·m = 9.80665 Nm, giving 372.65 Nm."
+      },
+      "mass": {
+        "value": 1429.72,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-ferrari-360",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
+        "sourceNote": "The infobox gives 3,152 lb, converted at 1 lb = 0.45359237 kg, giving 1,429.72 kg. The specification list gives a curb weight of 1,430 kg, which agrees."
+      },
+      "frontalArea": {
+        "value": 1.99,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.922 m x 1.214 m = 1.99 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-360-1999/hero.webp",
+    "alt": "Red Ferrari 360 Modena coupé seen from the front three-quarter, with its rounded nose and round headlamps, in front of a city view",
+    "width": 1600,
+    "height": 1441,
+    "caption": "A 360 Modena coupé, the fixed-roof berlinetta of the 360 range.",
+    "credit": {
+      "author": "Alexandre Prévot from Nancy, France",
+      "title": "File:Ferrari 360 Modena - Flickr - Alexandre Prévot (26) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_360_Modena_-_Flickr_-_Alexandre_Prévot_(26)_(cropped).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-360"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "volkswagen-transporter-t1-1950",
+  "name": "Volkswagen Transporter (T1)",
+  "fullName": "Volkswagen Transporter (T1), 1950–1967",
+  "kind": "generation",
+  "parent": "volkswagen-transporter",
+  "brandRef": "volkswagen",
+  "generationCode": "T1",
+  "successor": "volkswagen-transporter-t2-1967",
+  "productionYears": {
+    "start": 1950,
+    "end": 1967
+  },
+  "bodyStyles": [
+    "van",
+    "mpv",
+    "pickup"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "mpv",
+  "positioning": "mainstream",
+  "assembly": [
+    "Wolfsburg, West Germany",
+    "Hanover, West Germany",
+    "Melbourne, Australia",
+    "São Bernardo do Campo, Brazil",
+    "Uitenhage, South Africa"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4280,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "width": {
+      "value": 1720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "height": {
+      "value": 1940,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    }
+  },
+  "trims": [
+    {
+      "id": "1100-25-ps",
+      "name": "1100 (25 PS)",
+      "productionYears": {
+        "start": 1950,
+        "end": 1953
+      },
+      "engine": {
+        "code": "1100",
+        "configuration": "air-cooled flat-4, rear-mounted",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1131,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-type-2",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 18.39,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-type-2",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+        "sourceNote": "Published as 25 PS, DIN-rated, in the article's text. Converted at 1 PS = 0.73549875 kW, giving 18.3875 kW, stored as 18.39 kW. The article upgraded this engine to the 1200 in 1953."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1200-30-ps",
+      "name": "1200 (30 PS)",
+      "productionYears": {
+        "start": 1953,
+        "end": 1963
+      },
+      "engine": {
+        "code": "1200",
+        "configuration": "air-cooled flat-4, rear-mounted",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1192,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-type-2",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 22.06,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-type-2",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+        "sourceNote": "Published as 30 PS, DIN-rated, in the article's text. Converted at 1 PS = 0.73549875 kW, giving 22.0649 kW, stored as 22.06 kW. The article says the 1.2 L Transporter was discontinued about a year after the heavy-duty 1.5 L was introduced in 1962, so the end year is 1963."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1500-42-ps-heavy-duty",
+      "name": "1500 heavy-duty (42 PS)",
+      "productionYears": {
+        "start": 1962,
+        "end": 1967
+      },
+      "engine": {
+        "configuration": "air-cooled flat-4, rear-mounted",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 30.89,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-type-2",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+        "sourceNote": "Published as a 1.5 L, 42 PS DIN engine for the heavy-duty Transporter introduced in 1962. Converted at 1 PS = 0.73549875 kW, giving 30.8910 kW, stored as 30.89 kW. The article does not give a cubic-centimetre figure for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/vw-transporter-t1-1950/hero.webp",
+    "alt": "Red Volkswagen T1 Kombi bus with a split windscreen, seen from the front three-quarter, with a white roof and a Ducati sign on the side",
+    "width": 1600,
+    "height": 1078,
+    "caption": "A 1958 T1 Kombi, the split-windscreen Transporter that the article calls the first generation.",
+    "credit": {
+      "author": "Ksamil11",
+      "title": "File:1958 Volkswagen T1 Transporter Kombi bus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1958_Volkswagen_T1_Transporter_Kombi_bus.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-type-2"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "audi-quattro-1980",
+  "name": "Audi Quattro (1980)",
+  "fullName": "Audi Quattro (1980–1991)",
+  "kind": "generation",
+  "parent": "audi-quattro",
+  "brandRef": "audi",
+  "generationCode": "B2 (85)",
+  "productionYears": {
+    "start": 1980,
+    "end": 1991
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "premium",
+  "designer": "Jörg Bensinger; Walter Treser; Ferdinand Piëch; Franz Tengler (transmission); Martin Smith (exterior styling)",
+  "assembly": [
+    "Ingolstadt, Germany"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4404,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-quattro",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+    },
+    "width": {
+      "value": 1722,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-quattro",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+    },
+    "height": {
+      "value": 1346,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-quattro",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+    },
+    "wheelbase": {
+      "value": 2524,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-quattro",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+    },
+    "kerbWeight": {
+      "value": 1290,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-quattro",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+      "sourceNote": "Lowest of the infobox range of 1,290 to 1,350 kg, which the article gives without naming the variant for either end."
+    }
+  },
+  "trims": [
+    {
+      "id": "turbo-2-1-2144-cc",
+      "name": "2.1 turbo (2,144 cc, 1980–1987)",
+      "productionYears": {
+        "start": 1980,
+        "end": 1987
+      },
+      "engine": {
+        "configuration": "longitudinal inline-5, SOHC, turbocharged",
+        "cylinders": 5,
+        "displacement": {
+          "value": 2144,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-quattro",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 147,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "Published in kW as 147 kW. The article gives the same output in PS and hp, which are not stored."
+      },
+      "torque": {
+        "value": 285,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "Published as 285 Nm at 3,500 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 7.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "The article gives 7.1 s for 0 to 100 km/h, in the background section, without naming the test or the body."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "turbo-2-2-2226-cc-10v",
+      "name": "2.2 turbo 10-valve (2,226 cc, 1987–1989)",
+      "productionYears": {
+        "start": 1987,
+        "end": 1989
+      },
+      "engine": {
+        "configuration": "longitudinal inline-5, SOHC 10-valve, turbocharged",
+        "cylinders": 5,
+        "displacement": {
+          "value": 2226,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-quattro",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 147,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "The article says the enlarged 10-valve engine was still rated at 147 kW, with its peak torque lower in the rev range. No torque figure is stored for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "turbo-2-2-2226-cc-20v",
+      "name": "2.2 turbo 20-valve (2,226 cc, 1989–1991)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1991
+      },
+      "engine": {
+        "configuration": "longitudinal inline-5, DOHC 20-valve, turbocharged",
+        "cylinders": 5,
+        "displacement": {
+          "value": 2226,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-quattro",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 162,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "Published in kW as 162 kW. The article gives the same output in PS and hp, which are not stored."
+      },
+      "topSpeed": {
+        "value": 230,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-quattro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_Quattro",
+        "sourceNote": "Published as 230 km/h in the article's background section."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-quattro-1980/hero.webp",
+    "alt": "Red Audi Quattro coupé seen from the front three-quarter, with the Audi rings on a black grille and white-finished alloy wheels",
+    "width": 1600,
+    "height": 988,
+    "caption": "A red Quattro coupé shown at an Audi Tradition display.",
+    "credit": {
+      "author": "Hilarmont",
+      "title": "File:Audi Quattro in red 13062015 (Foto Hilarmont) (13) (cropped).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_Quattro_in_red_13062015_(Foto_Hilarmont)_(13)_(cropped).JPG",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-quattro"
+  ]
+}

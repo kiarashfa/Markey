@@ -1,0 +1,231 @@
+{
+  "id": "opel-insignia-a-2008",
+  "name": "Opel Insignia A (2008)",
+  "fullName": "Opel Insignia A (2008–2017)",
+  "kind": "generation",
+  "parent": "opel-insignia",
+  "brandRef": "opel",
+  "generationCode": "G09",
+  "successor": "opel-insignia-b-2017",
+  "productionYears": {
+    "start": 2008,
+    "end": 2017
+  },
+  "bodyStyles": [
+    "saloon",
+    "liftback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "dimensions": {
+    "length": {
+      "value": 4830,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+      "sourceNote": "Saloon and liftback length. The article gives the estate (Sports Tourer) as 4908 mm."
+    },
+    "width": {
+      "value": 1856,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "height": {
+      "value": 1498,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "wheelbase": {
+      "value": 2737,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "kerbWeight": {
+      "value": 1470,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+      "sourceNote": "Lowest of the infobox range of 1470 to 1610 kg, which the article gives without naming the body or engine for either end. The weight is not qualified as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-2-0-turbo-220-ps",
+      "name": "2.0 Turbo (220 PS)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2013
+      },
+      "engine": {
+        "code": "A20NHT",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 161.81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 220 PS at 5,300 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 161.8097 kW, stored as 161.81 kW. The table's 4x4 version of this engine is not stored."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 350 Nm at 2,000 to 4,000 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.36,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.856 m x 1.498 m = 2.36 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-2-0-cdti-160-ps",
+      "name": "2.0 CDTI (160 PS)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2013
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1956,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 117.68,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 160 PS at 4,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 117.6798 kW, stored as 117.68 kW. The table gives no years for this row, so the span is the 2008 to 2013 engine table's."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 350 Nm at 1,750 to 2,500 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.36,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.856 m x 1.498 m = 2.36 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-8t-v6-opc-325-ps",
+      "name": "2.8T V6 OPC (325 PS)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2013
+      },
+      "engine": {
+        "code": "LP9",
+        "configuration": "V6, turbocharged",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2792,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual or 6-speed automatic",
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 239.04,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 325 PS in the engine table, and as 239 kW in the OPC text. Converted at 1 PS = 0.73549875 kW, giving 239.0371 kW, stored as 239.04 kW, which matches the article's own kW figure to within rounding."
+      },
+      "torque": {
+        "value": 435,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 435 Nm at 5,500 rpm in the engine table. The OPC text gives the same 435 Nm, of which 400 Nm is available from 2,000 rpm."
+      },
+      "frontalArea": {
+        "value": 2.36,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.856 m x 1.498 m = 2.36 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-insignia-a-2008/hero.webp",
+    "alt": "Silver Insignia A liftback seen from the front three-quarter, with a chrome grille carrying the Vauxhall griffin badge and a pale headlamp unit",
+    "width": 1600,
+    "height": 742,
+    "caption": "A UK-badged Vauxhall Insignia, the first-generation liftback body sold under the Vauxhall name in Britain.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2009 Vauxhall Insignia Exclusiv 130 CDTi 2.0.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Vauxhall_Insignia_Exclusiv_130_CDTi_2.0.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-insignia"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "porsche-918-spyder",
+  "name": "Porsche 918 Spyder",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 2013,
+    "end": 2015
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-918-spyder"
+  ]
+}

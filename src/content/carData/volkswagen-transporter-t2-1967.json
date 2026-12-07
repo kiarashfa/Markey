@@ -1,0 +1,137 @@
+{
+  "id": "volkswagen-transporter-t2-1967",
+  "name": "Volkswagen Transporter (T2)",
+  "fullName": "Volkswagen Transporter (T2), 1967–1979",
+  "kind": "generation",
+  "parent": "volkswagen-transporter",
+  "brandRef": "volkswagen",
+  "generationCode": "T2",
+  "predecessor": "volkswagen-transporter-t1-1950",
+  "productionYears": {
+    "start": 1967,
+    "end": 1979
+  },
+  "bodyStyles": [
+    "van",
+    "mpv",
+    "pickup"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "mpv",
+  "positioning": "mainstream",
+  "assembly": [
+    "Hannover, West Germany",
+    "Emden, West Germany",
+    "General Pacheco, Argentina",
+    "Clayton, Australia",
+    "São Bernardo do Campo, Brazil",
+    "Puebla, Mexico",
+    "Uitenhage, South Africa"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4505,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "width": {
+      "value": 1720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "height": {
+      "value": 1940,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    },
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-type-2",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2"
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-35-kw",
+      "name": "1.6 (35 kW)",
+      "productionYears": {
+        "start": 1967,
+        "end": 1971
+      },
+      "engine": {
+        "configuration": "air-cooled flat-4, rear-mounted",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 35,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-type-2",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+        "sourceNote": "Published in kW, DIN-rated, for the 1.6 L engine of the second generation. The article gives no cubic-centimetre figure for it."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-6-37-kw",
+      "name": "1.6 (37 kW)",
+      "productionYears": {
+        "start": 1971,
+        "end": 1979
+      },
+      "engine": {
+        "configuration": "air-cooled flat-4, rear-mounted, dual intake ports",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 37,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-type-2",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+        "sourceNote": "Published in kW, DIN-rated, for the new 1.6 L engine introduced for the 1971 model. The article does not date the end of this engine, so the span is the generation's end year."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/vw-transporter-t2-1967/hero.webp",
+    "alt": "Cream-coloured Volkswagen T2 bay-window bus seen from the front three-quarter, with its VW badge in the centre of the front panel and a single large windscreen",
+    "width": 1280,
+    "height": 851,
+    "caption": "A bay-window T2 bus, the second generation, with its single windscreen in place of the T1 split screen.",
+    "credit": {
+      "author": "Auro69",
+      "title": "File:Volk bus 1968a.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volk_bus_1968a.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-type-2"
+  ]
+}

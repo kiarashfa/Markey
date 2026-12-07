@@ -1,0 +1,293 @@
+{
+  "id": "dacia-duster-hs-2010",
+  "name": "Dacia Duster (HS)",
+  "fullName": "Dacia Duster (HS), 2010–2017",
+  "kind": "generation",
+  "parent": "dacia-duster",
+  "brandRef": "dacia",
+  "generationCode": "HS",
+  "successor": "dacia-duster-hm-2017",
+  "productionYears": {
+    "start": 2010,
+    "end": 2017
+  },
+  "bodyStyles": [
+    "suv",
+    "pickup"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-small",
+  "positioning": "economy",
+  "assembly": [
+    "Mioveni, Romania",
+    "São José dos Pinhais, Brazil (Renault Brazil)",
+    "Envigado, Colombia (SOFASA)",
+    "Moscow, Russia (Avtoframos/Renault Russia)",
+    "Chennai, India (Renault Nissan India)",
+    "East Jakarta, Indonesia (National Assemblers)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4315,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    },
+    "width": {
+      "value": 1822,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    },
+    "height": {
+      "value": 1630,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+      "sourceNote": "Lowest of the infobox range of 1,630 to 1,690 mm, which the article gives without naming the variant for either end."
+    },
+    "wheelbase": {
+      "value": 2673,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    },
+    "kerbWeight": {
+      "value": 1160,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+      "sourceNote": "Lowest of the infobox range of 1,160 to 1,294 kg, which the article gives without naming the variant for either end."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2-tce-125-ps",
+      "name": "1.2 TCe 125 (92 kW)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "engine": {
+        "code": "H5Ft",
+        "configuration": "inline-4, DOHC, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 92,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 5,250 rpm in the article's engine table. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 205,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 205 Nm at 2,000 rpm in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 175,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-6-16v-105",
+      "name": "1.6 16V 105 (77 kW)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "engine": {
+        "code": "K4M 690",
+        "configuration": "inline-4, DOHC",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 77,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 5,750 rpm in the article's engine table. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 148,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 148 Nm at 3,750 rpm in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 164,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-16v-99-kw",
+      "name": "2.0 16V (99 kW)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "engine": {
+        "code": "F4R",
+        "configuration": "inline-4, DOHC",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 99,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 5,500 rpm in the article's engine table. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 195,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 195 Nm at 3,750 rpm in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 177,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-5-dci-85-kw",
+      "name": "1.5 dCi 85 (63 kW)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "engine": {
+        "code": "K9K 796",
+        "configuration": "inline-4, SOHC, turbodiesel",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1461,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 63,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 4,000 rpm in the article's engine table. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 200 Nm at 1,900 rpm in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 156,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/dacia-duster-hs-2010/hero.webp",
+    "alt": "White Dacia Duster first-generation SUV seen from the rear three-quarter, with the Duster badge on the tailgate and roof rails",
+    "width": 1600,
+    "height": 1040,
+    "caption": "A first-generation Duster in 1.6 16V four-by-two form, the car's launch-era petrol body.",
+    "credit": {
+      "author": "Thomas doerfer",
+      "title": "File:Dacia Duster Ambiance 1.6 16V 4x2 Artiksweiß Heck.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_Ambiance_1.6_16V_4x2_Artiksweiß_Heck.JPG",
+      "licenseType": "cc-by",
+      "licenseVersion": "3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dacia-duster"
+  ]
+}

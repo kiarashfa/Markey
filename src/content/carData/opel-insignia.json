@@ -1,0 +1,16 @@
+{
+  "id": "opel-insignia",
+  "name": "Opel Insignia",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 2008,
+    "end": 2022
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-insignia"
+  ]
+}

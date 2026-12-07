@@ -1,0 +1,214 @@
+{
+  "id": "fiat-500-nuova-1957",
+  "name": "Fiat 500 Nuova (1957)",
+  "fullName": "Fiat 500 Nuova (1957–1975)",
+  "kind": "generation",
+  "parent": "fiat-500",
+  "brandRef": "fiat",
+  "generationCode": "Type 110",
+  "successor": "fiat-500-2007",
+  "productionYears": {
+    "start": 1957,
+    "end": 1975
+  },
+  "bodyStyles": [
+    "saloon",
+    "convertible",
+    "estate",
+    "van"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "economy",
+  "designer": "Dante Giacosa",
+  "assembly": [
+    "Turin, Italy",
+    "Desio, Italy",
+    "Termini Imerese, Italy",
+    "Graz, Austria (Steyr Puch)",
+    "Ōtāhuhu, New Zealand (Torino Motors)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 2970,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "width": {
+      "value": 1320,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "height": {
+      "value": 1320,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "wheelbase": {
+      "value": 1840,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500",
+      "sourceNote": "Saloon wheelbase. The article gives the estate (Giardiniera) as 1940 mm wheelbase and 3185 mm long; that body is not authored as a separate trim."
+    },
+    "kerbWeight": {
+      "value": 499,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-500",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500",
+      "sourceNote": "The infobox gives a single weight of 499 kg without saying whether it is kerb, unladen or DIN weight. Stored in the kerb weight field as the only weight the article gives."
+    }
+  },
+  "trims": [
+    {
+      "id": "nuova-500-479-cc",
+      "name": "Nuova 500 (479 cc)",
+      "productionYears": {
+        "start": 1957,
+        "end": 1960
+      },
+      "engine": {
+        "configuration": "rear-mounted, air-cooled inline-2",
+        "cylinders": 2,
+        "displacement": {
+          "value": 479,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-500",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual (non-synchronous)",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 9.69,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 13 hp for the 479 cc engine, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 9.69 kW. Read as PS (1 PS = 0.73549875 kW) it would be 9.56 kW, about 1.4% lower."
+      },
+      "dragCoefficient": {
+        "value": 0.38,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-fiat-500",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500",
+        "sourceNote": "The article gives a coefficient of 0.38 for the Fiat 500 in general, not for a particular engine. Attached to the first trim, which is the one it describes."
+      },
+      "frontalArea": {
+        "value": 1.48,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.320 m x 1.320 m = 1.48 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "500-d-to-l-499-cc",
+      "name": "500 D to L (499 cc)",
+      "productionYears": {
+        "start": 1960,
+        "end": 1972
+      },
+      "engine": {
+        "configuration": "rear-mounted, air-cooled inline-2",
+        "cylinders": 2,
+        "displacement": {
+          "value": 499,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-500",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual (non-synchronous)",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 12.68,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 17 bhp for the D with its 499 cc engine, and says that engine was used until the end of the L. Converted at 1 bhp = 0.745699872 kW, giving 12.68 kW. The article does not give a separate output for the L."
+      },
+      "frontalArea": {
+        "value": 1.48,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.320 m x 1.320 m = 1.48 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "500-r-594-cc",
+      "name": "500 R (594 cc)",
+      "productionYears": {
+        "start": 1972,
+        "end": 1975
+      },
+      "engine": {
+        "configuration": "rear-mounted, air-cooled inline-2",
+        "cylinders": 2,
+        "displacement": {
+          "value": 594,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-500",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual (non-synchronous)",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "frontalArea": {
+        "value": 1.48,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.320 m x 1.320 m = 1.48 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-500-nuova-1957/hero.webp",
+    "alt": "Cream-coloured Fiat 500 seen from the front three-quarter, with a fabric sunroof, whitewall tyres and chrome front bumper",
+    "width": 1600,
+    "height": 1088,
+    "caption": "A 1966 Fiat 500F: the 1957 body and its rear-mounted air-cooled engine, in a later model.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:1966 Fiat 500F.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Fiat_500F.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-500"
+  ]
+}

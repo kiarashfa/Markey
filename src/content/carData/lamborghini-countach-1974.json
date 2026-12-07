@@ -1,0 +1,269 @@
+{
+  "id": "lamborghini-countach-1974",
+  "name": "Lamborghini Countach (1974)",
+  "fullName": "Lamborghini Countach (1974–1990)",
+  "kind": "generation",
+  "parent": "lamborghini-countach",
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 1974,
+    "end": 1990
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Marcello Gandini at Bertone",
+  "assembly": [
+    "Sant'Agata Bolognese, Italy"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4139.946,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-countach",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "sourceNote": "Published as 162.99 in, converted at 1 in = 25.4 mm."
+    },
+    "width": {
+      "value": 2000,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-countach",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "sourceNote": "The infobox gives 2000 mm with a qualifier, 'Rest', which the article does not explain. Stored as given."
+    },
+    "height": {
+      "value": 1070.102,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-countach",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "sourceNote": "Published as 42.13 in, converted at 1 in = 25.4 mm."
+    },
+    "wheelbase": {
+      "value": 2450.084,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-countach",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "sourceNote": "Published as 96.46 in, converted at 1 in = 25.4 mm."
+    }
+  },
+  "trims": [
+    {
+      "id": "lp400-3-9-l",
+      "name": "LP400 (3.9 L)",
+      "productionYears": {
+        "start": 1974,
+        "end": 1978
+      },
+      "engine": {
+        "configuration": "longitudinal V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 3929,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-countach",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed synchromesh manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 276,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "Published in kW as 276 kW at 8,000 rpm."
+      },
+      "torque": {
+        "value": 360.71,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "Published as 266 lb·ft at 5,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 360.71 Nm."
+      },
+      "mass": {
+        "value": 1300.5,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "The infobox gives 1,300.5 kg for the LP400. It is published in kg and converted to lb for display only."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lp400-s-3-9-l",
+      "name": "LP400 S (350 PS)",
+      "productionYears": {
+        "start": 1978,
+        "end": 1982
+      },
+      "engine": {
+        "configuration": "longitudinal V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 3929,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-countach",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+          "sourceNote": "The article describes the S as a slightly downgraded version of the LP400 engine, so the displacement is the LP400's."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed synchromesh manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 257.42,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "Published as 350 PS at 7,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 257.4246 kW, stored as 257.42 kW."
+      },
+      "torque": {
+        "value": 360.71,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "The article says the torque was the same as the LP400's, 266 lb·ft, converted at 1 lb·ft = 1.3558179 Nm, giving 360.71 Nm."
+      },
+      "mass": {
+        "value": 1351,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "The infobox gives 1,351 kg for the LP400S."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lp500-s-4-7-l",
+      "name": "LP500 S (4754 cc)",
+      "productionYears": {
+        "start": 1982,
+        "end": 1985
+      },
+      "engine": {
+        "configuration": "longitudinal V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 4754,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-countach",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed synchromesh manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 276,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "Published in kW as 276 kW at 7,000 rpm. The article says power 'grew slightly' to this figure, which is the same as its figure for the LP400, so the article's own wording and numbers do not agree and only the number is stored."
+      },
+      "torque": {
+        "value": 409.45,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "Published as 302 lb·ft at 4,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 409.45 Nm."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "5000-qv-5-2-l",
+      "name": "5000 QV (5167 cc, carburettor)",
+      "productionYears": {
+        "start": 1985,
+        "end": 1990
+      },
+      "engine": {
+        "configuration": "longitudinal V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 5167,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-countach",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed synchromesh manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 335,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "The article gives 335 kW for the European carburettor ('Downdraft') version in kW. The fuel-injected version is given as 420 hp with no PS or mechanical qualifier, and is not stored here. Read as mechanical hp it would be 313.19 kW, and read as PS 308.91 kW."
+      },
+      "mass": {
+        "value": 1488,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-countach",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+        "sourceNote": "The infobox gives 1,488 kg for the LP5000 QV."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-countach-1974/hero.webp",
+    "alt": "Red Lamborghini Countach 5000 Quattrovalvole seen from the front three-quarter on grass, with wide wheel arches, a slatted side intake and a front spoiler",
+    "width": 1600,
+    "height": 802,
+    "caption": "A 1985 Countach 5000 Quattrovalvole, the car that introduced the 5.2 litre engine and the hump-backed engine cover.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:1985 Lamborghini Countach 5000 Quattrovalvole in Rosso, front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Lamborghini_Countach_5000_Quattrovalvole_in_Rosso,_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-countach"
+  ]
+}

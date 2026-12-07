@@ -1,0 +1,287 @@
+{
+  "id": "porsche-boxster-986-1996",
+  "name": "Porsche Boxster (986)",
+  "fullName": "Porsche Boxster (986), 1996–2004",
+  "kind": "generation",
+  "parent": "porsche-boxster-cayman",
+  "brandRef": "porsche",
+  "generationCode": "986",
+  "successor": "porsche-boxster-981-2012",
+  "productionYears": {
+    "start": 1996,
+    "end": 2004
+  },
+  "bodyStyles": [
+    "roadster"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Grant Larson under Harm Lagaay (1992 concept, 1993 production)",
+  "assembly": [
+    "Stuttgart, Germany",
+    "Uusikaupunki, Finland (Valmet Automotive)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4343.4,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-986",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+      "sourceNote": "The article gives 171.0 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 the article gives 170.1 in, which is 4320.54 mm."
+    },
+    "width": {
+      "value": 1780.54,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-986",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+      "sourceNote": "Published as 70.1 in, converted at 1 in = 25.4 mm."
+    },
+    "height": {
+      "value": 1290.32,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-986",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+      "sourceNote": "Published as 50.8 in, converted at 1 in = 25.4 mm."
+    },
+    "wheelbase": {
+      "value": 2418.08,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-986",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+      "sourceNote": "The article gives 95.2 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 it gives 95.1 in, which is 2415.54 mm."
+    },
+    "kerbWeight": {
+      "value": 1250,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-986",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+      "sourceNote": "Lowest of the infobox range of 1250 to 1320 kg, which the article gives without naming the variant or market for either end."
+    }
+  },
+  "trims": [
+    {
+      "id": "boxster-2-5-204-ps",
+      "name": "Boxster 2.5 (204 PS)",
+      "productionYears": {
+        "start": 1996,
+        "end": 1999
+      },
+      "engine": {
+        "code": "M96.20",
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 150.04,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "Published as 204 PS in the article's model history table. Converted at 1 PS = 0.73549875 kW, giving 150.0419 kW, stored as 150.04 kW. The displacement is not stored, because the article gives it only as 2.5 L."
+      },
+      "zeroToHundredKph": {
+        "value": 6.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's 0 to 100 km/h time from the article's model history table. The Tiptronic version is 7.6 s and is not stored."
+      },
+      "topSpeed": {
+        "value": 240,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's top speed from the article's model history table. The Tiptronic version is 235 km/h."
+      },
+      "frontalArea": {
+        "value": 1.95,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.781 m x 1.290 m = 1.95 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "boxster-2-7-220-ps",
+      "name": "Boxster 2.7 (220 PS)",
+      "productionYears": {
+        "start": 2000,
+        "end": 2002
+      },
+      "engine": {
+        "code": "M96.22/M96.23",
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 161.81,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "Published as 220 PS in the article's model history table. Converted at 1 PS = 0.73549875 kW, giving 161.8097 kW, stored as 161.81 kW."
+      },
+      "zeroToHundredKph": {
+        "value": 6.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's 0 to 100 km/h time for the 2000 model. The Tiptronic version is 7.4 s."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's top speed for the 2000 model. The Tiptronic version is 245 km/h."
+      },
+      "frontalArea": {
+        "value": 1.95,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.781 m x 1.290 m = 1.95 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "boxster-s-3-2-250-ps",
+      "name": "Boxster S 3.2 (250 PS)",
+      "productionYears": {
+        "start": 2000,
+        "end": 2002
+      },
+      "engine": {
+        "code": "M96.21/M96.24",
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 183.87,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "Published as 250 PS in the article's model history table. Converted at 1 PS = 0.73549875 kW, giving 183.8747 kW, stored as 183.87 kW."
+      },
+      "zeroToHundredKph": {
+        "value": 5.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's 0 to 100 km/h time for the 2000 model. The Tiptronic version is 6.5 s."
+      },
+      "topSpeed": {
+        "value": 260,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's top speed for the 2000 model. The Tiptronic version is 255 km/h."
+      },
+      "frontalArea": {
+        "value": 1.95,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.781 m x 1.290 m = 1.95 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "boxster-s-3-2-258-ps",
+      "name": "Boxster S 3.2 (258 PS)",
+      "productionYears": {
+        "start": 2003,
+        "end": 2004
+      },
+      "engine": {
+        "code": "M96.21/M96.24",
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 189.76,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "Published as 258 PS in the article's model history table for the 2003 model. Converted at 1 PS = 0.73549875 kW, giving 189.7618 kW, stored as 189.76 kW."
+      },
+      "zeroToHundredKph": {
+        "value": 5.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's 0 to 100 km/h time for the 2003 model. The Tiptronic S version is 6.4 s."
+      },
+      "topSpeed": {
+        "value": 264,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-986",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
+        "sourceNote": "The manual version's top speed for the 2003 model. The Tiptronic S version is 258 km/h."
+      },
+      "frontalArea": {
+        "value": 1.95,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.781 m x 1.290 m = 1.95 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-boxster-986-1996/hero.webp",
+    "alt": "Silver Porsche Boxster 2.5 roadster with its black soft top raised, seen from the front three-quarter on gravel",
+    "width": 1600,
+    "height": 854,
+    "caption": "A 1999 Boxster 2.5 before the 2002 facelift, the car that began the 986 generation.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:1999 Porsche Boxster 2.5 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999_Porsche_Boxster_2.5_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-boxster-986"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "opel-corsa-a-1982",
+  "name": "Opel Corsa A (1982)",
+  "fullName": "Opel Corsa A (1982–1993)",
+  "kind": "generation",
+  "parent": "opel-corsa",
+  "brandRef": "opel",
+  "generationCode": "S83",
+  "successor": "opel-corsa-f-2019",
+  "productionYears": {
+    "start": 1982,
+    "end": 1993
+  },
+  "bodyStyles": [
+    "hatchback",
+    "saloon",
+    "van"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Zaragoza, Spain"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3622,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+      "sourceNote": "Lowest of the infobox range of 3622 to 3955 mm, which the article gives across the Corsa A's bodies and years without naming them."
+    },
+    "width": {
+      "value": 1532,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+      "sourceNote": "Lowest of the infobox range of 1532 to 1540 mm."
+    },
+    "height": {
+      "value": 1360,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+      "sourceNote": "Lowest of the infobox range of 1360 to 1365 mm."
+    },
+    "wheelbase": {
+      "value": 2343,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+    },
+    "kerbWeight": {
+      "value": 735,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-corsa",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+      "sourceNote": "Lowest of the infobox range of 735 to 865 kg. The article does not say which body or engine each end of the range belongs to, so the range is stored at generation level only."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2-55-ps",
+      "name": "1.2 (55 PS)",
+      "productionYears": {
+        "start": 1982,
+        "end": 1993
+      },
+      "engine": {
+        "configuration": "OHV inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1196,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-corsa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 40.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 55 PS, converted at 1 PS = 0.73549875 kW, giving 40.4524 kW, stored as 40.45 kW. The article gives the 1.2 L engine this output at launch, before fuel injection."
+      },
+      "frontalArea": {
+        "value": 1.77,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.532 m x 1.360 m = 1.77 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-3-70-ps",
+      "name": "1.3 SR (70 PS)",
+      "productionYears": {
+        "start": 1982,
+        "end": 1993
+      },
+      "engine": {
+        "configuration": "OHV inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1297,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-corsa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 51.48,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 70 PS for the 1.3 L engine, which the article also gives for the sporty SR. Converted at 1 PS = 0.73549875 kW, giving 51.4849 kW, stored as 51.48 kW."
+      },
+      "frontalArea": {
+        "value": 1.77,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.532 m x 1.360 m = 1.77 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-6-gsi-101-ps",
+      "name": "1.6 GSi (101 PS)",
+      "productionYears": {
+        "start": 1987,
+        "end": 1993
+      },
+      "engine": {
+        "configuration": "inline-4, multipoint fuel injection",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-corsa",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 74.29,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "Published as 101 PS at 5,600 rpm for the uncatalysed engine; the article gives 98 PS for the catalysed version. Converted at 1 PS = 0.73549875 kW, giving 74.2854 kW, stored as 74.29 kW."
+      },
+      "topSpeed": {
+        "value": 186,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-corsa",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Corsa",
+        "sourceNote": "The article says the engine was capable of 186 km/h. It does not state the test that produced the figure."
+      },
+      "frontalArea": {
+        "value": 1.77,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.532 m x 1.360 m = 1.77 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-corsa-a-1982/hero.webp",
+    "alt": "Red five-door Opel Corsa A hatchback with a grey lower bodyside stripe and a Dutch registration plate, parked on a street in low sunshine",
+    "width": 1600,
+    "height": 1048,
+    "caption": "A 1986 Corsa A 1.2 S in the five-door body, which the article dates to 1985 to 1987.",
+    "credit": {
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "title": "File:1986 Opel Corsa A 1.2 S (16613368157).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1986_Opel_Corsa_A_1.2_S_(16613368157).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-corsa"
+  ]
+}

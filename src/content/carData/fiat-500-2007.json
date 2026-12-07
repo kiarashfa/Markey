@@ -1,0 +1,228 @@
+{
+  "id": "fiat-500-2007",
+  "name": "Fiat 500 (2007)",
+  "fullName": "Fiat 500 (2007–2025)",
+  "kind": "generation",
+  "parent": "fiat-500",
+  "brandRef": "fiat",
+  "generationCode": "Type 312",
+  "predecessor": "fiat-500-nuova-1957",
+  "productionYears": {
+    "start": 2007,
+    "end": 2025
+  },
+  "bodyStyles": [
+    "hatchback",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "mainstream",
+  "designer": "Roberto Giolito (concept); Frank Stephenson with Flavio Manzoni (production)",
+  "assembly": [
+    "Tychy, Poland (Fiat Auto Poland)",
+    "Toluca, Mexico (Toluca Car Assembly)",
+    "Tafraoui, Algeria (Stellantis Tafraoui)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3546,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500-2007",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+    },
+    "width": {
+      "value": 1627,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500-2007",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+    },
+    "height": {
+      "value": 1488,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500-2007",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+    },
+    "wheelbase": {
+      "value": 2300,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-500-2007",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+    },
+    "kerbWeight": {
+      "value": 865,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-500-2007",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+      "sourceNote": "The infobox gives 865–980 kg for the global market and 1,072–1,149 kg for the US, with no trim named. The lowest global figure is stored. The US range is a different market specification and is not stored here."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2-8v",
+      "name": "1.2 8V (69 PS)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2025
+      },
+      "engine": {
+        "code": "FIRE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1242,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-500-2007",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 50.75,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as 69 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 50.7494 kW, stored here as 50.75 kW."
+      },
+      "torque": {
+        "value": 102,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as 102 Nm at 3,000 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as a 0–100 km/h time in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 160,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+      },
+      "dragCoefficient": {
+        "value": 0.32,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as 0.32 with the small rear spoiler fitted; the article gives 0.40 for the same car without it. Attached to the first trim, which the article's figure describes."
+      },
+      "frontalArea": {
+        "value": 2.06,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.627 m x 1.488 m = 2.06 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-0-9-twinair-85",
+      "name": "0.9 TwinAir Turbo (85 PS)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2025
+      },
+      "engine": {
+        "code": "TwinAir",
+        "configuration": "inline-2, turbocharged",
+        "cylinders": 2,
+        "displacement": {
+          "value": 875,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-500-2007",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 62.52,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as 85 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 62.5174 kW, stored here as 62.52 kW."
+      },
+      "torque": {
+        "value": 145,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as 145 Nm at 1,900 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 11,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)",
+        "sourceNote": "Published as a 0–100 km/h time in the article's engine table."
+      },
+      "topSpeed": {
+        "value": 173,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-500-2007",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_500_(2007)"
+      },
+      "frontalArea": {
+        "value": 2.06,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.627 m x 1.488 m = 2.06 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-500-2007/hero.webp",
+    "alt": "Yellow Fiat 500 hatchback seen from the front three-quarter, with rounded retro body, round headlamps and a dark roof",
+    "width": 1600,
+    "height": 1086,
+    "caption": "The 2007 car kept the 1957 original's round lamps and proportions, on a front-engined, front-drive layout.",
+    "credit": {
+      "author": "Ad Meskens",
+      "title": "File:Fiat 500 (2007) 02.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-500-2007"
+  ]
+}

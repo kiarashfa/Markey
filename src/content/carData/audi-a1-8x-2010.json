@@ -1,0 +1,263 @@
+{
+  "id": "audi-a1-8x-2010",
+  "name": "Audi A1 (8X)",
+  "fullName": "Audi A1 (8X), 2010–2018",
+  "kind": "generation",
+  "parent": "audi-a1",
+  "brandRef": "audi",
+  "generationCode": "8X",
+  "successor": "audi-a1-gb-2018",
+  "productionYears": {
+    "start": 2010,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "b-segment",
+  "positioning": "premium",
+  "designer": "Jürgen Löffler",
+  "assembly": [
+    "Brussels, Belgium (Audi Brussels)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3954,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "width": {
+      "value": 1740,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "height": {
+      "value": 1416,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "wheelbase": {
+      "value": 2469,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+    },
+    "kerbWeight": {
+      "value": 1040,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+      "sourceNote": "Lowest of the infobox range of 1,040 to 1,140 kg, which the article gives without naming the variant for either end."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-4-tfsi-122-ps",
+      "name": "1.4 TFSI 122 (122 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2018
+      },
+      "engine": {
+        "code": "CAXA",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual or 7-speed S tronic",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 89.73,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 122 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 89.7308 kW, stored as 89.73 kW. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 200 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-4-tfsi-140-ps",
+      "name": "1.4 TFSI 140 (140 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2018
+      },
+      "engine": {
+        "code": "CPTA",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1395,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "7-speed S tronic",
+      "gears": 7,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 102.97,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 140 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 102.9698 kW, stored as 102.97 kW. The table gives no years for this row, so the span is the generation's."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 250 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-6-tdi-105-ps",
+      "name": "1.6 TDI 105 (105 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2018
+      },
+      "engine": {
+        "code": "CAY/CAYC/CXMA",
+        "configuration": "inline-4, turbodiesel",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 77.23,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 105 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 77.2274 kW, stored as 77.23 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 250 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-tfsi-quattro-256-ps",
+      "name": "2.0 TFSI quattro (256 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2012
+      },
+      "engine": {
+        "code": "CDLH",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1984,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a1",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1"
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 188.31,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 256 PS in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 188.3077 kW, stored as 188.31 kW."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a1",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A1",
+        "sourceNote": "Published as 350 Nm in the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a1-8x-2010/hero.webp",
+    "alt": "Brown Audi A1 three-door hatchback with a white roof, seen from the front three-quarter, with the Audi rings on the grille",
+    "width": 1600,
+    "height": 910,
+    "caption": "A 1.4 TFSI Ambition in the three-door body of the 8X generation, with its contrasting roof.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Audi A1 1.4 TFSI Ambition – Frontansicht, 26. Februar 2012, Velbert.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_A1_1.4_TFSI_Ambition_–_Frontansicht,_26._Februar_2012,_Velbert.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a1"
+  ]
+}

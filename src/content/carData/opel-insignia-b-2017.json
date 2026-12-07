@@ -1,0 +1,280 @@
+{
+  "id": "opel-insignia-b-2017",
+  "name": "Opel Insignia B (2017)",
+  "fullName": "Opel Insignia B (2017–2022)",
+  "kind": "generation",
+  "parent": "opel-insignia",
+  "brandRef": "opel",
+  "generationCode": "Z18",
+  "predecessor": "opel-insignia-a-2008",
+  "productionYears": {
+    "start": 2017,
+    "end": 2022
+  },
+  "bodyStyles": [
+    "liftback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Niels Loeb",
+  "assembly": [
+    "Rüsselsheim, Germany",
+    "Shanghai, China (SAIC-GM)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4897,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+      "sourceNote": "Liftback length. The article gives the estate (wagon) as 4986 mm."
+    },
+    "width": {
+      "value": 1864,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "height": {
+      "value": 1455,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "wheelbase": {
+      "value": 2829,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+    },
+    "kerbWeight": {
+      "value": 1440,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-insignia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+      "sourceNote": "Lowest of the infobox range of 1440 to 1649 kg, which the article gives without naming the body or engine for either end. The weight is not qualified as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-5-turbo-140-ps",
+      "name": "1.5 EcoTec Turbo (140 PS)",
+      "productionYears": {
+        "start": 2017,
+        "end": 2022
+      },
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1490,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 102.97,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 140 PS at 5,600 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 102.9698 kW, stored as 102.97 kW. The table's 165 PS version of the same engine is not stored. Drive is recorded as front-wheel drive because the table marks only the 4x4 diesel as four-wheel drive."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 250 Nm at 2,000 to 4,500 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.31,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.455 m = 2.31 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-0-turbo-260-ps",
+      "name": "2.0 EcoTec Turbo (260 PS)",
+      "productionYears": {
+        "start": 2017,
+        "end": 2022
+      },
+      "engine": {
+        "code": "LTG",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 191.23,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 260 PS at 5,300 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 191.2297 kW, stored as 191.23 kW. Drive is recorded as front-wheel drive for the reason given on the 1.5 trim."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 400 Nm at 2,500 to 4,000 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.31,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.455 m = 2.31 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-2-0-cdti-170-ps",
+      "name": "2.0 CDTI S/S (170 PS)",
+      "productionYears": {
+        "start": 2017,
+        "end": 2022
+      },
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1956,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 125.03,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 170 PS at 3,750 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 125.0348 kW, stored as 125.03 kW. Drive is recorded as front-wheel drive for the reason given on the 1.5 trim."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 400 Nm at 1,750 to 2,500 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.31,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.455 m = 2.31 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-2-0-cdti-bi-turbo-4x4-210-ps",
+      "name": "2.0 CDTI BiTurbo S/S 4x4 (210 PS)",
+      "productionYears": {
+        "start": 2017,
+        "end": 2022
+      },
+      "engine": {
+        "configuration": "inline-4, bi-turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1956,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-insignia",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 154.45,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 210 PS at 4,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 154.4547 kW, stored as 154.45 kW."
+      },
+      "torque": {
+        "value": 480,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-insignia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Insignia",
+        "sourceNote": "Published as 480 Nm at 1,750 to 2,500 rpm in the article's engine table."
+      },
+      "frontalArea": {
+        "value": 2.31,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.864 m x 1.455 m = 2.31 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-insignia-b-2017/hero.webp",
+    "alt": "White Opel Insignia Sports Tourer estate seen from the front three-quarter, with a black grille carrying the Opel badge and LED daytime running lamps",
+    "width": 1600,
+    "height": 749,
+    "caption": "The second-generation Insignia in its Sports Tourer estate body, shown before the 2020 facelift.",
+    "credit": {
+      "author": "© M 93",
+      "title": "File:Opel Insignia Sports Tourer 1.5 DIT Innovation (B) – Frontansicht, 12. Mai 2017, Düsseldorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_Sports_Tourer_1.5_DIT_Innovation_(B)_–_Frontansicht,_12._Mai_2017,_Düsseldorf.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-insignia"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fiat-500",
+  "name": "Fiat 500",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1957,
+    "end": 2025
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-500",
+    "wikipedia-fiat-500-2007"
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "dacia-duster-hm-2017",
+  "name": "Dacia Duster (HM)",
+  "fullName": "Dacia Duster (HM), 2017–2024",
+  "kind": "generation",
+  "parent": "dacia-duster",
+  "brandRef": "dacia",
+  "generationCode": "HM",
+  "predecessor": "dacia-duster-hs-2010",
+  "productionYears": {
+    "start": 2017,
+    "end": 2024
+  },
+  "bodyStyles": [
+    "suv",
+    "pickup"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "lpg"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-small",
+  "positioning": "economy",
+  "assembly": [
+    "Mioveni, Romania",
+    "São José dos Pinhais, Brazil (Renault Brazil)",
+    "Envigado, Colombia (SOFASA)",
+    "Moscow, Russia (Renault Russia)",
+    "Lagos, Nigeria (Coscharis)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4320,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+      "sourceNote": "The article gives 4,320 mm for the crossover and 4,341 mm for the pickup. The crossover figure is stored."
+    },
+    "width": {
+      "value": 1822,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    },
+    "height": {
+      "value": 1630,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+      "sourceNote": "Lowest of the infobox range of 1,630 to 1,700 mm, which the article gives without naming the variant for either end."
+    },
+    "wheelbase": {
+      "value": 2673,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dacia-duster",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-2-tce-125-ps-2018",
+      "name": "1.2 TCe 125 (92 kW), 2018",
+      "productionYears": {
+        "start": 2018,
+        "end": 2018
+      },
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 92,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 5,250 rpm in the article's engine table, for the January to September 2018 row."
+      },
+      "torque": {
+        "value": 205,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 205 Nm at 2,300 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 10.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "The engine table's 0 to 100 km/h time for the front-wheel-drive row, 10.4 s."
+      },
+      "topSpeed": {
+        "value": 177,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the article's engine table for the front-wheel-drive row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-3-tce-130-ps",
+      "name": "1.3 TCe 130 (96 kW)",
+      "productionYears": {
+        "start": 2020,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1332,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 96,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 6,000 rpm in the article's engine table, for the September 2020 to July 2024 row."
+      },
+      "torque": {
+        "value": 240,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 240 Nm at 1,600 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 10.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "The engine table's 0 to 100 km/h time for the September 2020 to July 2024 row."
+      },
+      "topSpeed": {
+        "value": 191,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the engine table for the September 2020 to July 2024 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-3-tce-150-4x4-ps",
+      "name": "1.3 TCe 150 4×4 (110 kW)",
+      "productionYears": {
+        "start": 2020,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1332,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 6,000 rpm in the article's engine table, for the 4×4 row from September 2020 to July 2024."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 250 Nm at 1,700 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 10.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "The engine table's 0 to 100 km/h time for the 4×4 row from September 2020 to July 2024."
+      },
+      "topSpeed": {
+        "value": 198,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the engine table for the 4×4 row from September 2020 to July 2024."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-5-blue-dci-115-ps",
+      "name": "1.5 Blue dCi 115 (85 kW)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "inline-4, turbodiesel",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1461,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dacia-duster",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 85,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in kW at 3,750 rpm in the article's engine table, for the September 2020 to July 2024 row."
+      },
+      "torque": {
+        "value": 260,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published as 260 Nm at 1,750 rpm in the article's engine table, for the September 2020 to July 2024 row."
+      },
+      "zeroToHundredKph": {
+        "value": 10.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "The engine table's 0 to 100 km/h time for the September 2020 to July 2024 row."
+      },
+      "topSpeed": {
+        "value": 183,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dacia-duster",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dacia_Duster",
+        "sourceNote": "Published in km/h in the engine table for the September 2020 to July 2024 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/dacia-duster-hm-2017/hero.webp",
+    "alt": "Dark blue Dacia Duster second-generation SUV seen from the front three-quarter, with a dark grille and dual-tone alloy wheels on a pavement",
+    "width": 1600,
+    "height": 910,
+    "caption": "A 2018 Duster, the second generation with its redesigned front end.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 Dacia Duster.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Dacia_Duster.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dacia-duster"
+  ]
+}

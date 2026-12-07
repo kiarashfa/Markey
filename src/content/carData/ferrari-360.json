@@ -1,0 +1,16 @@
+{
+  "id": "ferrari-360",
+  "name": "Ferrari 360",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1999,
+    "end": 2004
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-360"
+  ]
+}

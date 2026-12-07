@@ -1,0 +1,16 @@
+{
+  "id": "bugatti-chiron",
+  "name": "Bugatti Chiron",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "bugatti",
+  "productionYears": {
+    "start": 2016,
+    "end": 2024
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bugatti-chiron"
+  ]
+}

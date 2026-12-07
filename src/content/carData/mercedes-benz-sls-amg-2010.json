@@ -1,0 +1,250 @@
+{
+  "id": "mercedes-benz-sls-amg-2010",
+  "name": "Mercedes-Benz SLS AMG (C197, R197)",
+  "fullName": "Mercedes-Benz SLS AMG (C197 and R197), 2010–2015",
+  "kind": "generation",
+  "parent": "mercedes-benz-sls-amg",
+  "brandRef": "mercedes-benz",
+  "generationCode": "C197 / R197",
+  "productionYears": {
+    "start": 2010,
+    "end": 2015
+  },
+  "bodyStyles": [
+    "coupe",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Mark Fetherston (2007)",
+  "assembly": [
+    "Sindelfingen, Germany"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4638,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-sls-amg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    },
+    "width": {
+      "value": 1939,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-sls-amg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    },
+    "height": {
+      "value": 1252,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-sls-amg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+      "sourceNote": "The coupé's height. The infobox gives 1,262 mm for the roadster."
+    },
+    "wheelbase": {
+      "value": 2680,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-sls-amg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+    },
+    "kerbWeight": {
+      "value": 1619,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-sls-amg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+      "sourceNote": "The article gives a curb weight of 1,619 kg, citing an Edmunds road test without naming the body. The roadster's figure of 3,657 lb (1,658.9 kg) and the Black Series' 3,415 lb are from other sources and are not stored here."
+    }
+  },
+  "trims": [
+    {
+      "id": "sls-amg-571-ps",
+      "name": "SLS AMG (571 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2015
+      },
+      "engine": {
+        "code": "M159",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6208,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-sls-amg",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+        }
+      },
+      "transmission": "7-speed Getrag 7DCL750 dual-clutch automatic",
+      "gears": 7,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 419.97,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 571 PS at 6,800 rpm in the article's model table. Converted at 1 PS = 0.73549875 kW, giving 419.9698 kW, stored as 419.97 kW."
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 650 Nm at 4,750 rpm in the article's model table."
+      },
+      "zeroToHundredKph": {
+        "value": 3.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "The manufacturer's claimed 0 to 100 km/h time, as the article labels it."
+      },
+      "topSpeed": {
+        "value": 315,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published in km/h as the article gives it."
+      },
+      "frontalArea": {
+        "value": 2.06,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.939 m x 1.252 m = 2.06 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "sls-amg-gt-591-ps",
+      "name": "SLS AMG GT (591 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2015
+      },
+      "engine": {
+        "code": "M159",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6208,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-sls-amg",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+        }
+      },
+      "transmission": "7-speed Getrag 7DCL750 dual-clutch automatic",
+      "gears": 7,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 434.68,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 591 PS at 6,800 rpm in the article's model table. Converted at 1 PS = 0.73549875 kW, giving 434.6803 kW, stored as 434.68 kW."
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 650 Nm at 4,750 rpm in the article's model table."
+      },
+      "frontalArea": {
+        "value": 2.06,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.939 m x 1.252 m = 2.06 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "sls-amg-black-series-631-ps",
+      "name": "SLS AMG Black Series (631 PS)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2015
+      },
+      "engine": {
+        "code": "M159",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6208,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-sls-amg",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG"
+        }
+      },
+      "transmission": "7-speed Getrag 7DCL750 dual-clutch automatic",
+      "gears": 7,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 464.16,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 631 PS at 7,400 rpm in the article's model table. Converted at 1 PS = 0.73549875 kW, giving 464.1608 kW, stored as 464.16 kW. The Black Series is listed in the article as a coupé."
+      },
+      "torque": {
+        "value": 635,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-sls-amg",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLS_AMG",
+        "sourceNote": "Published as 635 Nm at 5,500 rpm in the article's model table."
+      },
+      "frontalArea": {
+        "value": 2.06,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.939 m x 1.252 m = 2.06 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-sls-amg-2010/hero.webp",
+    "alt": "Silver Mercedes-Benz SLS AMG coupé with its gull-wing doors raised, seen from the front three-quarter with AMG alloy wheels",
+    "width": 1600,
+    "height": 1034,
+    "caption": "An SLS AMG coupé with its gull-wing doors open, the car's signature feature.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Mercedes-Benz SLS AMG (C 197) – Frontansicht geöffnet, 10. August 2011, Düsseldorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_–_Frontansicht_geöffnet,_10._August_2011,_Düsseldorf.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mercedes-benz-sls-amg"
+  ]
+}

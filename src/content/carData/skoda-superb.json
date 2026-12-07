@@ -1,0 +1,16 @@
+{
+  "id": "skoda-superb",
+  "name": "Škoda Superb",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "skoda-auto",
+  "productionYears": {
+    "start": 2001,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-skoda-superb"
+  ]
+}

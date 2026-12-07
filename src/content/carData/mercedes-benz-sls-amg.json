@@ -1,0 +1,16 @@
+{
+  "id": "mercedes-benz-sls-amg",
+  "name": "Mercedes-Benz SLS AMG",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "mercedes-benz",
+  "productionYears": {
+    "start": 2010,
+    "end": 2015
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mercedes-benz-sls-amg"
+  ]
+}

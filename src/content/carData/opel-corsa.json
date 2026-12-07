@@ -1,0 +1,16 @@
+{
+  "id": "opel-corsa",
+  "name": "Opel Corsa",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1982,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-corsa"
+  ]
+}

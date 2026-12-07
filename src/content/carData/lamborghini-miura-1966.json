@@ -1,0 +1,226 @@
+{
+  "id": "lamborghini-miura-1966",
+  "name": "Lamborghini Miura (1966)",
+  "fullName": "Lamborghini Miura (1966–1973)",
+  "kind": "generation",
+  "parent": "lamborghini-miura",
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 1966,
+    "end": 1973
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Marcello Gandini at Bertone",
+  "assembly": [
+    "Sant'Agata Bolognese, Italy"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4360,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-miura",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-miura",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+      "sourceNote": "The specification table gives 1,760 mm for the P400 and P400S. The SV is given as 1,780 mm, and the infobox does not qualify its figure."
+    },
+    "height": {
+      "value": 1060,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-lamborghini-miura",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+      "sourceNote": "The specification table gives 1,060 mm for all three variants, and the infobox gives 1,055 mm. The table value is stored and the difference is 5 mm, under 1%."
+    },
+    "wheelbase": {
+      "value": 2500,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-miura",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+    }
+  },
+  "trims": [
+    {
+      "id": "p400-350-ps",
+      "name": "P400 (350 PS)",
+      "productionYears": {
+        "start": 1966,
+        "end": 1969
+      },
+      "engine": {
+        "configuration": "transverse mid-mounted V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 3929,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-miura",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 257.42,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 350 PS at 7,000 rpm in the specification table. Converted at 1 PS = 0.73549875 kW, giving 257.4246 kW, stored as 257.42 kW."
+      },
+      "torque": {
+        "value": 355,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 355 Nm at 5,000 rpm in the specification table."
+      },
+      "topSpeed": {
+        "value": 275,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Measured top speed for the P400, as the table gives it. The article's 300 km/h is a claimed figure for all three variants and is not stored."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "p400s-370-ps",
+      "name": "P400S (370 PS)",
+      "productionYears": {
+        "start": 1968,
+        "end": 1971
+      },
+      "engine": {
+        "configuration": "transverse mid-mounted V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 3929,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-miura",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+          "sourceNote": "The specification table gives one displacement for all three variants."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 272.23,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 370 PS at 7,700 rpm in the specification table. Converted at 1 PS = 0.73549875 kW, giving 272.2345 kW, stored as 272.23 kW."
+      },
+      "torque": {
+        "value": 388,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 388 Nm at 5,500 rpm in the specification table."
+      },
+      "topSpeed": {
+        "value": 278,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Measured top speed for the P400S, as the table gives it."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "p400sv-385-ps",
+      "name": "P400SV (385 PS)",
+      "productionYears": {
+        "start": 1971,
+        "end": 1973
+      },
+      "engine": {
+        "configuration": "transverse mid-mounted V12, 60° bank",
+        "cylinders": 12,
+        "displacement": {
+          "value": 3929,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-miura",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+          "sourceNote": "The specification table gives one displacement for all three variants."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 283.17,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 385 PS at 7,850 rpm in the specification table. Converted at 1 PS = 0.73549875 kW, giving 283.1670 kW, stored as 283.17 kW."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-miura",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+        "sourceNote": "Published as 400 Nm at 5,750 rpm in the specification table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-miura-1966/hero.webp",
+    "alt": "Lime-green Lamborghini Miura P400 SV seen from the front three-quarter, with a blue interior visible through the glass and the engine vents on the bonnet",
+    "width": 1600,
+    "height": 753,
+    "caption": "A 1972 Miura P400 SV in Verde Chiaro, the last and most powerful variant of the nameplate.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:1972 Lamborghini Miura P400 SV in Verde Chiaro, front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1972_Lamborghini_Miura_P400_SV_in_Verde_Chiaro,_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-miura"
+  ]
+}

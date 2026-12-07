@@ -1,0 +1,154 @@
+{
+  "id": "ferrari-f50-1995",
+  "name": "Ferrari F50 (1995)",
+  "fullName": "Ferrari F50 (1995–1997)",
+  "kind": "generation",
+  "parent": "ferrari-f50",
+  "brandRef": "ferrari",
+  "generationCode": "F130",
+  "productionYears": {
+    "start": 1995,
+    "end": 1997
+  },
+  "bodyStyles": [
+    "targa"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Pietro Camardella and Lorenzo Ramaciotti at Pininfarina",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4480,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f50",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50"
+    },
+    "width": {
+      "value": 1986,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f50",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50"
+    },
+    "height": {
+      "value": 1120,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f50",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50"
+    },
+    "wheelbase": {
+      "value": 2580,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f50",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50"
+    },
+    "kerbWeight": {
+      "value": 1230,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f50",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50",
+      "sourceNote": "The infobox gives 1,230 kg without saying whether it is kerb, dry or unladen weight. Stored as the only weight the article gives."
+    }
+  },
+  "trims": [
+    {
+      "id": "f50-520-ps",
+      "name": "F50 (520 PS)",
+      "productionYears": {
+        "start": 1995,
+        "end": 1997
+      },
+      "engine": {
+        "code": "F130B",
+        "configuration": "65° V12, DOHC, five valves per cylinder",
+        "cylinders": 12,
+        "displacement": {
+          "value": 4698.5,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-f50",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 382.46,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f50",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50",
+        "sourceNote": "Published as 520 PS at 8,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 382.4593 kW, stored as 382.46 kW."
+      },
+      "torque": {
+        "value": 471,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f50",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50",
+        "sourceNote": "Published as 471 Nm at 6,500 rpm."
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f50",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50",
+        "sourceNote": "The manufacturer's claim, as the article gives it, published as 325 km/h."
+      },
+      "fuelEconomy": {
+        "value": 29.4,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f50",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F50",
+        "sourceNote": "EPA combined figure of 8 mpg (US gallon) on premium gasoline, converted at 235.215 L/100 km per mpg: 235.215 / 8 = 29.40 L/100 km. This is an EPA figure, not an NEDC or WLTP one."
+      },
+      "frontalArea": {
+        "value": 1.89,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.986 m x 1.120 m = 1.89 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-f50-1995/hero.webp",
+    "alt": "Red Ferrari F50 targa seen from the front three-quarter on grass, with its removable roof panel in black and a large rear wing",
+    "width": 1600,
+    "height": 860,
+    "caption": "A 1999 F50 with its roof panel fitted, shown at a concours on grass.",
+    "credit": {
+      "author": "MrWalkr",
+      "title": "File:1999 Ferrari F50.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F50.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-f50"
+  ]
+}

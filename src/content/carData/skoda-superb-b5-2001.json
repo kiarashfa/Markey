@@ -1,0 +1,269 @@
+{
+  "id": "skoda-superb-b5-2001",
+  "name": "Škoda Superb (B5)",
+  "fullName": "Škoda Superb (B5), 2001–2008",
+  "kind": "generation",
+  "parent": "skoda-superb",
+  "brandRef": "skoda-auto",
+  "generationCode": "B5",
+  "successor": "skoda-superb-b8-2015",
+  "productionYears": {
+    "start": 2001,
+    "end": 2008
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Thomas Ingenlath",
+  "assembly": [
+    "Kvasiny, Czech Republic (Škoda Auto Kvasiny)",
+    "Sarajevo, Bosnia and Herzegovina",
+    "Solomonovo, Ukraine (Eurocar)",
+    "Oskemen, Kazakhstan (AZIA AVTO)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4803,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    },
+    "width": {
+      "value": 1765,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    },
+    "height": {
+      "value": 1449,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+      "sourceNote": "Lowest of the infobox range of 1,449 to 1,489 mm, which the article gives without naming the variant for either end."
+    },
+    "wheelbase": {
+      "value": 2803,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-superb",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-8t-150-hp",
+      "name": "1.8 T (150 hp, AWT)",
+      "productionYears": {
+        "start": 2001,
+        "end": 2008
+      },
+      "engine": {
+        "code": "AWT",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1781,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 111.85,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 150 hp at 5,700 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 111.85 kW. Read as PS (1 PS = 0.73549875 kW) it would be 110.32 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 210.16,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 155 lb·ft at 1,750 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 210.16 Nm."
+      },
+      "zeroToHundredKph": {
+        "value": 9.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 0 to 100 km/h in 9.5 s."
+      },
+      "topSpeed": {
+        "value": 215.65,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 134 mph, converted at 1 mile = 1.609344 km, giving 215.7 km/h. This is a speed converted between units, not a different test."
+      },
+      "frontalArea": {
+        "value": 2.17,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions, using the lowest height: 0.85 x 1.765 m x 1.449 m = 2.17 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-2-8-v6-190-hp",
+      "name": "2.8 V6 (190 hp, ACK/APR)",
+      "productionYears": {
+        "start": 2001,
+        "end": 2008
+      },
+      "engine": {
+        "code": "ACK/APR",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2771,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 141.68,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 190 hp at 6,000 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 141.68 kW. Read as PS (1 PS = 0.73549875 kW) it would be 139.75 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 280.65,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 207 lb·ft at 3,200 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 280.65 Nm."
+      },
+      "zeroToHundredKph": {
+        "value": 8.0,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 0 to 100 km/h in 8.0 s."
+      },
+      "topSpeed": {
+        "value": 236.57,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 147 mph, converted at 1 mile = 1.609344 km, giving 236.6 km/h. This is a speed converted between units, not a different test."
+      },
+      "frontalArea": {
+        "value": 2.17,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions, using the lowest height: 0.85 x 1.765 m x 1.449 m = 2.17 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "diesel-1-9-tdi-pd-114-hp",
+      "name": "1.9 TDI PD (114 hp, BPZ)",
+      "productionYears": {
+        "start": 2001,
+        "end": 2008
+      },
+      "engine": {
+        "code": "BPZ",
+        "configuration": "inline-4, turbodiesel, pump-nozzle",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1896,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-superb",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 85.01,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 114 hp at 4,000 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 85.01 kW. Read as PS it would be 83.85 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 284.72,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "Published as 210 lb·ft at 1,900 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 284.72 Nm."
+      },
+      "zeroToHundredKph": {
+        "value": 12.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 0 to 100 km/h in 12.3 s."
+      },
+      "topSpeed": {
+        "value": 191.52,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-superb",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+        "sourceNote": "The engine table gives 119 mph, converted at 1 mile = 1.609344 km, giving 191.5 km/h. This is a speed converted between units, not a different test."
+      },
+      "frontalArea": {
+        "value": 2.17,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions, using the lowest height: 0.85 x 1.765 m x 1.449 m = 2.17 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/skoda-superb-b5-2001/hero.webp",
+    "alt": "Dark blue Škoda Superb B5 saloon seen from the front three-quarter, with a chrome-framed radiator grille and a Škoda badge",
+    "width": 1500,
+    "height": 1054,
+    "caption": "A first-generation Superb, the B5, before its facelift.",
+    "credit": {
+      "author": "Thomas doerfer",
+      "title": "File:Skoda Superb blau.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_blau.JPG",
+      "licenseType": "cc-by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-skoda-superb"
+  ]
+}

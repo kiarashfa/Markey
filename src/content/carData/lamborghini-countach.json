@@ -1,0 +1,16 @@
+{
+  "id": "lamborghini-countach",
+  "name": "Lamborghini Countach",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 1974,
+    "end": 1990
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-countach"
+  ]
+}

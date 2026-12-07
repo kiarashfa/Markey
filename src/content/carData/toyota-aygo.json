@@ -1,0 +1,16 @@
+{
+  "id": "toyota-aygo",
+  "name": "Toyota Aygo",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "toyota",
+  "productionYears": {
+    "start": 2005,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-aygo"
+  ]
+}

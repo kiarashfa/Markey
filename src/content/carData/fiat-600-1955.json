@@ -1,0 +1,182 @@
+{
+  "id": "fiat-600-1955",
+  "name": "Fiat 600 (1955)",
+  "fullName": "Fiat 600 (1955–1969)",
+  "kind": "generation",
+  "parent": "fiat-600",
+  "brandRef": "fiat",
+  "generationCode": "Tipo 100",
+  "productionYears": {
+    "start": 1955,
+    "end": 1969
+  },
+  "bodyStyles": [
+    "saloon",
+    "convertible",
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "economy",
+  "designer": "Dante Giacosa",
+  "assembly": [
+    "Turin, Italy (Mirafiori)",
+    "Graz, Austria (Steyr Puch)",
+    "Heilbronn, West Germany (NSU Automobil AG)",
+    "Barcelona, Spain (Zona Franca)",
+    "Caseros, Argentina",
+    "Rancagua, Chile",
+    "Montevideo, Uruguay (Ayax)",
+    "Johor Bahru, Malaysia (KPKK)",
+    "Australia"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3215,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-600",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600"
+    },
+    "width": {
+      "value": 1380,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-600",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600"
+    },
+    "height": {
+      "value": 1405,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-600",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600"
+    },
+    "wheelbase": {
+      "value": 2000,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-600",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600",
+      "sourceNote": "Saloon wheelbase. The Multipla has the same 2000 mm wheelbase but is 3531 mm long, and is not authored as a separate trim."
+    },
+    "kerbWeight": {
+      "value": 585,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-600",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600",
+      "sourceNote": "The infobox gives a single weight of 585 kg without saying whether it is kerb, unladen or DIN weight. Stored in the kerb weight field as the only weight the article gives."
+    }
+  },
+  "trims": [
+    {
+      "id": "600-633-cc",
+      "name": "600 (633 cc)",
+      "productionYears": {
+        "start": 1955,
+        "end": 1960
+      },
+      "engine": {
+        "code": "Tipo 100",
+        "configuration": "rear-mounted, OHV inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 633,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-600",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "topSpeed": {
+        "value": 95,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-600",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600",
+        "sourceNote": "Stated as the top speed of the 633 cc car when empty."
+      },
+      "frontalArea": {
+        "value": 1.65,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.380 m x 1.405 m = 1.65 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "600-d-767-cc",
+      "name": "600 D (767 cc)",
+      "productionYears": {
+        "start": 1960,
+        "end": 1969
+      },
+      "engine": {
+        "code": "Tipo 100 D",
+        "configuration": "rear-mounted, OHV inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 767,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-600",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "4-speed manual",
+      "gears": 4,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "topSpeed": {
+        "value": 110,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-600",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_600",
+        "sourceNote": "Stated as the top speed of the 767 cc version."
+      },
+      "frontalArea": {
+        "value": 1.65,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.380 m x 1.405 m = 1.65 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-600-1955/hero.webp",
+    "alt": "White Fiat 600 saloon seen from the front three-quarter on a grass field, with round headlamps, chrome bumpers and a driver at the wheel",
+    "width": 1600,
+    "height": 1143,
+    "caption": "The 600 saloon, the car that carried Fiat's rear-engined layout into the family market.",
+    "credit": {
+      "author": "Charles01",
+      "title": "File:Fiat 600 at Schaffen-Diest.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_600_at_Schaffen-Diest.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-600"
+  ]
+}

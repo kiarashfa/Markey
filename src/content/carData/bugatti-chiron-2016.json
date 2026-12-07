@@ -1,0 +1,194 @@
+{
+  "id": "bugatti-chiron-2016",
+  "name": "Bugatti Chiron (2016)",
+  "fullName": "Bugatti Chiron (2016–2024)",
+  "kind": "generation",
+  "parent": "bugatti-chiron",
+  "brandRef": "bugatti",
+  "productionYears": {
+    "start": 2016,
+    "end": 2024
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Achim Anscheidt (Head of Design), Frank Heyl, Sasha Selipanov, Etienne Salome",
+  "assembly": [
+    "Molsheim, France"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4544,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bugatti-chiron",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron"
+    },
+    "width": {
+      "value": 2038,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bugatti-chiron",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron"
+    },
+    "height": {
+      "value": 1212,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bugatti-chiron",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron"
+    },
+    "wheelbase": {
+      "value": 2711,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-bugatti-chiron",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron"
+    }
+  },
+  "trims": [
+    {
+      "id": "chiron-1500-ps",
+      "name": "Chiron (1,500 PS)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "W16, quad-turbocharged",
+        "cylinders": 16,
+        "displacement": {
+          "value": 7993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-bugatti-chiron",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+          "sourceNote": "The article's text gives 7,993 cc. The infobox rounds this to 8.0 L."
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "7-speed dual-clutch automatic",
+      "gears": 7,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 1103,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "Published in kW as 1,103 kW at 6,700 rpm, which the article gives as 1,500 PS. The Super Sport 300+ is a separate trim."
+      },
+      "torque": {
+        "value": 1600,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "Published as 1,600 Nm from 2,000 to 6,000 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 2.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "The manufacturer's claim, as the article states it. The article's independent tests are not stored."
+      },
+      "topSpeed": {
+        "value": 420,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "The electronically limited top speed, published as 261 mph and converted at 1 mile = 1.609344 km, giving 420.0 km/h. Without the limiter's key the article gives 233 to 236 mph, which is not stored."
+      },
+      "mass": {
+        "value": 1995.81,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "The infobox gives 4,400 lb, marked as an estimate, which is 1,995.81 kg at 1 lb = 0.45359237 kg. The estimate comes from a 2016 first-look review cited by the article, and it is not a manufacturer weight."
+      },
+      "frontalArea": {
+        "value": 2.1,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 2.038 m x 1.212 m = 2.10 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "super-sport-300-plus-1600-ps",
+      "name": "Super Sport 300+ (1,600 PS)",
+      "productionYears": {
+        "start": 2019,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "W16, quad-turbocharged",
+        "cylinders": 16,
+        "displacement": {
+          "value": 7993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-bugatti-chiron",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+          "sourceNote": "The article says the Super Sport 300+ shares its W16 with the Centodieci, and gives the same 7,993 cc for the Chiron engine."
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "7-speed dual-clutch automatic, modified gearbox with longer ratios",
+      "gears": 7,
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 1176.8,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-bugatti-chiron",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "sourceNote": "Published as 1,600 PS. Converted at 1 PS = 0.73549875 kW, giving 1176.7980 kW, stored as 1176.80 kW."
+      },
+      "frontalArea": {
+        "value": 2.1,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 2.038 m x 1.212 m = 2.10 m2. The article gives the Super Sport 300+ a longer body, which is not reflected here. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/bugatti-chiron-2016/hero.webp",
+    "alt": "Bright blue Bugatti Chiron with a black carbon-fibre side, seen from the front three-quarter with its horseshoe grille and an aerodynamic front splitter",
+    "width": 1600,
+    "height": 852,
+    "caption": "A Chiron in the blue colour of the 2016 launch cars, shown on grass at a show.",
+    "credit": {
+      "author": "Calreyn88",
+      "title": "File:Bugatti Chiron 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-bugatti-chiron"
+  ]
+}

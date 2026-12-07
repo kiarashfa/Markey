@@ -1,0 +1,18 @@
+{
+  "id": "opel-kadett",
+  "name": "Opel Kadett",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1936,
+    "end": 1991
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-kadett",
+    "wikipedia-opel-kadett-c",
+    "wikipedia-opel-kadett-e"
+  ]
+}

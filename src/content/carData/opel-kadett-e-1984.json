@@ -1,0 +1,141 @@
+{
+  "id": "opel-kadett-e-1984",
+  "name": "Opel Kadett E (1984)",
+  "fullName": "Opel Kadett E (1984–1991)",
+  "kind": "generation",
+  "parent": "opel-kadett",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1984,
+    "end": 1991
+  },
+  "bodyStyles": [
+    "hatchback",
+    "saloon",
+    "estate",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Gordon M. Brown",
+  "assembly": [
+    "Antwerp, Belgium",
+    "Bochum, Germany",
+    "São José dos Campos, Brazil (Chevrolet)",
+    "São Caetano do Sul, Brazil (Chevrolet)",
+    "Azambuja, Portugal",
+    "Ellesmere Port, United Kingdom",
+    "Kikinda, Yugoslavia (IDA-Opel)",
+    "Zaragoza, Spain",
+    "Port Elizabeth, South Africa (Delta Motor Corporation)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3998,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E",
+      "sourceNote": "Hatchback and convertible length. The infobox gives 4218 mm for the saloon and Caravan, so the range is 3998 to 4218 mm and the lowest figure is stored."
+    },
+    "width": {
+      "value": 1662,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E"
+    },
+    "height": {
+      "value": 1393,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E"
+    },
+    "wheelbase": {
+      "value": 2520,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E"
+    },
+    "kerbWeight": {
+      "value": 850,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-kadett-e",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E",
+      "sourceNote": "Lowest of the infobox range of 850 to 1010 kg, which the article gives without naming the body or engine for either end. The weight is not qualified as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-gsi-16v-2-0",
+      "name": "GSi 16V (2.0, 156 PS)",
+      "productionYears": {
+        "start": 1988,
+        "end": 1991
+      },
+      "engine": {
+        "code": "20XE",
+        "configuration": "DOHC inline-4, 16-valve",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-kadett-e",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E",
+          "sourceNote": "The article gives a 1,998 cc engine from 1986 on the GSi, and names the 16-valve twin-cam version as the 20XE."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 114.76,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-kadett-e",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Kadett_E",
+        "sourceNote": "Published as 156 PS in non-catalysed form. Converted at 1 PS = 0.73549875 kW, giving 114.7578 kW, stored as 114.76 kW. The article gives 150 PS with a catalytic converter fitted, which is not stored here."
+      },
+      "frontalArea": {
+        "value": 1.97,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.662 m x 1.393 m = 1.97 m2. No published frontal area was found."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-kadett-e-1984/hero.webp",
+    "alt": "Red three-door Opel Kadett E hatchback seen from the front three-quarter, with a grey lower bodyside stripe, a Life badge on the flank and a grey front bumper",
+    "width": 1509,
+    "height": 939,
+    "caption": "A three-door Kadett E in Life trim: the teardrop body the article credits to advanced aerodynamics.",
+    "credit": {
+      "author": "Rudolf Stricker",
+      "title": "File:Opel Kadett E front 20080131.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_E_front_20080131.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-kadett-e"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ferrari-f50",
+  "name": "Ferrari F50",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1995,
+    "end": 1997
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-f50"
+  ]
+}

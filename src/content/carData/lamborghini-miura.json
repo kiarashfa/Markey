@@ -1,0 +1,16 @@
+{
+  "id": "lamborghini-miura",
+  "name": "Lamborghini Miura",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 1966,
+    "end": 1973
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-miura"
+  ]
+}

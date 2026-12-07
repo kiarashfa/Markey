@@ -1,0 +1,205 @@
+{
+  "id": "porsche-918-spyder-2013",
+  "name": "Porsche 918 Spyder (2013)",
+  "fullName": "Porsche 918 Spyder (2013–2015)",
+  "kind": "generation",
+  "parent": "porsche-918-spyder",
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 2013,
+    "end": 2015
+  },
+  "bodyStyles": [
+    "targa",
+    "roadster"
+  ],
+  "powertrains": [
+    "phev"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Michael Mauer, Hakan Saracoğlu",
+  "assembly": [
+    "Zuffenhausen, Germany (Stuttgart)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4643,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-918-spyder",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+    },
+    "width": {
+      "value": 1940,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-918-spyder",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+    },
+    "height": {
+      "value": 1167,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-918-spyder",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+    },
+    "wheelbase": {
+      "value": 2730,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-918-spyder",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+    }
+  },
+  "trims": [
+    {
+      "id": "918-spyder-v8-plug-in-hybrid",
+      "name": "918 Spyder (V8 plug-in hybrid)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2015
+      },
+      "engine": {
+        "code": "M18.00",
+        "configuration": "mid-mounted 90° V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 4593,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-918-spyder",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "7-speed PDK dual-clutch",
+      "gears": 7,
+      "drivetrain": "awd",
+      "powertrain": "phev",
+      "power": {
+        "value": 652.39,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "Combined system output as published: 887 PS, converted at 1 PS = 0.73549875 kW, giving 652.3871 kW, stored as 652.39 kW. The engine's 447 kW and the motors' 210 kW are not summed, because the published system figure is not their total."
+      },
+      "torque": {
+        "value": 540,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "Engine torque, 540 Nm at 6,700 rpm, as Porsche states it. The article also gives a combined 1,280 Nm, which is not stored, because engine and motor torque cannot be combined into one figure."
+      },
+      "zeroToHundredKph": {
+        "value": 2.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "From independent tests the article cites, not from a manufacturer claim."
+      },
+      "topSpeed": {
+        "value": 352,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "From independent tests the article cites, not from a manufacturer claim."
+      },
+      "fuelEconomy": {
+        "value": 3.0,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "Fuel consumption under the New European Driving Cycle (NEDC), as the article states it. Not comparable with the EPA figures for the same car."
+      },
+      "co2": {
+        "value": 79,
+        "unit": "g/km",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "CO2 under the New European Driving Cycle (NEDC), as the article states it."
+      },
+      "electricConsumption": {
+        "value": 31.07,
+        "unit": "kWh/100km",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "EPA all-electric consumption of 50 kWh per 100 miles, as the article gives it, converted at 1 mile = 1.609344 km: 50 / 160.9344 x 100 = 31.07 kWh/100 km. This is an EPA figure and is not comparable with NEDC."
+      },
+      "batteryCapacity": {
+        "value": 6.8,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "The article gives the battery as 6.8 kWh and does not say whether that is gross or usable."
+      },
+      "electricRange": {
+        "value": 19.31,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "EPA all-electric range of 12 miles, converted at 1 mile = 1.609344 km, giving 19.31 km. The article's concept-car figure of 18 miles is not stored."
+      },
+      "mass": {
+        "value": 1633.84,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-918-spyder",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+        "sourceNote": "Lowest of the infobox range of 3,602 to 3,791 lb, converted at 1 lb = 0.45359237 kg, giving 1633.84 kg. The infobox gives no market, year or qualifier for this weight."
+      },
+      "frontalArea": {
+        "value": 1.92,
+        "unit": "m2",
+        "status": "estimated",
+        "sourceNote": "Estimated as 0.85 x width x height from the generation dimensions: 0.85 x 1.940 m x 1.167 m = 1.92 m2. No published frontal area was found."
+      },
+      "prices": [
+        {
+          "amount": 781000,
+          "currency": "EUR",
+          "market": "EU",
+          "year": 2013,
+          "status": "verified",
+          "source": "wikipedia-porsche-918-spyder",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+          "sourceNote": "Starting price, given in the article as approximately €781,000 (marked with ≈). The article's US$ and £ equivalents are not stored."
+        }
+      ],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-918-spyder-2013/hero.webp",
+    "alt": "Silver Porsche 918 Spyder seen from the front three-quarter, with black multi-spoke wheels, a low nose and a folded rear spoiler",
+    "width": 1600,
+    "height": 860,
+    "caption": "A 2015 918 Spyder in Platinum Silver Metallic, photographed at a dealer's display.",
+    "credit": {
+      "author": "MrWalkr",
+      "title": "File:2015 Porsche 918 Spyder Platinum Silver Metallic SCD 24.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder_Platinum_Silver_Metallic_SCD_24.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-918-spyder"
+  ]
+}

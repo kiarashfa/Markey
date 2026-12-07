@@ -1,0 +1,16 @@
+{
+  "id": "dacia-duster",
+  "name": "Dacia Duster",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "dacia",
+  "productionYears": {
+    "start": 2010,
+    "end": null
+  },
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dacia-duster"
+  ]
+}

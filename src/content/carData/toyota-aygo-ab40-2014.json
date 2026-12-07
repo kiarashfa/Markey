@@ -1,0 +1,233 @@
+{
+  "id": "toyota-aygo-ab40-2014",
+  "name": "Toyota Aygo (AB40)",
+  "fullName": "Toyota Aygo (AB40), 2014–2022",
+  "kind": "generation",
+  "parent": "toyota-aygo",
+  "brandRef": "toyota",
+  "generationCode": "AB40",
+  "predecessor": "toyota-aygo-ab10-2005",
+  "productionYears": {
+    "start": 2014,
+    "end": 2022
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "economy",
+  "assembly": [
+    "Kolín, Czech Republic (TPCA/TMMCZ)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3455,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "width": {
+      "value": 1615,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "height": {
+      "value": 1460,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "wheelbase": {
+      "value": 2340,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+    },
+    "kerbWeight": {
+      "value": 840,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-toyota-aygo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+      "sourceNote": "Lowest of the infobox range of 840 to 910 kg, which the article gives without naming the body or engine for either end. The weight is not qualified as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "petrol-1-0-vvt-i-69-ps-2014",
+      "name": "1.0 VVT-i (69 PS), 2014–2018",
+      "productionYears": {
+        "start": 2014,
+        "end": 2018
+      },
+      "engine": {
+        "code": "1KR-FE",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-aygo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 50.75,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 69 PS at 6,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 50.7494 kW, stored as 50.75 kW."
+      },
+      "torque": {
+        "value": 95,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 95 Nm at 4,300 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 13.0,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 0 to 100 km/h in 13.0 s."
+      },
+      "topSpeed": {
+        "value": 160,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+      },
+      "fuelEconomy": {
+        "value": 4.1,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Fuel economy under the NEDC cycle, as the article's engine table names it."
+      },
+      "co2": {
+        "value": 90,
+        "unit": "g/km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "CO2 under the NEDC cycle, as the article's engine table gives it."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "petrol-1-0-vvt-i-72-ps-2019",
+      "name": "1.0 VVT-i (72 PS), 2019–2022",
+      "productionYears": {
+        "start": 2019,
+        "end": 2022
+      },
+      "engine": {
+        "code": "1KR-B52",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-aygo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 52.96,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 72 PS at 6,000 rpm in the article's engine table. Converted at 1 PS = 0.73549875 kW, giving 52.9559 kW, stored as 52.96 kW."
+      },
+      "torque": {
+        "value": 93,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Published as 93 Nm at 4,400 rpm in the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "The article's engine table gives 0 to 100 km/h in 12.6 s."
+      },
+      "topSpeed": {
+        "value": 160,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo"
+      },
+      "fuelEconomy": {
+        "value": 3.8,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "Fuel economy under the NEDC cycle, as the article's engine table names it."
+      },
+      "co2": {
+        "value": 86,
+        "unit": "g/km",
+        "status": "verified",
+        "source": "wikipedia-toyota-aygo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
+        "sourceNote": "CO2 under the NEDC cycle, as the article's engine table gives it."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-aygo-ab40-2014/hero.webp",
+    "alt": "Red Toyota Aygo five-door hatchback seen from the front three-quarter, with a sharp angular nose, black lower bumper and a wheel-trim hubcap",
+    "width": 1600,
+    "height": 1047,
+    "caption": "A red Aygo from the second generation, shown with the angular front that the 2014 model introduced.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 Toyota Aygo x-play VVT-i CVT 1.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Aygo_x-play_VVT-i_CVT_1.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-07",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-aygo"
+  ]
+}
