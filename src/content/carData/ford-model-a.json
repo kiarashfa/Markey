@@ -1,0 +1,18 @@
+{
+  "id": "ford-model-a",
+  "name": "Ford Model A",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 1927,
+    "end": 1932
+  },
+  "fullName": "Ford Model A, 1927–1932",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-model-a-1927-1932"
+  ]
+}

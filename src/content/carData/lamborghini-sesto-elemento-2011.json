@@ -1,0 +1,132 @@
+{
+  "id": "lamborghini-sesto-elemento-2011",
+  "name": "Lamborghini Sesto Elemento",
+  "fullName": "Lamborghini Sesto Elemento, 2011–2012",
+  "kind": "generation",
+  "parent": "lamborghini-sesto-elemento",
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 2011,
+    "end": 2012
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "designer": "Filippo Perini",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2560,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-sesto-elemento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento"
+    },
+    "length": {
+      "value": 4580,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-sesto-elemento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento"
+    },
+    "width": {
+      "value": 2045,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-sesto-elemento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento"
+    },
+    "height": {
+      "value": 1135,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-sesto-elemento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento"
+    }
+  },
+  "trims": [
+    {
+      "id": "lamborghini-sesto-elemento-v10",
+      "name": "Sesto Elemento (5.2 L V10, 2012)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2012
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "six-speed e-gear automated manual",
+      "gears": 6,
+      "engine": {
+        "configuration": "V10 (odd-firing)",
+        "cylinders": 10
+      },
+      "power": {
+        "value": 419.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-sesto-elemento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
+        "sourceNote": "570 PS, the article's figure for the Gallardo Superleggera V10 the car borrows, converted at 1 PS = 0.73549875 kW: 419.23 kW, stored as 419.2 kW. The article gives no engine speed for it."
+      },
+      "torque": {
+        "value": 540,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-sesto-elemento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
+        "sourceNote": "540 Nm, the article's own figure in newton-metres, not converted."
+      },
+      "mass": {
+        "value": 999,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-lamborghini-sesto-elemento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
+        "sourceNote": "The overall weight the article gives as 999 kg, reduced by the car's carbon-fibre construction. The article does not say whether this is kerb or dry weight."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-sesto-elemento-2011/hero.webp",
+    "alt": "Matt black Lamborghini Sesto Elemento seen from the front three-quarter at a show event, with red accents on the bonnet, a large rear wing and black wheels",
+    "width": 1600,
+    "height": 958,
+    "caption": "The Sesto Elemento in its matt finish, with red accents at the front of the bonnet.",
+    "credit": {
+      "author": "MrWalkr",
+      "title": "File:2012 Lamborghini Sesto Elemento.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Lamborghini_Sesto_Elemento.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/lamborghini-sesto-elemento-2011/gallery-1.webp",
+      "alt": "Matt grey Lamborghini Sesto Elemento seen from the rear three-quarter in a showroom, with its vented engine cover and exposed diffuser",
+      "width": 1200,
+      "height": 900,
+      "caption": "The rear of the car, with its hexagonal vents in the engine cover, at the Lamborghini museum.",
+      "credit": {
+        "author": "pelican-actor",
+        "title": "File:Lamborghini Sesto Elemento rear side.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Sesto_Elemento_rear_side.jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-lamborghini-sesto-elemento"]
+}

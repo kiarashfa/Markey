@@ -1,0 +1,67 @@
+{
+  "id": "ford-transit-mk1",
+  "name": "Ford Transit",
+  "fullName": "Ford Transit Mk1, 1965–1986",
+  "kind": "generation",
+  "parent": "ford-transit",
+  "brandRef": "ford",
+  "generationCode": "Mk1",
+  "productionYears": {
+    "start": 1965,
+    "end": 1986
+  },
+  "bodyStyles": [
+    "van"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "rwd",
+    "4wd"
+  ],
+  "assembly": [
+    "Belgium: Genk",
+    "United Kingdom: Langley, Slough",
+    "United Kingdom: Southampton",
+    "Australia: Homebush and Broadmeadows",
+    "New Zealand: Seaview, Lower Hutt",
+    "Netherlands: Amsterdam",
+    "Turkey: Istanbul (Otosan)",
+    "South Africa: Port Elizabeth"
+  ],
+  "dimensions": {
+    "wheelbase": {
+      "value": 2690,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-transit",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "sourceNote": "The short-wheelbase figure from the article's specification for the Mark II facelift, which the article gives as 2,690 mm short and 3,000 mm long. The article gives no separate wheelbase for the original Mark I body."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/ford-transit-mk1/hero.webp",
+    "alt": "Blue 1966 Transit Custom camper conversion with a raised roof and a white-and-chrome grille, seen from the front three-quarter angle on dry grass",
+    "width": 1600,
+    "height": 1094,
+    "caption": "A 1966 Transit Custom camper, the body style the article's first-generation section illustrates.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:1966 Ford Transit Camper 1.7 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966_Ford_Transit_Camper_1.7_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-transit"
+  ]
+}

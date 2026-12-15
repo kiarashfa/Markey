@@ -1,0 +1,265 @@
+{
+  "id": "opel-vectra-a",
+  "name": "Opel Vectra A",
+  "fullName": "Opel Vectra A, 1988–1995",
+  "kind": "generation",
+  "parent": "opel-vectra",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1988,
+    "end": 1995
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Wayne Cherry",
+  "assembly": [
+    "Rüsselsheim, Germany",
+    "Eisenach, Germany",
+    "Antwerp, Belgium",
+    "Luton, England",
+    "Torbalı, Turkey"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4430,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The saloon length from the article's infobox. The article gives 4,350 mm for the hatchback, which is not used here; the saloon is the generation default."
+    },
+    "width": {
+      "value": 1700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "height": {
+      "value": 1400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "wheelbase": {
+      "value": 2600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "kerbWeight": {
+      "value": 997,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The article's infobox gives a range of 997–1,199 kg for the four-cylinder petrol cars. The lowest figure is stored at generation level, as the article gives no single figure, and the range is recorded here. The article does not say which model or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "vectra-a-1-6-c16nz",
+      "name": "1.6 C16NZ (55 kW)",
+      "productionYears": {
+        "start": 1988,
+        "end": 1995
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C16NZ",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 55,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "55 kW at 5,200 rpm, from the article's engine table. The table lists the 1.6 as 1.6 L with no cubic capacity, so none is stated here."
+      },
+      "torque": {
+        "value": 127,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "127 Nm at 2,600 rpm, from the article's engine table."
+      },
+      "topSpeed": {
+        "value": 176,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "From the article's engine table. The table gives the top speed in km/h with an mph conversion beside it; only the km/h figure is stored."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-a-2-0-c20ne",
+      "name": "2.0 C20NE (85 kW)",
+      "productionYears": {
+        "start": 1988,
+        "end": 1995
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C20NE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 85,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "85 kW at 5,200 rpm, from the article's engine table."
+      },
+      "torque": {
+        "value": 170,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "170 Nm at 2,600 rpm, from the article's engine table. The same table lists a 20NE with 85 kW and 175 Nm; the C20NE row is the one stored."
+      },
+      "topSpeed": {
+        "value": 198,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "From the article's engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-a-2-0-16v-c20xe",
+      "name": "2.0 16V C20XE (110 kW)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1995
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C20XE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "110 kW at 6,000 rpm, from the article's engine table. The article's text gives 150 PS for the same 16-valve engine; at 1 PS = 0.73549875 kW that is 110.3 kW, so the table's 110 kW is stored as published."
+      },
+      "torque": {
+        "value": 196,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "196 Nm at 4,800 rpm, from the article's engine table."
+      },
+      "topSpeed": {
+        "value": 217,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "From the article's engine table. The article says the 16-valve car arrived in September 1989, which is the production start used here."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-a-2-0-turbo-c20let",
+      "name": "2.0 16V turbo C20LET, 4x4 (150 kW)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1995
+      },
+      "drivetrain": "4wd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C20LET",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 150,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "150 kW from the article's engine table. The article's text gives 204 PS for the limited-edition turbo, which at 1 PS = 0.73549875 kW is 150.04 kW, so the two agree within rounding and the table's figure is stored as published."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "280 Nm at 2,400 rpm, from the article's engine table."
+      },
+      "topSpeed": {
+        "value": 245,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "From the article's engine table. The article dates the limited-edition turbo to September 1992, which is the production start used here, and describes it as four-wheel drive."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-vectra-a/hero.webp",
+    "alt": "Grey Opel Vectra A saloon seen from the rear three-quarter, parked on a city street beside a dark-blue hatchback",
+    "width": 1600,
+    "height": 755,
+    "caption": "The Vectra A saloon, the body in which the first Vectra was sold from 1988.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "File:Opel Vectra 1.6i (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Vectra_1.6i_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-vectra"
+  ]
+}

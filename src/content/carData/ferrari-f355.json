@@ -1,0 +1,21 @@
+{
+  "id": "ferrari-f355",
+  "name": "Ferrari F355",
+  "fullName": "Ferrari F355, 1994–1999",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1994,
+    "end": 1999
+  },
+  "segment": "s-segment",
+  "designer": "Maurizio Corbi at Pininfarina",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-f355"]
+}

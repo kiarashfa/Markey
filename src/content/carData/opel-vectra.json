@@ -1,0 +1,20 @@
+{
+  "id": "opel-vectra",
+  "name": "Opel Vectra",
+  "fullName": "Opel Vectra, 1988–2008",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1988,
+    "end": 2008
+  },
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-vectra"
+  ]
+}

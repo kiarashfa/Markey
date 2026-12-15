@@ -1,0 +1,222 @@
+{
+  "id": "seat-leon-5f",
+  "name": "SEAT León",
+  "fullName": "SEAT León (5F), 2012–2020",
+  "kind": "generation",
+  "parent": "seat-leon",
+  "brandRef": "seat",
+  "generationCode": "5F",
+  "productionYears": {
+    "start": 2012,
+    "end": 2020
+  },
+  "bodyStyles": [
+    "hatchback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Julio Lozano under Alejandro Mesonero-Romanos",
+  "assembly": [
+    "Martorell, Spain",
+    "Relizane, Algeria"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2636,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the third-generation infobox."
+    },
+    "length": {
+      "value": 4263,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "The five-door hatchback's length from the infobox. The three-door is 4,228 mm and the ST estate crossover is 4,551 mm; neither is used here."
+    },
+    "width": {
+      "value": 1810,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the infobox. The ST estate crossover is 1,816 mm and is not used here."
+    },
+    "height": {
+      "value": 1446,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the infobox, for the hatchback. The ST estate crossover shares this height in the infobox."
+    },
+    "kerbWeight": {
+      "value": 1193,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "The infobox gives a range of 1,193–1,261 kg. The lowest figure is stored at generation level, and the range is recorded here. The article does not say which body, engine or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "leon-5f-1-2-tsi-77",
+      "name": "1.2 TSI (77 kW)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2014
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's third-generation engine table."
+        }
+      },
+      "power": {
+        "value": 77,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "The third-generation engine table gives 77 with no unit. The reading taken is kW, the unit the article gives the same 1.2 TSI engine in its second-generation table (77 kW). Read as PS, the figure would be 56.6 kW, which is 26.4 percent lower. The table's unit is not stated, so this is an estimate on the kW reading."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "175 Nm, from the article's third-generation engine table, for the 2012 to 2014 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "leon-5f-1-4-tsi-110",
+      "name": "1.4 TSI CZEA (110 kW)",
+      "productionYears": {
+        "start": 2014,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "CZEA",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1395,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's third-generation engine table."
+        }
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "The third-generation engine table gives 110 with no unit, for the 2014 to 2018 row. The reading taken is kW, the unit the article uses for the same engine family in its second-generation table. Read as PS, the figure would be 80.9 kW, which is 26.4 percent lower. The table's unit is not stated, so this is an estimate on the kW reading."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "250 Nm, from the article's third-generation engine table, for the 2014 to 2018 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "leon-5f-2-0-tdi-110",
+      "name": "2.0 TDI CKFC (110 kW)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2020
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "CKFC",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's third-generation engine table."
+        }
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "The third-generation engine table gives 110 with no unit. The reading taken is kW, the unit the article uses for the same engine family in its second-generation table. Read as PS, the figure would be 80.9 kW, which is 26.4 percent lower. The table's unit is not stated, so this is an estimate on the kW reading."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "320 Nm, from the article's third-generation engine table, for the 2012 to 2020 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/seat-leon-5f/hero.webp",
+    "alt": "Red three-door SEAT Leon SC on a white turntable at a motor show, seen from the front three-quarter with its alloy wheels and the Leon SC badge on the front bumper",
+    "width": 1600,
+    "height": 1062,
+    "caption": "The three-door Leon SC shown at the 2013 Geneva Motor Show, from the third generation's first years.",
+    "credit": {
+      "author": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "title": "File:2013-03-05 Geneva Motor Show 7995.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-03-05_Geneva_Motor_Show_7995.JPG",
+      "licenseType": "cc-by",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-seat-leon"
+  ]
+}

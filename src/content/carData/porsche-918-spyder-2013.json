@@ -145,20 +145,20 @@
         "sourceNote": "The article gives the battery as 6.8 kWh and does not say whether that is gross or usable."
       },
       "electricRange": {
-        "value": 19.31,
+        "value": 19,
         "unit": "km",
         "status": "verified",
         "source": "wikipedia-porsche-918-spyder",
         "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
-        "sourceNote": "EPA all-electric range of 12 miles, converted at 1 mile = 1.609344 km, giving 19.31 km. The article's concept-car figure of 18 miles is not stored."
+        "sourceNote": "EPA all-electric range of 12 miles, converted at 1 mile = 1.609344 km, giving 19.31 km. The article's concept-car figure of 18 miles is not stored. Stored rounded to a whole km, the precision of the published figure."
       },
       "mass": {
-        "value": 1633.84,
+        "value": 1634,
         "unit": "kg",
         "status": "verified",
         "source": "wikipedia-porsche-918-spyder",
         "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
-        "sourceNote": "Lowest of the infobox range of 3,602 to 3,791 lb, converted at 1 lb = 0.45359237 kg, giving 1633.84 kg. The infobox gives no market, year or qualifier for this weight."
+        "sourceNote": "Lowest of the infobox range of 3,602 to 3,791 lb, converted at 1 lb = 0.45359237 kg, giving 1,634 kg. The infobox gives no market, year or qualifier for this weight. Stored rounded to a whole kg, the precision of the published figure."
       },
       "frontalArea": {
         "value": 1.92,

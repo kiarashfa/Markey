@@ -1,0 +1,312 @@
+{
+  "id": "renault-25-1983",
+  "name": "Renault 25",
+  "fullName": "Renault 25, 1983–1992",
+  "kind": "generation",
+  "parent": "renault-25",
+  "brandRef": "renault",
+  "productionYears": {
+    "start": 1983,
+    "end": 1992
+  },
+  "bodyStyles": [
+    "liftback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "e-segment",
+  "designer": "Robert Opron and Gaston Juchet",
+  "assembly": [
+    "France: Sandouville"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4713,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-25",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+      "sourceNote": "The article's figure in millimetres, as its infobox gives it."
+    },
+    "width": {
+      "value": 1806,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-25",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+      "sourceNote": "The article's figure in millimetres, as its infobox gives it."
+    },
+    "height": {
+      "value": 1410,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-25",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+      "sourceNote": "The article's figure in millimetres, as its infobox gives it."
+    },
+    "wheelbase": {
+      "value": 2718,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-renault-25",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+      "sourceNote": "The article's figure in millimetres, as its infobox gives it. It is the standard-wheelbase car; the Limousine is longer and is not authored."
+    },
+    "kerbWeight": {
+      "value": 1180,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-renault-25",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,180 kg. The published range is 1,180–1,410 kg."
+    }
+  },
+  "trims": [
+    {
+      "id": "ts-2-0-carburettor",
+      "name": "TS (2.0 carburettor)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1992
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 75.75637125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "103 PS, French-market specification, converted at 1 PS = 0.73549875 kW."
+      },
+      "topSpeed": {
+        "value": 182,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for this engine."
+      },
+      "dragCoefficient": {
+        "value": 0.28,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "The article says the TS briefly held the unofficial title of most aerodynamic mass-production car with a drag coefficient of 0.28. It gives 0.28 to 0.33 across the range, so the 0.28 is recorded against the TS only."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "gtx-2-2i",
+      "name": "GTX (2.2i)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1992
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 90.46634625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "The article gives 123 to 126 PS for this engine. The lower figure, 123 PS, is stored, converted at 1 PS = 0.73549875 kW. The 126 PS figure belongs to the run-out post-facelift cars."
+      },
+      "topSpeed": {
+        "value": 205,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for the 123 to 126 PS engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "v6-injection-2-7",
+      "name": "V6 Injection (2.7)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1988
+      },
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 105.91182,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "144 PS, French-market specification, converted at 1 PS = 0.73549875 kW."
+      },
+      "topSpeed": {
+        "value": 201,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "v6-turbo-1985-1990",
+      "name": "V6 Turbo (1985–1990)",
+      "productionYears": {
+        "start": 1985,
+        "end": 1990
+      },
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2458,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-renault-25",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+          "sourceNote": "The article's introduction gives the turbo six-cylinder as 2458 cc, which is the figure recorded here."
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 133.8607725,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "182 PS, French-market specification, converted at 1 PS = 0.73549875 kW."
+      },
+      "topSpeed": {
+        "value": 225,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "v6-turbo-1990-1992",
+      "name": "V6 Turbo (1990–1992)",
+      "productionYears": {
+        "start": 1990,
+        "end": 1992
+      },
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2458,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-renault-25",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+          "sourceNote": "The article's introduction gives the turbo six-cylinder as 2458 cc, which is the figure recorded here."
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 150.77724375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "205 PS, French-market specification, converted at 1 PS = 0.73549875 kW. The article says the power rose from 182 PS with the 1990 engine management change."
+      },
+      "topSpeed": {
+        "value": 233,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "turbo-d-2-1",
+      "name": "Turbo-D (2.1 diesel)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1992
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 64.72389,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "88 PS, French-market specification, converted at 1 PS = 0.73549875 kW."
+      },
+      "topSpeed": {
+        "value": 172,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-renault-25",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Renault_25",
+        "sourceNote": "French-market top speed the article gives for this engine."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/renault-25/hero.webp",
+    "alt": "Dark red Renault 25 five-door liftback, post-facelift, seen from the front three-quarter angle on a suburban street, with the Renault diamond on the bonnet",
+    "width": 1600,
+    "height": 1200,
+    "caption": "A post-facelift Renault 25. The article dates the facelift to June 1988.",
+    "credit": {
+      "author": "Riley from Christchurch, New Zealand",
+      "title": "File:1989 Renault 25 Versailles (34270097935).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1989_Renault_25_Versailles_(34270097935).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-renault-25"
+  ]
+}

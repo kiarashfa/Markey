@@ -1,0 +1,21 @@
+{
+  "id": "mitsubishi-lancer",
+  "name": "Mitsubishi Lancer",
+  "fullName": "Mitsubishi Lancer, 1973–2024",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "mitsubishi",
+  "productionYears": {
+    "start": 1973,
+    "end": 2024
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mitsubishi-lancer",
+    "wikipedia-mitsubishi-lancer-a70"
+  ]
+}

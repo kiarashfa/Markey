@@ -1,0 +1,240 @@
+{
+  "id": "opel-zafira-b-2005",
+  "name": "Opel Zafira (B)",
+  "fullName": "Opel Zafira (B), 2005–2014",
+  "kind": "generation",
+  "parent": "opel-zafira",
+  "brandRef": "opel",
+  "generationCode": "A05",
+  "predecessor": "opel-zafira-a-1999",
+  "successor": "opel-zafira-c-2011",
+  "productionYears": {
+    "start": 2005,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Germany: Bochum",
+    "Poland: Gliwice",
+    "Russia: Kaliningrad"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4468,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "The infobox gives 175.9 in, converted at 1 in = 25.4 mm: 4,468 mm. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "width": {
+      "value": 1801,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "The infobox gives 70.9 in, converted at 1 in = 25.4 mm: 1,801 mm. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "wheelbase": {
+      "value": 2703,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "The infobox gives 106.4 in, converted at 1 in = 25.4 mm: 2,703 mm. Stored rounded to a whole mm, the precision of the published figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-8-vvt-140-ps",
+      "name": "1.8 VVT 140 PS (2005–2011)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1796,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        }
+      },
+      "power": {
+        "value": 102.9698,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 140 PS at 6,300 rpm. Converted at 1 PS = 0.73549875 kW: 102.9698 kW."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 175 Nm at 3,800 rpm."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "opc-2-0-turbo-240-ps",
+      "name": "OPC 2.0 Turbo 240 PS (2005–2010)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 176.5197,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table gives 240 PS at 6,000 rpm for the 2.0 Turbo, and its text calls the same figure 240 hp. The table's metric unit is used, and 240 PS converts at 1 PS = 0.73549875 kW to 176.5197 kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 320 Nm."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "1-9-cdti-150-ps",
+      "name": "1.9 CDTi 150 PS (2005–2010)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1910,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        }
+      },
+      "power": {
+        "value": 110.3248,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 150 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW: 110.3248 kW."
+      },
+      "torque": {
+        "value": 315,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 315 Nm at 2,000–2,500 rpm, the same for the EU3 and EU4 rows."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "1-7-cdti-125-ps",
+      "name": "1.7 CDTi 125 PS (2010–2011)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1686,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        }
+      },
+      "power": {
+        "value": 91.9373,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 125 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW: 91.9373 kW."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 280 Nm at 1,750–3,500 rpm."
+      },
+      "seats": 7,
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-zafira-b-2005/hero.webp",
+    "alt": "Dark grey Opel Zafira B seven-seat MPV seen from the front three-quarter, with a chrome-trimmed grille and roof rails, on a brick-paved street",
+    "width": 1600,
+    "height": 935,
+    "caption": "The second Zafira, shown here after its 2009 facelift. It shared its platform and mechanical parts with the Astra H.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Opel Zafira (B, Facelift) – Frontansicht, 7. September 2013, Münster.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_(B,_Facelift)_%E2%80%93_Frontansicht,_7._September_2013,_M%C3%BCnster.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "licenseNote": "Commons lists this file as CC BY-SA 3.0 Germany, a jurisdiction-specific version of the licence, with the author as M 93."
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-zafira"
+  ]
+}

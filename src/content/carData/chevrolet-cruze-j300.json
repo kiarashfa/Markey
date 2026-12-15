@@ -1,0 +1,220 @@
+{
+  "id": "chevrolet-cruze-j300",
+  "name": "Chevrolet Cruze",
+  "fullName": "Chevrolet Cruze J300, 2008–2016",
+  "kind": "generation",
+  "parent": "chevrolet-cruze",
+  "brandRef": "chevrolet",
+  "generationCode": "J300",
+  "productionYears": {
+    "start": 2008,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "designer": "Dave Lyon; Tony Stolfo and Martin Love (hatchback)",
+  "assembly": [
+    "Australia: Adelaide",
+    "Brazil: São Caetano do Sul",
+    "China: Shenyang",
+    "Colombia: Bogotá",
+    "India: Halol",
+    "Kazakhstan: Ust-Kamenogorsk",
+    "Russia: Saint Petersburg",
+    "South Korea: Gunsan",
+    "Thailand: Rayong",
+    "United States: Lordstown, Ohio",
+    "Vietnam: Hanoi"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4510,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "The hatchback's length, the lowest of the article's three figures. The sedan is 4,597 mm and the station wagon 4,681 mm."
+    },
+    "width": {
+      "value": 1788,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "Lowest of the article's range, 1,788–1,797 mm."
+    },
+    "height": {
+      "value": 1477,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+    },
+    "wheelbase": {
+      "value": 2685,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+    },
+    "kerbWeight": {
+      "value": 1366,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. The published range is 3,011–3,475 lb (1,366–1,576 kg, converted at 0.45359237 kg per lb and rounded to whole kg); the lowest, 1,366 kg, is stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-petrol",
+      "name": "1.6 petrol (naturally aspirated)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-chevrolet-cruze",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 83,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+      },
+      "torque": {
+        "value": 153,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-6-turbo",
+      "name": "1.6 turbo",
+      "productionYears": {
+        "start": 2011,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-chevrolet-cruze",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 135,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+      },
+      "torque": {
+        "value": 235,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-vcdi",
+      "name": "2.0 VCDi diesel",
+      "productionYears": {
+        "start": 2011,
+        "end": 2016
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-chevrolet-cruze",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 120,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+        "sourceNote": "The article's table gives this engine for the Australian and European markets. It gives no figure for the North American market for this engine."
+      },
+      "torque": {
+        "value": 360,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-chevrolet-cruze",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+        "sourceNote": "The article's table gives this figure for the Australian and European markets."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/chevrolet-cruze-j300/hero.webp",
+    "alt": "Silver Chevrolet Cruze J300 sedan, before its facelift, seen from the front three-quarter angle with the bowtie on the grille and steel wheels with covers",
+    "width": 1600,
+    "height": 1133,
+    "caption": "A J300 sedan. The first-generation Cruze was built on the Delta II platform and sold in many markets under local names.",
+    "credit": {
+      "author": "MercurySable99",
+      "title": "File:2011 Chevrolet Cruze LS, front left, 09-28-2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Chevrolet_Cruze_LS,_front_left,_09-28-2024.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-chevrolet-cruze"
+  ]
+}

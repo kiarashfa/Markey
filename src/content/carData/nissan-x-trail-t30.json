@@ -1,0 +1,90 @@
+{
+  "id": "nissan-x-trail-t30",
+  "name": "Nissan X-Trail",
+  "fullName": "Nissan X-Trail T30, 2000–2014",
+  "kind": "generation",
+  "parent": "nissan-x-trail",
+  "brandRef": "nissan",
+  "generationCode": "T30",
+  "productionYears": {
+    "start": 2000,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "suv-compact",
+  "assembly": [
+    "Japan: Kanda, Fukuoka",
+    "Indonesia: Purwakarta",
+    "Malaysia: Kuala Lumpur",
+    "Philippines: Santa Rosa City",
+    "Thailand: Samut Prakan",
+    "Taiwan: Miaoli"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4455,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 4,455 mm. The article gives a range of 4,455–4,509 mm across variants."
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 1,760 mm. The article gives a range of 1,760–1,765 mm across variants."
+    },
+    "height": {
+      "value": 1675,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 1,675 mm. The article gives a range of 1,675–1,679 mm across variants."
+    },
+    "wheelbase": {
+      "value": 2619,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 2,619 mm. The article gives a range of 2,619–2,625 mm across variants."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/nissan-x-trail-t30/hero.webp",
+    "alt": "Pale gold Nissan X-Trail T30, before its 2003 facelift, seen from the front three-quarter angle on a city street beside a black metal fence",
+    "width": 1600,
+    "height": 978,
+    "caption": "The first X-Trail, built on a platform it shared with the Almera and Primera.",
+    "credit": {
+      "author": "EurovisionNim",
+      "title": "File:2001-2003 Nissan X-Trail (T30) ST wagon (2018-08-31) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001-2003_Nissan_X-Trail_(T30)_ST_wagon_(2018-08-31)_01.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-x-trail"
+  ]
+}

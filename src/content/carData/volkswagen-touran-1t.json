@@ -1,0 +1,258 @@
+{
+  "id": "volkswagen-touran-1t",
+  "name": "Volkswagen Touran",
+  "fullName": "Volkswagen Touran, 2002–2016",
+  "kind": "generation",
+  "parent": "volkswagen-touran",
+  "brandRef": "volkswagen",
+  "generationCode": "1T",
+  "productionYears": {
+    "start": 2002,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Erwin Leo Himmel",
+  "assembly": [
+    "Wolfsburg, Germany",
+    "Anting, China",
+    "Jakarta, Indonesia"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2680,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "length": {
+      "value": 4389,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox gives 4,389 mm for 2003 to 2006. The article gives no length for the later years, so the first-years figure is the generation default."
+    },
+    "width": {
+      "value": 1791,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox gives 1,791 mm for 2003 to 2006 and 2006 to 2010, and 1,793 mm for 2010 to 2015. The first-years figure is stored."
+    },
+    "height": {
+      "value": 1651,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox gives 1,651 mm for 2003 to 2006, 1,641 mm for 2006 to 2010 and 1,674 mm for 2010 to 2015. The first-years figure is stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "touran-1t-1-2-tsi",
+      "name": "1.2 TSI (77 kW)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "CBZB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "twincharged",
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 77,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "77 kW at 5,000 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "175 Nm at 1,550–4,100 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-1t-1-4-tsi",
+      "name": "1.4 TSI (125 kW)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "BLG/CAVB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "125 kW at 6,000 rpm, as the article's engine table gives it in kW. The article's text says a 125 kW engine was replaced by a 130 kW one in 2012, which is not attached to this trim because the text does not name the engine."
+      },
+      "torque": {
+        "value": 240,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "240 Nm at 1,500–4,500 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-1t-2-0-tdi-103",
+      "name": "2.0 TDI (103 kW)",
+      "productionYears": {
+        "start": 2004,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "BKD",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 103,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "103 kW at 4,000 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "320 Nm at 1,750–2,500 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-1t-2-0-tdi-130",
+      "name": "2.0 TDI (130 kW)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "CFJB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 130,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "130 kW at 4,200 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 380,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "380 Nm at 1,750–2,500 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-touran-1t/hero.webp",
+    "alt": "Silver first-generation Volkswagen Touran MPV seen from the front three-quarter in front of a corrugated metal wall, with a blank front number plate and a roof rail",
+    "width": 1600,
+    "height": 1069,
+    "caption": "A Touran 1T after its 2010 facelift, the generation that the article calls the first.",
+    "credit": {
+      "author": "Thomas doerfer",
+      "title": "File:VW Touran Facelift II 1.4 TSI Comfortline Silverleaf.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_Touran_Facelift_II_1.4_TSI_Comfortline_Silverleaf.JPG",
+      "licenseType": "cc-by",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-touran"
+  ]
+}

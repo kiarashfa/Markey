@@ -1,0 +1,213 @@
+{
+  "id": "lamborghini-veneno-2013",
+  "name": "Lamborghini Veneno",
+  "fullName": "Lamborghini Veneno (2013–2014)",
+  "kind": "generation",
+  "parent": "lamborghini-veneno",
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 2013,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "coupe",
+    "roadster"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Filippo Perini; Michele Tinazzo",
+  "assembly": [
+    "Italy: Sant'Agata Bolognese"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 5020,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-veneno",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "sourceNote": "Infobox figure, one value for the car."
+    },
+    "width": {
+      "value": 2075,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-veneno",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "sourceNote": "Infobox figure, one value for the car."
+    },
+    "height": {
+      "value": 1165,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-veneno",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "sourceNote": "Infobox figure, one value for the car."
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-veneno",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "sourceNote": "Infobox figure, one value for the car."
+    },
+    "kerbWeight": {
+      "value": null,
+      "unit": "kg",
+      "status": "placeholder",
+      "sourceNote": "The article gives dry weights only: 1,450 kg for the coupé and 1,490 kg for the roadster. Dry weight is not kerb weight, so no kerb weight is stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "coupe-2013",
+      "name": "Veneno Coupé (2013–2014)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2014
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "7-speed ISR automated manual",
+      "engine": {
+        "code": "L539",
+        "configuration": "V12",
+        "cylinders": 12
+      },
+      "power": {
+        "value": 551.6241,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article's specifications text and infobox give 750 PS at 8,400 rpm. Converted at 1 PS = 0.73549875 kW: 551.6241 kW. The same engine is recorded for the roadster."
+      },
+      "torque": {
+        "value": 690,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article's specifications text: 690 Nm at 5,500 rpm, for the engine shared by both bodies."
+      },
+      "topSpeed": {
+        "value": 356,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article gives 221 mph for the Veneno without naming a body. Converted at 1 mi = 1.609344 km: 356 km/h. The same figure is recorded for the roadster because the two share the engine and the article gives one figure. Stored rounded to a whole km/h, the precision of the published figure."
+      },
+      "zeroToHundredKph": {
+        "value": null,
+        "unit": "s",
+        "status": "placeholder",
+        "sourceNote": "The article gives 0–60 mph in 2.8 seconds. That is a different measure from 0–100 km/h, so it is not converted, and no 0–100 km/h time is published in the article."
+      },
+      "mass": {
+        "value": null,
+        "unit": "kg",
+        "status": "placeholder",
+        "sourceNote": "The article gives a dry weight of 1,450 kg for the coupé. Dry weight is not kerb weight, so it is not stored as mass."
+      },
+      "prices": []
+    },
+    {
+      "id": "roadster-2013",
+      "name": "Veneno Roadster (2013–2014)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2014
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "7-speed ISR automated manual",
+      "engine": {
+        "code": "L539",
+        "configuration": "V12",
+        "cylinders": 12
+      },
+      "power": {
+        "value": 551.6241,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article's specifications text and infobox give 750 PS at 8,400 rpm for the Veneno. Converted at 1 PS = 0.73549875 kW: 551.6241 kW. The article does not give a separate roadster power figure."
+      },
+      "torque": {
+        "value": 690,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article's specifications text: 690 Nm at 5,500 rpm, for the engine shared by both bodies."
+      },
+      "topSpeed": {
+        "value": 356,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-veneno",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+        "sourceNote": "The article gives 221 mph for the Veneno without naming a body. Converted at 1 mi = 1.609344 km: 356 km/h. The same figure is recorded for the coupé because the two share the engine and the article gives one figure. Stored rounded to a whole km/h, the precision of the published figure."
+      },
+      "zeroToHundredKph": {
+        "value": null,
+        "unit": "s",
+        "status": "placeholder",
+        "sourceNote": "The article gives 0–60 mph in 2.8 seconds. That is a different measure from 0–100 km/h, so it is not converted, and no 0–100 km/h time is published in the article."
+      },
+      "mass": {
+        "value": null,
+        "unit": "kg",
+        "status": "placeholder",
+        "sourceNote": "The article gives a dry weight of 1,490 kg for the roadster. Dry weight is not kerb weight, so it is not stored as mass."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-veneno-2013/hero.webp",
+    "alt": "Silver Lamborghini Veneno coupé seen from the front three-quarter on a motor show stand, with its angular nose and red-trimmed front splitter",
+    "width": 1600,
+    "height": 1060,
+    "caption": "The Veneno coupé at the 2013 Geneva show, where the car was introduced to celebrate Lamborghini's 50th anniversary.",
+    "credit": {
+      "author": "Clément Bucco-Lechat",
+      "title": "File:Geneva MotorShow 2013 - Lamborghini Veneno 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Lamborghini_Veneno_1.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/lamborghini-veneno-2013/gallery-1.webp",
+      "alt": "Red Lamborghini Veneno Roadster in a dark exhibition hall, with a red Ferrari and a grey car behind it and a yellow barrier in front",
+      "width": 1200,
+      "height": 900,
+      "caption": "The roadster, shown at an exhibition in Brussels. The article says nine roadsters were produced, and that they could be customised to the buyer's wishes.",
+      "credit": {
+        "author": "Klaus Nahr",
+        "title": "File:Autoworld Brüssel 150 - Italian Car Passion - Lamborghini Veneno Roadster.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autoworld_Br%C3%BCssel_150_-_Italian_Car_Passion_-_Lamborghini_Veneno_Roadster.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-veneno"
+  ]
+}

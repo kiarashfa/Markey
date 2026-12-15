@@ -96,12 +96,12 @@
         "sourceNote": "Lowest of the published 1,743-1,768 kg range across coupé specifications."
       },
       "topSpeed": {
-        "value": 333.13,
+        "value": 333,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-mercedes-benz-slr-mclaren",
         "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLR_McLaren",
-        "sourceNote": "Published as 207 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 207 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 2,
       "prices": [],

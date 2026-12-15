@@ -1,0 +1,253 @@
+{
+  "id": "citroen-c5-2008",
+  "name": "Citroën C5 (II)",
+  "fullName": "Citroën C5 (II), 2008–2019",
+  "kind": "generation",
+  "parent": "citroen-c5",
+  "brandRef": "citroen",
+  "generationCode": "RD/TD",
+  "predecessor": "citroen-c5-2001",
+  "productionYears": {
+    "start": 2008,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Domagoj Đukec",
+  "assembly": [
+    "France: Rennes (PSA Rennes Plant)",
+    "China: Wuhan (Dongfeng-PSA)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4779,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "Saloon figure from the second-generation infobox. The estate is 4,830 mm long."
+    },
+    "width": {
+      "value": 1860,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "Second-generation infobox figure, the same for both body styles."
+    },
+    "height": {
+      "value": 1455,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "Saloon figure from the second-generation infobox. The estate is 1,495 mm high."
+    },
+    "wheelbase": {
+      "value": 2815,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "Second-generation infobox figure, the same for both body styles."
+    },
+    "kerbWeight": {
+      "value": 1510,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "The infobox gives a range of 1,510–1,766 kg across the body and engine combinations. The lowest figure is stored. The article does not attach the range to a model, so the top of the range is not stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-thp-156-ps",
+      "name": "1.6 THP 156 PS",
+      "productionYears": {
+        "start": 2009,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EP6DT",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 114.7384,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 156 PS. Converted at 1 PS = 0.73549875 kW: 114.7384 kW."
+      },
+      "topSpeed": {
+        "value": 210,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table, 2009.04 to 2015.06 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "2-0-hdi-163-ps",
+      "name": "2.0 HDi 163 PS",
+      "productionYears": {
+        "start": 2009,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DW10C",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 119.8864,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 163 PS. Converted at 1 PS = 0.73549875 kW: 119.8864 kW."
+      },
+      "topSpeed": {
+        "value": 210,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table, 2009.09 to 2015.06 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "2-2-hdi-204-ps",
+      "name": "2.2 HDi 204 PS",
+      "productionYears": {
+        "start": 2010,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DW12 TED4",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2179,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 150.0417,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 204 PS. Converted at 1 PS = 0.73549875 kW: 150.0417 kW."
+      },
+      "topSpeed": {
+        "value": 230,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table, 2010.07 to 2015.06 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "3-0-hdi-v6-240-ps",
+      "name": "3.0 HDi V6 240 PS",
+      "productionYears": {
+        "start": 2009,
+        "end": 2012
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DT20C",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 176.5197,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 240 PS. Converted at 1 PS = 0.73549875 kW: 176.5197 kW."
+      },
+      "topSpeed": {
+        "value": 243,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table, 2009.09 to 2012.05 row."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c5-2008/hero.webp",
+    "alt": "Silver Citroën C5 saloon seen from the front three-quarter, with its chevron badge, chrome headlamps and a Dutch-registered plate with the registration blanked out",
+    "width": 1600,
+    "height": 818,
+    "caption": "The second generation dropped the liftback for a three-box saloon. The article calls its shape aerodynamic.",
+    "credit": {
+      "author": "Maarten",
+      "title": "File:Citroën C5 2008 Front (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C5_2008_Front_(cropped).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-c5"
+  ]
+}

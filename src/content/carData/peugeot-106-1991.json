@@ -1,0 +1,251 @@
+{
+  "id": "peugeot-106-1991",
+  "name": "Peugeot 106",
+  "fullName": "Peugeot 106 (1991–2003)",
+  "kind": "generation",
+  "parent": "peugeot-106",
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 1991,
+    "end": 2003
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "economy",
+  "designer": "Laurent Rossi under Philippe Couvreur (exterior); Paul Bracq (interior)",
+  "assembly": [
+    "France: Mulhouse",
+    "France: Aulnay-sous-Bois",
+    "Tunisia: La Marsa (STAFIM)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3564,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-106",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+      "sourceNote": "Phase I figure from the infobox (1991–1999). The Phase II car is 3,678 mm long, 1,594 mm wide and 1,380 mm high, with a 2,387 mm wheelbase, so the Phase I figures are stored here as the generation's default."
+    },
+    "width": {
+      "value": 1590,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-106",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+      "sourceNote": "Phase I figure from the infobox. The GTI's width is given separately as 1,610 mm."
+    },
+    "height": {
+      "value": 1369,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-106",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+      "sourceNote": "Phase I figure from the infobox. The GTI's height is given separately as 1,357 mm."
+    },
+    "wheelbase": {
+      "value": 2385,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-106",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+      "sourceNote": "Phase I figure from the infobox."
+    },
+    "kerbWeight": {
+      "value": 790,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-peugeot-106",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+      "sourceNote": "The infobox gives a range of 790–950 kg across the trim levels and marks it as a range. The lowest figure is stored at generation level, and the article does not say which trim it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "xsi-1-4-1991",
+      "name": "XSi 1.4 (1991–1992)",
+      "productionYears": {
+        "start": 1991,
+        "end": 1992
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "TU3FJ2",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1360,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-106",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+          "sourceNote": "The infobox lists the TU3 engine family at 1360 cc. The engine table gives the XSi's engine as the 1.4 TU3FJ2."
+        }
+      },
+      "power": {
+        "value": 73.5499,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "The engine table's pre-catalyst XSi 1.4 row gives 100 PS at 6,600 rpm. Converted at 1 PS = 0.73549875 kW: 73.5499 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "rallye-1-3-phase-1",
+      "name": "Rallye 1.3 (Phase I, 1993–1996)",
+      "productionYears": {
+        "start": 1993,
+        "end": 1996
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "TU2J2L/Z",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1294,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-106",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+          "sourceNote": "The infobox lists the TU2 engine at 1294 cc."
+        }
+      },
+      "power": {
+        "value": 72.0789,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "Conflict inside one article. The engine table gives 98 PS for the Phase 1 Rallye's 1.3 (TU2J2L/Z), which converts to 72.0789 kW at 1 PS = 0.73549875 kW. The High performance section gives 100 PS for the S1 Rallye's TU2J2 engine, which would be 73.5499 kW. The stored figure is the table's, and the two differ by about 2%."
+      },
+      "prices": []
+    },
+    {
+      "id": "gti-1-6-118-ps",
+      "name": "GTI 1.6 (1999–2003)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "TU5J4",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1587,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-106",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+          "sourceNote": "The infobox lists the TU5 engine at 1587 cc."
+        }
+      },
+      "power": {
+        "value": 86.7889,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "The engine table gives 118 PS for the TU5J4 in the GTi. Converted at 1 PS = 0.73549875 kW: 86.7889 kW. The article's text dates the GTI's arrival to the July 1999 update, so the trim starts then, although the engine table's row begins in 1996."
+      },
+      "prices": []
+    },
+    {
+      "id": "1-5-diesel-58-ps",
+      "name": "1.5 diesel 58 PS (1994–2003)",
+      "productionYears": {
+        "start": 1994,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "TUD5Y",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1527,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-106",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+          "sourceNote": "The infobox lists the TUD5 diesel at 1527 cc."
+        }
+      },
+      "power": {
+        "value": 42.6589,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "The engine table gives 58 PS at 5,000 rpm for the TUD5Y (VJZ). Converted at 1 PS = 0.73549875 kW: 42.6589 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "106-electrique",
+      "name": "106 Electrique (1995–2003)",
+      "productionYears": {
+        "start": 1995,
+        "end": 2003
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 11,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "The nominal output of the separately excited DC motor, which the article says is built by Leroy Somer and was rated at 20 kW only for short periods. The 20 kW peak is not stored as the power figure."
+      },
+      "topSpeed": {
+        "value": 90,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-106",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_106",
+        "sourceNote": "The article's electric version section: 56 mph (90 km/h)."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-106-1991/hero.webp",
+    "alt": "Teal Peugeot 106 three-door hatchback seen from the front three-quarter, with white wheel trims, parked on a block-paved drive beside a hedge",
+    "width": 1062,
+    "height": 652,
+    "caption": "The 106 was Peugeot's entry-level car, built on the 205's platform. This is a Phase I car, the first version, from 1991 to 1999.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "File:1994 Peugeot 106 1.1 Accent front (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Peugeot_106_1.1_Accent_front_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-106"
+  ]
+}

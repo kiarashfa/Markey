@@ -1,0 +1,175 @@
+{
+  "id": "ferrari-ff-2011",
+  "name": "Ferrari FF",
+  "fullName": "Ferrari FF, 2011–2016",
+  "kind": "generation",
+  "parent": "ferrari-ff",
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 2011,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "shooting-brake"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "designer": "Lowie Vermeersch at Pininfarina and Flavio Manzoni at Ferrari Styling Centre",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2990,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-ff",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF"
+    },
+    "length": {
+      "value": 4907,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-ff",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF"
+    },
+    "width": {
+      "value": 1953,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-ff",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF"
+    },
+    "height": {
+      "value": 1379,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-ff",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF"
+    }
+  },
+  "trims": [
+    {
+      "id": "ferrari-ff-v12",
+      "name": "FF (6.3 L V12)",
+      "productionYears": {
+        "start": 2011,
+        "end": 2016
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "seven-speed dual-clutch",
+      "gears": 7,
+      "engine": {
+        "code": "F140 EB",
+        "configuration": "V12",
+        "cylinders": 12,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 6262,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-ff",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+          "sourceNote": "Stated as 6,262 cc in the infobox and the engine section."
+        }
+      },
+      "power": {
+        "value": 485.4,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "660 PS at 8,000 rpm, converted at 1 PS = 0.73549875 kW: 485.43 kW, stored as 485.4 kW."
+      },
+      "torque": {
+        "value": 683,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "683 Nm, the article's own figure in newton-metres, not converted. The article gives no rpm for it."
+      },
+      "mass": {
+        "value": 1880,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "The infobox's unqualified weight of 1,880 kg. The infobox does not say whether it is kerb or dry weight, so it is read here as kerb weight."
+      },
+      "topSpeed": {
+        "value": 335,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "335 km/h, the article's own figure, published in km/h."
+      },
+      "zeroToHundredKph": {
+        "value": 3.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "0–100 km/h in 3.7 seconds, the article's own figure in km/h."
+      },
+      "weightDistributionFront": {
+        "value": 0.47,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "47 per cent at the front and 53 per cent at the rear, as the article gives it."
+      },
+      "bootVolume": {
+        "value": 450,
+        "unit": "L",
+        "status": "verified",
+        "source": "wikipedia-ferrari-ff",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_FF",
+        "sourceNote": "450 L with the rear seats up, which the article says expands to 800 L with them folded. The article names no measurement basis (EPA, VDA or other), so this is not comparable with the boot figures of other entries."
+      },
+      "seats": 4,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-ff-2011/hero.webp",
+    "alt": "Dark blue Ferrari FF seen from the front three-quarter on cobbles, with its grille, yellow brake calipers and tan interior visible through the glass",
+    "width": 1600,
+    "height": 909,
+    "caption": "A 2013 FF in Blu TdF. The shooting-brake body is the car's distinguishing shape.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2013 Ferrari FF, Blu TdF, front left.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Ferrari_FF,_Blu_TdF,_front_left.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/ferrari-ff-2011/gallery-1.webp",
+      "alt": "Dark blue Ferrari FF seen from the rear three-quarter on cobbles, with round tail lamps and twin exhaust tips",
+      "width": 1200,
+      "height": 659,
+      "caption": "The rear of the same car, with the tailgate that gives the FF its practical shape.",
+      "credit": {
+        "author": "Mr.choppers",
+        "title": "File:2013 Ferrari FF, Blu TdF, rear left.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Ferrari_FF,_Blu_TdF,_rear_left.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-ff"]
+}

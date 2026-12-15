@@ -1,0 +1,16 @@
+{
+  "id": "opel-adam",
+  "name": "Opel Adam",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 2012,
+    "end": 2019
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-adam"
+  ]
+}

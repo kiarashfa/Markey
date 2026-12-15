@@ -35,12 +35,12 @@
   "spotlight": true,
   "dimensions": {
     "length": {
-      "value": 3403.6,
+      "value": 3404,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-ford-model-t",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_T",
-      "sourceNote": "134 in, converted at 25.4 mm/in per the infobox's own {{convert}} template. No qualifier is given, unlike width and height below."
+      "sourceNote": "134 in, converted at 25.4 mm/in per the infobox's own {{convert}} template. No qualifier is given, unlike width and height below. Stored rounded to a whole mm, the precision of the published figure."
     },
     "wheelbase": {
       "value": 2540,
@@ -51,12 +51,12 @@
       "sourceNote": "100 in, converted at 25.4 mm/in. Constant across the whole 1908–1927 run and every body style."
     },
     "kerbWeight": {
-      "value": 544.3,
+      "value": 544,
       "unit": "kg",
       "status": "verified",
       "source": "wikipedia-ford-model-t",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_T",
-      "sourceNote": "The infobox publishes a single range for the whole car, 1,200–1,650 lb, converted at 0.45359237 kg/lb to 544.3–748.4 kg. It is not attributed to a specific body style or year, so the lighter bound is recorded here per the project convention for a published range (record the lower bound, state the full range here); this is the published floor, not a measurement of any one trim."
+      "sourceNote": "The infobox publishes a single range for the whole car, 1,200–1,650 lb, converted at 0.45359237 kg/lb to 544–748 kg. It is not attributed to a specific body style or year, so the lighter bound is recorded here per the project convention for a published range (record the lower bound, state the full range here); this is the published floor, not a measurement of any one trim. Stored rounded to a whole kg, the precision of the published figure."
     }
   },
   "trims": [
@@ -93,12 +93,12 @@
         "sourceNote": "20 hp (mechanical horsepower), converted at 1 hp = 0.745699872 kW. The same figure is given for the whole production run; no per-year or per-body-style output is published."
       },
       "topSpeed": {
-        "value": 67.6,
+        "value": 68,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-ford-model-t",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_T",
-        "sourceNote": "42 mph, converted at 1.609344 km/mph. No 0-100 km/h figure is recorded because the car's stated top speed never reaches 100 km/h: omission, not a gap."
+        "sourceNote": "42 mph, converted at 1.609344 km/mph. No 0-100 km/h figure is recorded because the car's stated top speed never reaches 100 km/h: omission, not a gap. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "fuelEconomy": {
         "value": 11.2,
@@ -109,12 +109,12 @@
         "sourceNote": "Ford's published range was 13-21 mpg (US), quoted for the engine rather than for a body style. Recorded as the low end in the unit stored (21 mpg = 11.20 L/100 km, converted at 235.215 L-mi/100km-gal) with the full range stated here. The other end of the range is 18.09 L/100 km."
       },
       "mass": {
-        "value": 544.3,
+        "value": 544,
         "unit": "kg",
         "status": "estimated",
         "source": "wikipedia-ford-model-t",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_T",
-        "sourceNote": "The infobox's model-wide 1,200–1,650 lb range, lower bound, converted at 0.45359237 kg/lb. Not attributed to this body style specifically: the two-seat Runabout was almost certainly toward the light end, but the source does not say so."
+        "sourceNote": "The infobox's model-wide 1,200–1,650 lb range, lower bound, converted at 0.45359237 kg/lb. Not attributed to this body style specifically: the two-seat Runabout was almost certainly toward the light end, but the source does not say so. Stored rounded to a whole kg, the precision of the published figure."
       },
       "dimensions": {
         "width": {
@@ -207,12 +207,12 @@
         "sourceNote": "20 hp (mechanical horsepower), converted at 1 hp = 0.745699872 kW. The same figure is given for the whole production run."
       },
       "topSpeed": {
-        "value": 67.6,
+        "value": 68,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-ford-model-t",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_T",
-        "sourceNote": "42 mph, converted at 1.609344 km/mph. No 0-100 km/h figure is recorded because the car's top speed never reaches 100 km/h."
+        "sourceNote": "42 mph, converted at 1.609344 km/mph. No 0-100 km/h figure is recorded because the car's top speed never reaches 100 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "fuelEconomy": {
         "value": 11.2,

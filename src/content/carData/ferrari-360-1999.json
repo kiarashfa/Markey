@@ -107,20 +107,20 @@
         "sourceNote": "The manufacturer's figure, given in the article as an improvement from 4.7 to 4.5 seconds. An independent 1999 test in the article gives 4.98 seconds, which is not stored."
       },
       "topSpeed": {
-        "value": 294.5,
+        "value": 295,
         "unit": "km/h",
         "status": "conflicting-sources",
         "source": "wikipedia-ferrari-360",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
-        "sourceNote": "The article gives two figures. The manufacturer claim of 183 mph is stored, converted at 1 mile = 1.609344 km, giving 294.5 km/h. A road test gives 175 mph, limited by the redline, which is 281.6 km/h. The difference is 4.6%."
+        "sourceNote": "The article gives two figures. The manufacturer claim of 183 mph is stored, converted at 1 mile = 1.609344 km, giving 295 km/h. A road test gives 175 mph, limited by the redline, which is 281.6 km/h. The difference is 4.6%. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "mass": {
-        "value": 1492.77,
+        "value": 1493,
         "unit": "kg",
         "status": "conflicting-sources",
         "source": "wikipedia-ferrari-360",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
-        "sourceNote": "The infobox gives 3,291 lb for the Modena, converted at 1 lb = 0.45359237 kg, giving 1,492.77 kg. The specification list gives a curb weight of 1,553 kg for the Modena and Spider together, a difference of 4.0%."
+        "sourceNote": "The infobox gives 3,291 lb for the Modena, converted at 1 lb = 0.45359237 kg, giving 1,493 kg. The specification list gives a curb weight of 1,553 kg for the Modena and Spider together, a difference of 4.0%. Stored rounded to a whole kg, the precision of the published figure."
       },
       "frontalArea": {
         "value": 1.99,
@@ -181,12 +181,12 @@
         "sourceNote": "The article gives 290 km/h for the Spider, reduced from the Modena because of its higher drag."
       },
       "mass": {
-        "value": 1553.1,
+        "value": 1553,
         "unit": "kg",
         "status": "verified",
         "source": "wikipedia-ferrari-360",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
-        "sourceNote": "The infobox gives 3,424 lb for the Spider, converted at 1 lb = 0.45359237 kg, giving 1,553.1 kg. The specification list gives the same 1,553 kg as curb weight."
+        "sourceNote": "The infobox gives 3,424 lb for the Spider, converted at 1 lb = 0.45359237 kg, giving 1,553 kg. The specification list gives the same 1,553 kg as curb weight. Stored rounded to a whole kg, the precision of the published figure."
       },
       "frontalArea": {
         "value": 1.99,
@@ -228,20 +228,20 @@
         "sourceNote": "Published as 425 PS at 8,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 312.5846 kW, stored as 312.58 kW."
       },
       "torque": {
-        "value": 372.65,
+        "value": 373,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-ferrari-360",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
-        "sourceNote": "Published as 38 kgf·m at 4,750 rpm. Converted at 1 kgf·m = 9.80665 Nm, giving 372.65 Nm."
+        "sourceNote": "Published as 38 kgf·m at 4,750 rpm. Converted at 1 kgf·m = 9.80665 Nm, giving 373 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "mass": {
-        "value": 1429.72,
+        "value": 1430,
         "unit": "kg",
         "status": "verified",
         "source": "wikipedia-ferrari-360",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_360",
-        "sourceNote": "The infobox gives 3,152 lb, converted at 1 lb = 0.45359237 kg, giving 1,429.72 kg. The specification list gives a curb weight of 1,430 kg, which agrees."
+        "sourceNote": "The infobox gives 3,152 lb, converted at 1 lb = 0.45359237 kg, giving 1,430 kg. The specification list gives a curb weight of 1,430 kg, which agrees. Stored rounded to a whole kg, the precision of the published figure."
       },
       "frontalArea": {
         "value": 1.99,

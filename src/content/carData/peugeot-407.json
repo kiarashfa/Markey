@@ -1,0 +1,20 @@
+{
+  "id": "peugeot-407",
+  "name": "Peugeot 407",
+  "fullName": "Peugeot 407, 2004–2011",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 2004,
+    "end": 2011
+  },
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-407"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hyundai-elantra",
+  "name": "Hyundai Elantra",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "hyundai",
+  "productionYears": {
+    "start": 1990,
+    "end": null
+  },
+  "fullName": "Hyundai Elantra, 1990–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-elantra"
+  ]
+}

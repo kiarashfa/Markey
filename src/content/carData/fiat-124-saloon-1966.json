@@ -1,0 +1,260 @@
+{
+  "id": "fiat-124-saloon-1966",
+  "name": "Fiat 124 saloon",
+  "fullName": "Fiat 124 saloon (1966–1974)",
+  "kind": "generation",
+  "parent": "fiat-124",
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1966,
+    "end": 1974
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Italy: Comprensorio di Mirafiori, Turin",
+    "Bulgaria: Lovech (Pirin-Fiat)",
+    "Malaysia: Johor Bahru (KPKK)",
+    "Morocco: Casablanca (Somaca)",
+    "South Korea: Hwaseong (Kia Motors)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4030,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+      "sourceNote": "The infobox gives 4,030–4,053 mm for the saloon and 4,045 mm for the estate. The lowest saloon figure is stored."
+    },
+    "width": {
+      "value": 1625,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+      "sourceNote": "Infobox figure, the same for both body styles."
+    },
+    "height": {
+      "value": 1420,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+      "sourceNote": "Saloon figure from the infobox. The estate is 1,440 mm high."
+    },
+    "wheelbase": {
+      "value": 2420,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+      "sourceNote": "Infobox figure, the same for both body styles."
+    },
+    "kerbWeight": {
+      "value": 855,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-124",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+      "sourceNote": "The infobox gives a range of 855–950 kg and marks it as a range. The lowest figure is stored, and the article does not say which trim it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "1200-1966-1971",
+      "name": "1200 (1966–1971)",
+      "productionYears": {
+        "start": 1966,
+        "end": 1971
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124"
+        }
+      },
+      "power": {
+        "value": 44.1299,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "Derived, not stated: the article's 1972 section says the standard 1.2 gained 5 horsepower to 65 PS, which puts the earlier car at 60 PS. 60 PS converts at 1 PS = 0.73549875 kW to 44.1299 kW. The engine list's range, 60–65 PS, is the article's own; the 1972 change is the only dated step in it."
+      },
+      "prices": []
+    },
+    {
+      "id": "1200-1972-1974",
+      "name": "1200 (1972–1974)",
+      "productionYears": {
+        "start": 1972,
+        "end": 1974
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124"
+        }
+      },
+      "power": {
+        "value": 47.8074,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's 3rd Series section: 65 PS DIN-rated for the standard 1.2 from 1972. Converted at 1 PS = 0.73549875 kW: 47.8074 kW."
+      },
+      "topSpeed": {
+        "value": 150,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's 3rd Series section: the saloon's top speed is 150 km/h with the 65 PS engine."
+      },
+      "prices": []
+    },
+    {
+      "id": "124-special-1400-1968",
+      "name": "124 Special 1400 (1968–1974)",
+      "productionYears": {
+        "start": 1968,
+        "end": 1974
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1438,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124"
+        }
+      },
+      "power": {
+        "value": 51.4849,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's 124 Special section: 70 PS DIN-rated at 5,400 rpm. The engines list gives 70–75 PS for the 1400 across 1968 to 1974; the 70 PS figure is the one the article attaches to the Special. Converted at 1 PS = 0.73549875 kW: 51.4849 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "124-special-t-1400-1970",
+      "name": "124 Special T 1400 (1970–1972)",
+      "productionYears": {
+        "start": 1970,
+        "end": 1972
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "124 AC.300",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1438,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124"
+        }
+      },
+      "power": {
+        "value": 58.8399,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's Special T section: 80 PS DIN-rated at 5,800 rpm. Converted at 1 PS = 0.73549875 kW: 58.8399 kW."
+      },
+      "torque": {
+        "value": 112,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's Special T section gives 11.45 kgm DIN-rated at 4,000 rpm. Converted at 1 kgm = 9.80665 Nm: 112 Nm. Stored rounded to a whole N·m, the precision of the published figure."
+      },
+      "prices": []
+    },
+    {
+      "id": "124-special-t-1600-1973",
+      "name": "124 Special T 1600 (1973–1974)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1974
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1592,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124"
+        }
+      },
+      "power": {
+        "value": 69.8724,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124",
+        "sourceNote": "The article's engines list: 1600 Special T, twin cam, 95 PS for 1973 to 1974. Converted at 1 PS = 0.73549875 kW: 69.8724 kW."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-124-saloon-1966/hero.webp",
+    "alt": "Blue Fiat 124 saloon seen from the front three-quarter, with its chrome bumper, mesh grille and steel wheels with hubcaps, parked on tarmac",
+    "width": 1600,
+    "height": 999,
+    "caption": "The 124 saloon was a clean-sheet design launched in 1966, and the article lists five assembly countries for it, from Italy to South Korea.",
+    "credit": {
+      "author": "User:Luc106",
+      "title": "File:Fiat124Luc106.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat124Luc106.jpg",
+      "licenseType": "public-domain",
+      "licenseNote": "Public domain as recorded on Commons."
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-124"
+  ]
+}

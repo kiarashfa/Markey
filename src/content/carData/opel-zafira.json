@@ -1,0 +1,16 @@
+{
+  "id": "opel-zafira",
+  "name": "Opel Zafira",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1999,
+    "end": 2019
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-zafira"
+  ]
+}

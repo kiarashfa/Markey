@@ -1,0 +1,227 @@
+{
+  "id": "lamborghini-reventon-2007",
+  "name": "Lamborghini Reventón",
+  "fullName": "Lamborghini Reventón, 2007–2009",
+  "kind": "generation",
+  "parent": "lamborghini-reventon",
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 2007,
+    "end": 2009
+  },
+  "bodyStyles": [
+    "coupe",
+    "roadster"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "designer": "Filippo Perini",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2665,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-reventon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón"
+    },
+    "length": {
+      "value": 4700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-reventon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón"
+    },
+    "width": {
+      "value": 2058,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-reventon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón"
+    },
+    "height": {
+      "value": 1135,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lamborghini-reventon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón"
+    }
+  },
+  "trims": [
+    {
+      "id": "lamborghini-reventon-coupe",
+      "name": "Coupé (2007–2009)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2009
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "six-speed e-gear automated manual",
+      "gears": 6,
+      "engine": {
+        "configuration": "V12",
+        "cylinders": 12,
+        "displacement": {
+          "value": 6496,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-lamborghini-reventon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+          "sourceNote": "6,496 cc, the displacement the article gives for the Murciélago LP 640 V12 that the coupé shares."
+        }
+      },
+      "power": {
+        "value": 478.1,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "650 PS at 8,000 rpm, converted at 1 PS = 0.73549875 kW: 478.07 kW, stored as 478.1 kW."
+      },
+      "torque": {
+        "value": 660,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "660 Nm at 6,000 rpm, the article's own figure in newton-metres, not converted."
+      },
+      "mass": {
+        "value": 1665,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "The infobox's weight for the coupé. The infobox does not say whether it is kerb or dry weight, so it is read here as the car's weight."
+      },
+      "zeroToHundredKph": {
+        "value": 3.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "0–100 km/h in 3.4 seconds, the article's own figure in km/h."
+      },
+      "topSpeed": {
+        "value": 340,
+        "unit": "km/h",
+        "status": "estimated",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "The article says 'over 340 km/h' in km/h, so the bound it states is stored. It is not a measured top speed."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lamborghini-reventon-roadster",
+      "name": "Roadster (2009)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2009
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "six-speed e-gear automated manual",
+      "gears": 6,
+      "engine": {
+        "configuration": "V12",
+        "cylinders": 12,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 492.8,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "670 PS at 8,000 rpm, the article's roadster figure, converted at 1 PS = 0.73549875 kW: 492.79 kW, stored as 492.8 kW. The article gives the roadster's engine as the one from the Murciélago LP 670-4 Super Veloce, and this figure is the roadster's own."
+      },
+      "torque": {
+        "value": 660,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "The article says the roadster has the same torque as the coupé, which it gives as 660 Nm."
+      },
+      "mass": {
+        "value": 1690,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "The infobox's weight for the roadster. The infobox does not say whether it is kerb or dry weight, so it is read here as the car's weight."
+      },
+      "zeroToHundredKph": {
+        "value": 3.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "The article says the 0–100 km/h time 'reportedly remains the same' as the coupé's, at 3.4 seconds, citing the manufacturer's roadster page."
+      },
+      "topSpeed": {
+        "value": 330,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-lamborghini-reventon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+        "sourceNote": "205 mph, the article's figure for the roadster, converted at 1 mph = 1.609344 km/h: 329.92 km/h, stored as 330 km/h."
+      },
+      "prices": [
+        {
+          "amount": 1100000,
+          "currency": "EUR",
+          "market": "EU",
+          "year": 2009,
+          "status": "verified",
+          "source": "wikipedia-lamborghini-reventon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Reventón",
+          "sourceNote": "The manufacturer's planned MSRP of €1,100,000 when the roadster was announced. The article says the actual price rose to around US$2,100,000 because of demand; that is a transaction figure in a different currency and is not recorded here."
+        }
+      ],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-reventon-2007/hero.webp",
+    "alt": "Matt grey Lamborghini Reventón coupé seen from the front three-quarter at a motor show, with a crowd of onlookers behind the glass",
+    "width": 1600,
+    "height": 818,
+    "caption": "A coupé on a motor-show stand. Its angular body was new, but the engine came from the Murciélago.",
+    "credit": {
+      "author": "Francesco Gasparetti from Senigallia, Italy",
+      "title": "File:MotorShow 2007, Lamborghini - Flickr - Gaspa (1) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MotorShow_2007,_Lamborghini_-_Flickr_-_Gaspa_(1)_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/lamborghini-reventon-2007/gallery-1.webp",
+      "alt": "Matt grey Lamborghini Reventón Roadster seen from the front three-quarter on a white show stand, with its cockpit open",
+      "width": 1200,
+      "height": 769,
+      "caption": "The 2009 roadster, which the article says has more power than the coupé.",
+      "credit": {
+        "author": "Thomas doerfer",
+        "title": "File:Lamborghini Reventón Roadster.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Reventón_Roadster.JPG",
+        "licenseType": "cc-by",
+        "licenseVersion": "3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-lamborghini-reventon"]
+}

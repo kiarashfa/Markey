@@ -1,0 +1,133 @@
+{
+  "id": "hyundai-elantra-j1",
+  "name": "Hyundai Elantra",
+  "fullName": "Hyundai Elantra J1, 1990–1998",
+  "kind": "generation",
+  "parent": "hyundai-elantra",
+  "brandRef": "hyundai",
+  "generationCode": "J1",
+  "productionYears": {
+    "start": 1990,
+    "end": 1998
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "assembly": [
+    "South Korea: Ulsan",
+    "Indonesia: Bekasi"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4375,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "Lowest of the article's figures, 4,375 mm for 1990 to 1993. The article gives 4,405 mm for 1993 to 1995."
+    },
+    "width": {
+      "value": 1675,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "Lowest of the article's figures, 1,675 mm for 1990 to 1993. The article gives 1,680 mm for 1993 to 1995."
+    },
+    "height": {
+      "value": 1390,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "Lowest of the article's figures, 1,390 mm for 1993 to 1995. The article gives 1,395 mm for 1990 to 1993."
+    },
+    "wheelbase": {
+      "value": 2500,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1064,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,064 kg, from a published range of 1,064–1,187 kg."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-g4cr",
+      "name": "1.6 DOHC 16-valve (G4CR)",
+      "productionYears": {
+        "start": 1990,
+        "end": 1998
+      },
+      "engine": {
+        "code": "G4CR",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1595,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-elantra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 83.11135875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "113 PS at 6,000 rpm, converted at 1 PS = 0.73549875 kW. The years run from 1990 to 1998 because the article gives this 1.6 engine for the Indonesian Bimantara Nenggala, sold from 1996, as well as for the original car."
+      },
+      "topSpeed": {
+        "value": 187,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's top speed for the 1.6 DOHC car."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-elantra-j1/hero.webp",
+    "alt": "Silver first-generation Hyundai Elantra sedan, sold in Europe as the Lantra, seen from the front three-quarter angle on grass beside a blue tent",
+    "width": 1600,
+    "height": 841,
+    "caption": "The J1 sedan, sold in Europe and Australia under the Lantra name, according to the article.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "File:Hyundai Lantra 1.8 GT 16V (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Lantra_1.8_GT_16V_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-elantra"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "skoda-yeti",
+  "name": "Škoda Yeti",
+  "fullName": "Škoda Yeti, 2009–2017",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "skoda-auto",
+  "productionYears": {
+    "start": 2009,
+    "end": 2017
+  },
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-skoda-yeti"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ferrari-288-gto",
+  "name": "Ferrari 288 GTO",
+  "fullName": "Ferrari 288 GTO, 1984–1987",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1984,
+    "end": 1987
+  },
+  "segment": "s-segment",
+  "designer": "Leonardo Fioravanti at Pininfarina; Nicola Materazzi (chief engineer)",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-288-gto"]
+}

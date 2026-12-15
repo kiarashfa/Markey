@@ -1,0 +1,342 @@
+{
+  "id": "hyundai-elantra-cn7",
+  "name": "Hyundai Elantra",
+  "fullName": "Hyundai Elantra CN7, 2020–2026",
+  "kind": "generation",
+  "parent": "hyundai-elantra",
+  "brandRef": "hyundai",
+  "generationCode": "CN7",
+  "productionYears": {
+    "start": 2020,
+    "end": 2026
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "lpg"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "designer": "Luc Donckerwolke; Kangmin Yeh (interior)",
+  "assembly": [
+    "South Korea: Ulsan",
+    "United States: Montgomery, Alabama (2020–2023)",
+    "China: Beijing",
+    "Vietnam: Ninh Bình"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4650,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "Lowest of the article's range, 4,650–4,710 mm, across versions."
+    },
+    "width": {
+      "value": 1825,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "The article's main width for the generation. The article gives 1,810 mm for the China-built car, which is not used here."
+    },
+    "height": {
+      "value": 1415,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "Lowest of the article's range, 1,415–1,430 mm, across versions."
+    },
+    "wheelbase": {
+      "value": 2720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1160,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-hyundai-elantra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,160 kg, for the standard cars. The published range is 1,160–1,340 kg, and the N model is given separately as 1,445–1,495 kg."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-mpi-manual",
+      "name": "1.6 MPi, 6-speed manual",
+      "productionYears": {
+        "start": 2020,
+        "end": 2026
+      },
+      "engine": {
+        "code": "Smartstream G1.6",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-elantra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+          "sourceNote": "The article's specification table gives 1,598 cc for this engine."
+        }
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 90.46634625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "123 PS at 6,300 rpm, converted at 1 PS = 0.73549875 kW. The article's specification table does not label each row by market, so this is one published figure, not a market-specific one."
+      },
+      "torque": {
+        "value": 154,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "15.7 kgf·m at 4,550 rpm, converted at 1 kgf·m = 9.80665 N·m (153.96 N·m) and rounded to whole N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 10.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's official 0–100 km/h time for the manual car. The table's 0–62 mph column is not used."
+      },
+      "topSpeed": {
+        "value": 197,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's top speed for the manual car."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-6-t-gdi-manual",
+      "name": "1.6 T-GDi, 6-speed manual",
+      "productionYears": {
+        "start": 2020,
+        "end": 2026
+      },
+      "engine": {
+        "code": "Smartstream G1.6 T-GDi",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-elantra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+          "sourceNote": "The article's specification table gives 1,598 cc for this engine."
+        },
+        "aspiration": "turbocharged"
+      },
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 150.041745,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "204 PS at 6,000 rpm, converted at 1 PS = 0.73549875 kW. The article's specification table does not label each row by market."
+      },
+      "torque": {
+        "value": 265,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "27 kgf·m at 1,500–4,500 rpm, converted at 1 kgf·m = 9.80665 N·m (264.78 N·m) and rounded to whole N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 7.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's official 0–100 km/h time for the manual car. The 7-speed DCT version is 7.6 s and is not recorded here."
+      },
+      "topSpeed": {
+        "value": 225,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's top speed for this engine, the same for both transmissions."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-4-t-gdi-dct",
+      "name": "1.4 T-GDi, 7-speed DCT",
+      "productionYears": {
+        "start": 2020,
+        "end": 2026
+      },
+      "engine": {
+        "code": "Smartstream G1.4 T-GDi",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1353,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-elantra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+          "sourceNote": "The article's specification table gives 1,353 cc for this engine."
+        }
+      },
+      "transmission": "7-speed DCT",
+      "gears": 7,
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 102.969825,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "140 PS at 6,000 rpm, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 211,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "21.5 kgf·m at 1,400–3,700 rpm, converted at 1 kgf·m = 9.80665 N·m (210.84 N·m) and rounded to whole N·m."
+      },
+      "topSpeed": {
+        "value": 200,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's top speed for this engine. The article gives no 0–100 km/h time for it."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-mpi-cvt",
+      "name": "2.0 MPi, CVT",
+      "productionYears": {
+        "start": 2020,
+        "end": 2026
+      },
+      "engine": {
+        "code": "Smartstream G2.0",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1999,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-elantra",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+          "sourceNote": "The article's specification table gives 1,999 cc for this engine."
+        }
+      },
+      "transmission": "CVT",
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 109.58931375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "149 PS at 6,200 rpm, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 179,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "18.3 kgf·m at 4,500 rpm, converted at 1 kgf·m = 9.80665 N·m (179.46 N·m) and rounded to whole N·m."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-6-hybrid",
+      "name": "1.6 hybrid",
+      "productionYears": {
+        "start": 2020,
+        "end": 2026
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "drivetrain": "fwd",
+      "powertrain": "hybrid",
+      "power": {
+        "value": 103.652282208,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "139 hp, the output the article gives for the hybrid as a whole, sent to the front wheels. The article gives no PS or mechanical qualifier. Read as mechanical hp, converted at 1 hp = 0.745699872 kW. Read as metric PS, the figure would be 102.2 kW, 1.4% lower. The hybrid's electric motor, at 32 kW, is not added to it."
+      },
+      "batteryCapacity": {
+        "value": 1.3,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-hyundai-elantra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+        "sourceNote": "The article's text gives a 1.3 kWh lithium-ion battery for the hybrid. The article also gives 1.32 kWh for the later Singapore-market version, which is not used here."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-elantra-cn7/hero.webp",
+    "alt": "White seventh-generation Hyundai Elantra sedan with a chrome-slatted grille, seen from the front three-quarter angle on a brick car park",
+    "width": 1600,
+    "height": 920,
+    "caption": "The seventh-generation Elantra, a fastback-style sedan with the Parametric Dynamics design the article describes.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2021 Hyundai Elantra Limited in Quartz White, front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Limited_in_Quartz_White,_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-elantra"
+  ]
+}

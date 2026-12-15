@@ -29,36 +29,36 @@
   ],
   "dimensions": {
     "length": {
-      "value": 4343.4,
+      "value": 4343,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-porsche-boxster-986",
       "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
-      "sourceNote": "The article gives 171.0 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 the article gives 170.1 in, which is 4320.54 mm."
+      "sourceNote": "The article gives 171.0 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 the article gives 170.1 in, which is 4320.54 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "width": {
-      "value": 1780.54,
+      "value": 1781,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-porsche-boxster-986",
       "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
-      "sourceNote": "Published as 70.1 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 70.1 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "height": {
-      "value": 1290.32,
+      "value": 1290,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-porsche-boxster-986",
       "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
-      "sourceNote": "Published as 50.8 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 50.8 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "wheelbase": {
-      "value": 2418.08,
+      "value": 2418,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-porsche-boxster-986",
       "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_(986)",
-      "sourceNote": "The article gives 95.2 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 it gives 95.1 in, which is 2415.54 mm."
+      "sourceNote": "The article gives 95.2 in for 1996 to 2002, converted at 1 in = 25.4 mm. From 2002 to 2004 it gives 95.1 in, which is 2415.54 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "kerbWeight": {
       "value": 1250,

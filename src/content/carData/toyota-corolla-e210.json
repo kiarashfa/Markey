@@ -88,12 +88,12 @@
         "sourceNote": "US-market SE/XSE figure, published as 169 hp (SAE net) at 6,600 rpm, converted at 1 hp = 0.745699872 kW."
       },
       "torque": {
-        "value": 204.7,
+        "value": 205,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-toyota-corolla-e210",
         "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)",
-        "sourceNote": "US-market SE/XSE figure, published as 151 lb-ft at 4,400 rpm, converted at 1 lb-ft = 1.355818 Nm."
+        "sourceNote": "US-market SE/XSE figure, published as 151 lb-ft at 4,400 rpm, converted at 1 lb-ft = 1.355818 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "fuelEconomy": {
         "value": 6.92,
@@ -146,12 +146,12 @@
         "sourceNote": "Hybrid system net output for the Hybrid LE, published as 121 hp (SAE net), converted at 1 hp = 0.745699872 kW. This is the combined system figure, not the petrol engine alone."
       },
       "torque": {
-        "value": 142.36,
+        "value": 142,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-toyota-corolla-e210",
         "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)",
-        "sourceNote": "Published as 105 lb-ft, converted at 1 lb-ft = 1.355818 Nm. The article does not separate engine and motor torque for this system, so no engine-only figure can be recorded."
+        "sourceNote": "Published as 105 lb-ft, converted at 1 lb-ft = 1.355818 Nm. The article does not separate engine and motor torque for this system, so no engine-only figure can be recorded. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "batteryCapacity": {
         "value": 1.3,

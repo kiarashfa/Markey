@@ -1,0 +1,64 @@
+{
+  "id": "porsche-356",
+  "name": "Porsche 356",
+  "fullName": "Porsche 356, 1948–1965",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1948,
+    "end": 1965
+  },
+  "segment": "s-segment",
+  "designer": "Ferry Porsche, Erwin Komenda",
+  "assembly": [
+    "Gmünd, Austria (1948–1949)",
+    "Zuffenhausen, Germany (1950–1965)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3871,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-356",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+      "sourceNote": "Lowest value of the line-up range the infobox publishes, 152.4–157.9 in, converted at 1 in = 25.4 mm: 152.4 in = 3,870.96 mm, stored as 3,871 mm. The article gives no figure per variant, so this is not attributed to any one car."
+    },
+    "width": {
+      "value": 1661,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-356",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+      "sourceNote": "65.4 in, converted at 1 in = 25.4 mm: 1,661.16 mm, stored as 1,661 mm."
+    },
+    "height": {
+      "value": 1219,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-356",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+      "sourceNote": "Lowest value of the line-up range the infobox publishes, 48–51.8 in (1,219–1,316 mm at 1 in = 25.4 mm): 48 in = 1,219.2 mm, stored as 1,219 mm. Not attributed to any one car."
+    },
+    "wheelbase": {
+      "value": 2101,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-356",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+      "sourceNote": "82.7 in, converted at 1 in = 25.4 mm: 2,100.58 mm, stored as 2,101 mm."
+    },
+    "kerbWeight": {
+      "value": 771,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-356",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+      "sourceNote": "Lowest value of the line-up weight range the infobox publishes, 1,700–2,296 lb (771–1,041 kg, converted at 1 lb = 0.45359237 kg): 1,700 lb = 771.1 kg, stored as 771 kg. The article gives no variant or year for it."
+    }
+  },
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-356"]
+}

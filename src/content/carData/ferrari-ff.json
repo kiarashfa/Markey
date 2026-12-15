@@ -1,0 +1,21 @@
+{
+  "id": "ferrari-ff",
+  "name": "Ferrari FF",
+  "fullName": "Ferrari FF, 2011–2016",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 2011,
+    "end": 2016
+  },
+  "segment": "s-segment",
+  "designer": "Lowie Vermeersch at Pininfarina and Flavio Manzoni at Ferrari Styling Centre",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-ff"]
+}

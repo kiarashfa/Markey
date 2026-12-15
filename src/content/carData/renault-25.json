@@ -1,0 +1,18 @@
+{
+  "id": "renault-25",
+  "name": "Renault 25",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "renault",
+  "productionYears": {
+    "start": 1983,
+    "end": 1992
+  },
+  "fullName": "Renault 25, 1983–1992",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-renault-25"
+  ]
+}

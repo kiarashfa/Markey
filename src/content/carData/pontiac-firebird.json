@@ -1,0 +1,14 @@
+{
+  "id": "pontiac-firebird",
+  "name": "Pontiac Firebird",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "pontiac",
+  "productionYears": {
+    "start": 1967,
+    "end": 2002
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-pontiac-firebird"]
+}

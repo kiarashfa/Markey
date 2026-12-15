@@ -134,12 +134,12 @@
         "sourceNote": "North America-market LX/Sport trims, published as 158 hp at 6,500 rpm, converted at 1 hp = 0.745699872 kW."
       },
       "torque": {
-        "value": 187.1,
+        "value": 187,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-honda-civic-eleventh-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Honda_Civic_(eleventh_generation)",
-        "sourceNote": "Published as 138 lb-ft at 4,200 rpm, converted at 1 lb-ft = 1.355818 Nm. Replaced by the hybrid powertrain for the 2025 model year."
+        "sourceNote": "Published as 138 lb-ft at 4,200 rpm, converted at 1 lb-ft = 1.355818 Nm. Replaced by the hybrid powertrain for the 2025 model year. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "seats": 5,
       "prices": [],

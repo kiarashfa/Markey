@@ -1,0 +1,217 @@
+{
+  "id": "fiat-124-sport-spider-1966",
+  "name": "Fiat 124 Sport Spider",
+  "fullName": "Fiat 124 Sport Spider (1966–1985)",
+  "kind": "generation",
+  "parent": "fiat-124",
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1966,
+    "end": 1985
+  },
+  "bodyStyles": [
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Tom Tjaarda (styling), Pininfarina",
+  "assembly": [
+    "Italy: Turin",
+    "Italy: San Giorgio Canavese (Pininfarina)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3969,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-sport-spider",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "sourceNote": "The infobox gives 156.25 in, converted at 1 in = 25.4 mm: 3,969 mm. The infobox cites a 1966 Motor road test for its dimensions. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "width": {
+      "value": 1613,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-sport-spider",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "sourceNote": "The infobox gives 63.5 in, converted at 1 in = 25.4 mm: 1,613 mm. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "height": {
+      "value": 1251,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-sport-spider",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "sourceNote": "The infobox gives 49.25 in, converted at 1 in = 25.4 mm: 1,251 mm. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "wheelbase": {
+      "value": 2280,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-sport-spider",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "sourceNote": "The infobox gives 89.75 in, converted at 1 in = 25.4 mm: 2,280 mm. The article says the Spider uses a shorter platform and wheelbase than the 124 saloon. Stored rounded to a whole mm, the precision of the published figure."
+    },
+    "kerbWeight": {
+      "value": 920,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-sport-spider",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+      "sourceNote": "The infobox gives 2,028 lb, converted at 1 lb = 0.45359237 kg: 920 kg. The infobox does not say which model year or trim the weight belongs to. Stored rounded to a whole kg, the precision of the published figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "1438-90-ps-1967",
+      "name": "1438 cc 90 PS (1967–1973)",
+      "productionYears": {
+        "start": 1967,
+        "end": 1973
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "124 AC 040",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1438,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-sport-spider",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider"
+        }
+      },
+      "power": {
+        "value": 66.1949,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-sport-spider",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+        "sourceNote": "The article's engine table, 1967–73 row: 90 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW: 66.1949 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "1608-110-ps-1970",
+      "name": "1608 cc 110 PS (1970–1973)",
+      "productionYears": {
+        "start": 1970,
+        "end": 1973
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "125 BC 000",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1608,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-sport-spider",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider"
+        }
+      },
+      "power": {
+        "value": 80.9049,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-sport-spider",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+        "sourceNote": "The article's engine table, 1970–73 row: 110 PS at 6,400 rpm. Converted at 1 PS = 0.73549875 kW: 80.9049 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "2-0-102-ps-1979",
+      "name": "2.0 102 PS (1979–1985)",
+      "productionYears": {
+        "start": 1979,
+        "end": 1985
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "132 C3 031",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1995,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-sport-spider",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider"
+        }
+      },
+      "power": {
+        "value": 75.0209,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-sport-spider",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+        "sourceNote": "The article's engine table, 1979–85 row: 102 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW: 75.0209 kW."
+      },
+      "prices": []
+    },
+    {
+      "id": "2-0-volumex-135-ps-1984",
+      "name": "2.0 Volumex 135 PS (1984–1985)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1985
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "132 V3 031",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1995,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-sport-spider",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider"
+        },
+        "aspiration": "supercharged"
+      },
+      "power": {
+        "value": 99.2923,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-sport-spider",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Sport_Spider",
+        "sourceNote": "The article's engine table, 1984–85 Volumex row: 135 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW: 99.2923 kW."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-124-sport-spider-1966/hero.webp",
+    "alt": "Dark turquoise Fiat 124 Sport Spider convertible with its soft top down, seen from the front three-quarter on a block-paved drive beside grass",
+    "width": 1600,
+    "height": 918,
+    "caption": "The Sport Spider, styled in-house by Tom Tjaarda at Pininfarina, and sold from 1966 until 1985.",
+    "credit": {
+      "author": "Pujanak",
+      "title": "File:Fiat 124 Spider turquoise.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_124_Spider_turquoise.jpg",
+      "licenseType": "public-domain",
+      "licenseNote": "Public domain as recorded on Commons."
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-124-sport-spider"
+  ]
+}

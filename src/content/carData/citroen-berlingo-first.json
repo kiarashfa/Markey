@@ -1,0 +1,270 @@
+{
+  "id": "citroen-berlingo-first",
+  "name": "Citroën Berlingo",
+  "fullName": "Citroën Berlingo first generation, 1996–2013",
+  "kind": "generation",
+  "parent": "citroen-berlingo",
+  "brandRef": "citroen",
+  "generationCode": "M49",
+  "productionYears": {
+    "start": 1996,
+    "end": 2013
+  },
+  "bodyStyles": [
+    "van",
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4135,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "The article's figure for the first generation."
+    },
+    "width": {
+      "value": 1820,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "The article's figure for the first generation."
+    },
+    "height": {
+      "value": 1725,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "The article's figure for the first generation."
+    },
+    "wheelbase": {
+      "value": 2695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "The article's figure for the first generation."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-4-tu3",
+      "name": "1.4 TU3",
+      "productionYears": {
+        "start": 1996,
+        "end": 2013
+      },
+      "engine": {
+        "code": "TU3",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1360,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-berlingo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 55,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "Published by the article in kW. The years are the generation's production span, since the article's table gives no build years for each engine."
+      },
+      "torque": {
+        "value": 121,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-6-tu5",
+      "name": "1.6 TU5",
+      "productionYears": {
+        "start": 1996,
+        "end": 2013
+      },
+      "engine": {
+        "code": "TU5",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1587,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-berlingo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 80,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "Published by the article in kW. The years are the generation's production span, since the article's table gives no build years for each engine."
+      },
+      "torque": {
+        "value": 147,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "1-8-xu7",
+      "name": "1.8 XU7",
+      "productionYears": {
+        "start": 1996,
+        "end": 2013
+      },
+      "engine": {
+        "code": "XU7",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1761,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-berlingo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 66,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "Published by the article in kW. The years are the generation's production span, since the article's table gives no build years for each engine."
+      },
+      "torque": {
+        "value": 147,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2-0-hdi-dw10",
+      "name": "2.0 HDi DW10",
+      "productionYears": {
+        "start": 1996,
+        "end": 2013
+      },
+      "engine": {
+        "code": "DW10",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-berlingo",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+        }
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 66,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "Published by the article in kW. The years are the generation's production span, since the article's table gives no build years for each engine."
+      },
+      "torque": {
+        "value": 205,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "electrique",
+      "name": "Electrique (battery electric)",
+      "productionYears": {
+        "start": 1996,
+        "end": 2013
+      },
+      "engine": {
+        "configuration": "single motor",
+        "aspiration": "electric"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 28,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "The motor output the article gives for the Electrique, published in kW. The years are the generation's production span, since the article gives no build years for this version."
+      },
+      "torque": {
+        "value": 180,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-berlingo-first/hero.webp",
+    "alt": "Green first-generation Citroën Berlingo panel van with a dark bumper and steel wheels, seen from the front three-quarter angle on a tree-lined street",
+    "width": 1600,
+    "height": 862,
+    "caption": "A first-generation Berlingo panel van. The article describes the design as a descendant of the 2CV panel van in its box-like load space.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2000 Citroen Berlingo 1.9 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000_Citroen_Berlingo_1.9_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-berlingo"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "ford-transit-fourth",
+  "name": "Ford Transit",
+  "fullName": "Ford Transit fourth generation, 2014–present",
+  "kind": "generation",
+  "parent": "ford-transit",
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 2014,
+    "end": null
+  },
+  "bodyStyles": [
+    "van"
+  ],
+  "powertrains": [
+    "diesel",
+    "petrol",
+    "mild-hybrid",
+    "bev"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "designer": "Paul Campbell",
+  "assembly": [
+    "Turkey: Gölcük, Kocaeli",
+    "United States: Claycomo, Missouri",
+    "Russia: Yelabuga (Ford Sollers, 2014–2022)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 5532,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-transit",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "sourceNote": "Lowest of the article's range, 217.8 in (5,532 mm), converted at 1 in = 25.4 mm and rounded to whole mm. The article gives 217.8–266.1 in (5,532–6,759 mm) across body lengths."
+    },
+    "width": {
+      "value": 2052,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-transit",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "sourceNote": "Lowest of the article's range, 80.8 in (2,052 mm), converted at 1 in = 25.4 mm and rounded to whole mm. The article gives 80.8–83.7 in (2,052–2,126 mm)."
+    },
+    "height": {
+      "value": 2088,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-transit",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "sourceNote": "Lowest of the article's range, 82.2 in (2,088 mm), converted at 1 in = 25.4 mm and rounded to whole mm. The article gives 82.2–120.1 in (2,088–3,051 mm) across roof heights."
+    },
+    "wheelbase": {
+      "value": 3300,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-transit",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "sourceNote": "The regular-wheelbase van, 129.9 in (3,300 mm) as the article's infobox gives it. The longer wheelbase is 3,750 mm (147.6 in) and the chassis cab wheelbases are given separately."
+    }
+  },
+  "trims": [
+    {
+      "id": "3-7-v6",
+      "name": "3.7 V6 (North America)",
+      "productionYears": {
+        "start": 2015,
+        "end": null
+      },
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3700,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-transit",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+          "sourceNote": "3.7 L as the article gives it, converted at 1 L = 1,000 cc."
+        }
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 205.06746480,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "275 hp, given without a mechanical or metric qualifier. Read as mechanical horsepower, which fits the article's US units, converted at 1 hp = 0.745699872 kW. Read as metric PS, the figure would be 202.3 kW, 1.4% lower."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "3-5-ecoboost-v6",
+      "name": "3.5 EcoBoost twin-turbo V6 (North America)",
+      "productionYears": {
+        "start": 2015,
+        "end": null
+      },
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3500,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-transit",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+          "sourceNote": "3.5 L as the article gives it, converted at 1 L = 1,000 cc."
+        },
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 231.16696032,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "310 hp, given without a mechanical or metric qualifier. Read as mechanical horsepower, converted at 1 hp = 0.745699872 kW. Read as metric PS, the figure would be 228.0 kW, 1.4% lower."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "3-2-power-stroke-i5",
+      "name": "3.2 Power Stroke inline-five diesel (North America)",
+      "productionYears": {
+        "start": 2015,
+        "end": null
+      },
+      "engine": {
+        "configuration": "inline-5",
+        "cylinders": 5,
+        "displacement": {
+          "value": 3200,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-transit",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+          "sourceNote": "3.2 L as the article gives it, converted at 1 L = 1,000 cc."
+        }
+      },
+      "drivetrain": "rwd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 137.95447632,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "185 hp, given without a mechanical or metric qualifier, and offered from 2015. Read as mechanical horsepower, converted at 1 hp = 0.745699872 kW. Read as metric PS, the figure would be 136.1 kW, 1.4% lower."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "e-transit-68-kwh",
+      "name": "E-Transit (68 kWh usable)",
+      "productionYears": {
+        "start": 2022,
+        "end": 2024
+      },
+      "engine": {
+        "configuration": "single motor",
+        "aspiration": "electric"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 198,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "The article's motor entry for the E-Transit, a single traction motor. The article's text gives the same motor a nominal 266 hp, which is 198.4 kW at 1 hp = 0.745699872 kW, consistent with the stated figure. Not summed with any other motor."
+      },
+      "torque": {
+        "value": 430,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "317 lb·ft from the same traction motor, converted at 1 lb·ft = 1.3558179 N·m (429.8 N·m) and rounded to whole N·m."
+      },
+      "batteryCapacity": {
+        "value": 68,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "The usable capacity the article gives. The gross capacity is 77 kWh."
+      },
+      "electricRange": {
+        "value": 203,
+        "unit": "km",
+        "status": "estimated",
+        "source": "wikipedia-ford-transit",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Transit",
+        "sourceNote": "'Up to 126 mi' on the US EPA Multi-Cycle Test procedure. This is a bound, not a measurement, so it is estimated. Converted at 1 mi = 1.609344 km (202.8 km) and rounded to whole km. Not a WLTP figure."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-transit-fourth/hero.webp",
+    "alt": "White fourth-generation Ford Transit high-roof cargo van, seen from the front three-quarter angle, with a chrome-framed grille and a black lower bumper",
+    "width": 1600,
+    "height": 999,
+    "caption": "A high-roof cargo van. The article says the model line is the basis for ambulances, buses and motorhomes as well as vans.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2015 Ford Transit 250 MR 148\", fR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Ford_Transit_250_MR_148%22,_fR.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-transit"
+  ]
+}

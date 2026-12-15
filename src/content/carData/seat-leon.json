@@ -1,0 +1,20 @@
+{
+  "id": "seat-leon",
+  "name": "SEAT León",
+  "fullName": "SEAT León, 1999–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "seat",
+  "productionYears": {
+    "start": 1999,
+    "end": null
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-seat-leon"
+  ]
+}

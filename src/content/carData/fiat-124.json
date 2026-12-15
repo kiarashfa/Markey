@@ -1,0 +1,18 @@
+{
+  "id": "fiat-124",
+  "name": "Fiat 124",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 1966,
+    "end": 2019
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-124",
+    "wikipedia-fiat-124-sport-spider",
+    "wikipedia-fiat-124-spider-2016"
+  ]
+}

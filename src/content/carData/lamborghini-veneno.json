@@ -1,0 +1,16 @@
+{
+  "id": "lamborghini-veneno",
+  "name": "Lamborghini Veneno",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 2013,
+    "end": 2014
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lamborghini-veneno"
+  ]
+}

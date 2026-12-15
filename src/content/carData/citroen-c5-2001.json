@@ -1,0 +1,221 @@
+{
+  "id": "citroen-c5-2001",
+  "name": "Citroën C5 (I)",
+  "fullName": "Citroën C5 (I), 2000–2007",
+  "kind": "generation",
+  "parent": "citroen-c5",
+  "brandRef": "citroen",
+  "generationCode": "DC/DE",
+  "successor": "citroen-c5-2008",
+  "productionYears": {
+    "start": 2000,
+    "end": 2007
+  },
+  "bodyStyles": [
+    "liftback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Ivo Groen",
+  "assembly": [
+    "France: Rennes (PSA Rennes Plant)"
+  ],
+  "dimensions": {
+    "wheelbase": {
+      "value": 2750,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "First-generation infobox figure, the same for both body styles."
+    },
+    "width": {
+      "value": 1770,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "First-generation infobox figure, the same for both body styles."
+    },
+    "height": {
+      "value": 1476,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-c5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+      "sourceNote": "Liftback figure from the first-generation infobox. The estate is 1,511 mm high. The article gives the length as 4,618 mm before the 2004 facelift and 4,745 mm after it, so no single length is stored at generation level."
+    }
+  },
+  "trims": [
+    {
+      "id": "2-0-hpi-140-ps",
+      "name": "2.0 HPi 140 PS",
+      "productionYears": {
+        "start": 2000,
+        "end": 2007
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EW10 HPi",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 102.9698,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 140 PS at 6,000 rpm for the direct-injection 2.0. Converted at 1 PS = 0.73549875 kW: 102.9698 kW."
+      },
+      "torque": {
+        "value": 192,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table: 192 Nm at 4,000 rpm."
+      },
+      "topSpeed": {
+        "value": 209,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table, where the row is shared with the variable-valve-timing 2.0 and the figure is 130 mph (209 km/h)."
+      },
+      "prices": []
+    },
+    {
+      "id": "3-0-v6-207-ps",
+      "name": "3.0 V6 207 PS",
+      "productionYears": {
+        "start": 2000,
+        "end": 2007
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "ES9",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2946,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 152.2479,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 207 PS at 6,000 rpm for the ES9 V6. Converted at 1 PS = 0.73549875 kW: 152.2479 kW."
+      },
+      "torque": {
+        "value": 285,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table: 285 Nm at 3,750 rpm."
+      },
+      "topSpeed": {
+        "value": 232,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table: 144 mph (232 km/h) for the non-VVT V6."
+      },
+      "prices": []
+    },
+    {
+      "id": "2-2-hdi-170-ps",
+      "name": "2.2 HDi 170 PS",
+      "productionYears": {
+        "start": 2000,
+        "end": 2007
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DW12 HDi",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2179,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-citroen-c5",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5"
+        }
+      },
+      "power": {
+        "value": 125.0348,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table gives 170 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW: 125.0348 kW."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table: 400 Nm at 1,750 rpm."
+      },
+      "topSpeed": {
+        "value": 222,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-citroen-c5",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citroën_C5",
+        "sourceNote": "The article's engine table: 138 mph (222 km/h)."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c5-2001/hero.webp",
+    "alt": "Pale blue Citroën C5 liftback seen from the front three-quarter, with its chevron badge, parked on a street beside a brick building",
+    "width": 1600,
+    "height": 719,
+    "caption": "The first C5 came only as a five-door liftback or estate. This liftback is from after the 2004 facelift, which gave it new front and rear ends.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2006 Citroen C5 Design HDi 1.6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Citroen_C5_Design_HDi_1.6.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-c5"
+  ]
+}

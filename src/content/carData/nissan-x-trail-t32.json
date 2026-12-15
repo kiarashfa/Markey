@@ -1,0 +1,92 @@
+{
+  "id": "nissan-x-trail-t32",
+  "name": "Nissan X-Trail",
+  "fullName": "Nissan X-Trail T32, 2013–2022",
+  "kind": "generation",
+  "parent": "nissan-x-trail",
+  "brandRef": "nissan",
+  "generationCode": "T32",
+  "productionYears": {
+    "start": 2013,
+    "end": 2022
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "hybrid"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "suv-compact",
+  "designer": "Nobutaka Tase and Kazunori Murabayashi",
+  "assembly": [
+    "Japan: Kanda, Fukuoka",
+    "China: Dalian; Zhengzhou",
+    "Indonesia: Purwakarta",
+    "Malaysia: Serendah",
+    "Russia: Saint Petersburg",
+    "South Korea: Busan",
+    "Taiwan: Miaoli",
+    "Thailand: Samut Prakan"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4640,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 4,640 mm. The article gives a range of 4,640–4,690 mm across variants."
+    },
+    "width": {
+      "value": 1820,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 1,820 mm. The article gives a range of 1,820–1,830 mm across variants."
+    },
+    "height": {
+      "value": 1710,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "Lowest of the article's figures, 1,710 mm. The article gives a range of 1,710–1,715 mm across variants."
+    },
+    "wheelbase": {
+      "value": 2705,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-x-trail",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/nissan-x-trail-t32/hero.webp",
+    "alt": "White Nissan X-Trail T32 crossover seen from the front three-quarter angle, with a chrome-edged Nissan grille and silver alloy wheels, parked on a suburban street",
+    "width": 1600,
+    "height": 960,
+    "caption": "The third-generation X-Trail, a common successor for the second-generation X-Trail and the North American Rogue.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:2014 Nissan X-Trail (T32) ST 2WD wagon (2015-08-07) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nissan_X-Trail_(T32)_ST_2WD_wagon_(2015-08-07)_01.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-x-trail"
+  ]
+}

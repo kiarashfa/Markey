@@ -1,0 +1,208 @@
+{
+  "id": "honda-nsx-2016",
+  "name": "Honda NSX (second generation)",
+  "fullName": "Honda NSX, 1990–2022",
+  "kind": "generation",
+  "parent": "honda-nsx",
+  "brandRef": "honda",
+  "productionYears": {
+    "start": 2016,
+    "end": 2022
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "hybrid"
+  ],
+  "drivetrains": [
+    "awd"
+  ],
+  "segment": "s-segment",
+  "designer": "Jun Goto and Toshinobu Minami; Michelle Christensen (production version)",
+  "predecessor": "honda-nsx-1990",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2630,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-honda-nsx-second-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "sourceNote": "The infobox gives 2,630 mm, recorded here, and the Exterior section gives 2,629 mm. The one-millimetre difference is recorded rather than resolved."
+    },
+    "length": {
+      "value": 4470,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-nsx-second-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "sourceNote": "The Exterior section's length, 4,470 mm. The infobox gives no length."
+    },
+    "height": {
+      "value": 1215,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-honda-nsx-second-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "sourceNote": "The infobox gives 1,215 mm, recorded here, and the Exterior section gives 1,214 mm. The one-millimetre difference is recorded rather than resolved."
+    },
+    "kerbWeight": {
+      "value": 1725,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-honda-nsx-second-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "sourceNote": "Lowest value of the infobox's 3,803–3,960 lb range, converted at 1 lb = 0.45359237 kg: 3,803 lb = 1,725.01 kg, stored as 1,725 kg. The range is not attributed to a variant, and the infobox does not say whether it is kerb or dry weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "honda-nsx-base-2016",
+      "name": "NSX (2016–2021)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2021
+      },
+      "drivetrain": "awd",
+      "powertrain": "hybrid",
+      "transmission": "nine-speed dual-clutch",
+      "gears": 9,
+      "engine": {
+        "code": "JNC1",
+        "configuration": "V6 (75°), twin-turbocharged",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 3493,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+          "sourceNote": "3,493 cc, the article's figure for the JNC1 engine."
+        }
+      },
+      "power": {
+        "value": 427.3,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "573 hp, the combined output of the engine and the three electric motors, which the article gives as the system total. Read as mechanical horsepower, 1 hp = 0.745699872 kW: 427.29 kW, stored as 427.3 kW. The engine alone is 500 hp, which the article also gives and this entry does not store as the car's output."
+      },
+      "torque": {
+        "value": 550,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "406 lb·ft, the article's peak torque for the engine, converted at 1 lb·ft = 1.3558179 N·m: 550.46 N·m, stored as 550 N·m. The article's combined system torque of 476 lb·ft is not stored, because torque from the engine and motors does not add up to a single figure."
+      },
+      "topSpeed": {
+        "value": 307,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "191 mph, the article's electronically limited top speed, converted at 1 mph = 1.609344 km/h: 307.38 km/h, stored as 307 km/h. The article gives the same limit in km/h for the NSX Type S."
+      },
+      "weightDistributionFront": {
+        "value": 0.42,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "The article's 42/58 front-to-rear distribution, stored as the front fraction."
+      },
+      "prices": [
+        {
+          "amount": 156000,
+          "currency": "USD",
+          "market": "US",
+          "year": 2015,
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+          "sourceNote": "The North American starting price, announced in December 2015, as the article gives it."
+        }
+      ],
+      "marketVariants": []
+    },
+    {
+      "id": "honda-nsx-type-s-2022",
+      "name": "NSX Type S (2022)",
+      "productionYears": {
+        "start": 2022,
+        "end": 2022
+      },
+      "drivetrain": "awd",
+      "powertrain": "hybrid",
+      "engine": {
+        "code": "JNC1",
+        "configuration": "V6 (75°), twin-turbocharged",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 3493,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+          "sourceNote": "3,493 cc, the article's figure for the JNC1 engine, which the Type S develops rather than replaces."
+        }
+      },
+      "power": {
+        "value": 448.9,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "602 hp, the combined output the article gives for the Type S, read as mechanical horsepower: 448.91 kW, stored as 448.9 kW. The Type S torque is given only as a combined figure, so none is stored."
+      },
+      "topSpeed": {
+        "value": 307,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+        "sourceNote": "The article says the electronically limited top speed remains at 307 km/h for the Type S."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/honda-nsx-2016/hero.webp",
+    "alt": "Dark grey Honda NSX coupé seen from the front three-quarter on a street, with its wide front intake and multi-spoke alloy wheels",
+    "width": 1600,
+    "height": 744,
+    "caption": "A 2017 NSX, with the front intake that carries the car's cooling and downforce.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2017 Honda NSX 3.5 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Honda_NSX_3.5_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/honda-nsx-2016/gallery-1.webp",
+      "alt": "Dark grey Honda NSX seen from the rear three-quarter, with its wide rear body and red tail lamps",
+      "width": 1200,
+      "height": 579,
+      "caption": "The rear of the 2017 car. The article says the car makes about three times as much downforce at the rear axle as at the front.",
+      "credit": {
+        "author": "Vauxford",
+        "title": "File:2017 Honda NSX 3.5 Rear.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Honda_NSX_3.5_Rear.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-honda-nsx-second-generation", "wikipedia-honda-nsx"]
+}

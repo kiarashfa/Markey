@@ -1,0 +1,285 @@
+{
+  "id": "volkswagen-touran-5t",
+  "name": "Volkswagen Touran",
+  "fullName": "Volkswagen Touran, 2015–2026",
+  "kind": "generation",
+  "parent": "volkswagen-touran",
+  "brandRef": "volkswagen",
+  "generationCode": "5T",
+  "productionYears": {
+    "start": 2015,
+    "end": 2026
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Walter de Silva",
+  "assembly": [
+    "Wolfsburg, Germany",
+    "Changsha, China"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2791,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "From the second-generation infobox."
+    },
+    "length": {
+      "value": 4527,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox's length for the European car. The Chinese-market car is 4,537 mm from 2021 and is not used here."
+    },
+    "width": {
+      "value": 1829,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox's width for the European car. The Chinese-market car is 1,834 mm from 2021 and is not used here."
+    },
+    "height": {
+      "value": 1628,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-touran",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+      "sourceNote": "The infobox's height for the European car. The infobox gives 1,659 mm and 1,682 mm for the Chinese-market car from 2021, which are not used here."
+    }
+  },
+  "trims": [
+    {
+      "id": "touran-5t-1-2-tsi",
+      "name": "1.2 TSI CYVB (110, PS reading)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "CYVB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's second-generation engine table."
+        }
+      },
+      "power": {
+        "value": 80.9048625,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "The article's second-generation engine table gives the power as a bare 110 with no unit. The reading taken is PS, which gives 110 × 0.73549875 = 80.9048625 kW. Read as kW instead, the figure would be 110 kW, 36% higher. The table's unit is not stated, so this is an estimate on the PS reading."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "175 Nm, from the article's second-generation engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 11.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "From the article's second-generation engine table, in seconds. The table dates this engine from May 2015 to August 2018."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-5t-1-6-tdi",
+      "name": "1.6 TDI BMT (115, PS reading)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's second-generation engine table."
+        }
+      },
+      "power": {
+        "value": 84.58235625,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "The article's table gives 115 with no unit. The reading taken is PS, giving 115 × 0.73549875 = 84.58235625 kW. Read as kW it would be 115 kW, 36% higher. The table's unit is not stated, so this is an estimate on the PS reading."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "250 Nm, from the article's second-generation engine table, for the April 2016 to August 2019 row."
+      },
+      "zeroToHundredKph": {
+        "value": 11.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "From the article's second-generation engine table, in seconds, for the April 2016 to August 2019 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-5t-2-0-tdi-150",
+      "name": "2.0 TDI BMT (150, PS reading)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2020
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's second-generation engine table."
+        }
+      },
+      "power": {
+        "value": 110.3248125,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "The article's table gives 150 with no unit. The reading taken is PS, giving 150 × 0.73549875 = 110.3248125 kW. Read as kW it would be 150 kW, 36% higher. The table's unit is not stated, so this is an estimate on the PS reading."
+      },
+      "torque": {
+        "value": 340,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "340 Nm, from the article's second-generation engine table, for the May 2015 to November 2020 row."
+      },
+      "zeroToHundredKph": {
+        "value": 9.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "From the article's second-generation engine table, in seconds, for the May 2015 to November 2020 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "touran-5t-2-0-tdi-190",
+      "name": "2.0 TDI BMT (190, PS reading)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-touran",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+          "sourceNote": "From the article's second-generation engine table."
+        }
+      },
+      "power": {
+        "value": 139.7447625,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "The article's table gives 190 with no unit. The reading taken is PS, giving 190 × 0.73549875 = 139.7447625 kW. Read as kW it would be 190 kW, 36% higher. The table's unit is not stated, so this is an estimate on the PS reading."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "400 Nm, from the article's second-generation engine table, for the February 2016 to August 2018 row."
+      },
+      "zeroToHundredKph": {
+        "value": 8.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-touran",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Touran",
+        "sourceNote": "From the article's second-generation engine table, in seconds, for the February 2016 to August 2018 row."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-touran-5t/hero.webp",
+    "alt": "Silver second-generation Volkswagen Touran MPV seen from the front three-quarter, parked on a forecourt beside other cars, with a blank white front number plate",
+    "width": 1600,
+    "height": 822,
+    "caption": "A second-generation (5T) Touran, the MQB-based car that replaced the first generation in 2015.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2018 Volkswagen Touran 1.6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Touran_1.6.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-touran"
+  ]
+}

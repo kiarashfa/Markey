@@ -1,0 +1,221 @@
+{
+  "id": "ferrari-f355-1994",
+  "name": "Ferrari F355",
+  "fullName": "Ferrari F355, 1994–1999",
+  "kind": "generation",
+  "parent": "ferrari-f355",
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1994,
+    "end": 1999
+  },
+  "bodyStyles": [
+    "coupe",
+    "targa",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Maurizio Corbi at Pininfarina",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2451,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f355",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "length": {
+      "value": 4249,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f355",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "width": {
+      "value": 1900,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f355",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "height": {
+      "value": 1171,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-f355",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "kerbWeight": {
+      "value": 1483,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-ferrari-f355",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "sourceNote": "The infobox's weight range of 3,270–3,300 lb, stored at its lowest value: 3,270 lb = 1,483.25 kg, stored as 1,483 kg (converted at 1 lb = 0.45359237 kg). The infobox does not say whether the figure is kerb or dry weight, or which body style it describes, so it is read here as kerb weight."
+    }
+  },
+  "trims": [
+    {
+      "id": "ferrari-f355-berlinetta",
+      "name": "Berlinetta (1994–1999)",
+      "productionYears": {
+        "start": 1994,
+        "end": 1999
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "six-speed manual; F1 automated manual from 1997",
+      "gears": 6,
+      "engine": {
+        "code": "F129 B/C",
+        "configuration": "V8 (90°)",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3495,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-f355",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+          "sourceNote": "Stated as 3,495 cc in the engine section, which gives the 348's 3,405 cc as the figure it was enlarged from."
+        }
+      },
+      "power": {
+        "value": 279.5,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "380 PS at 8,250 rpm, converted at 1 PS = 0.73549875 kW: 279.49 kW, stored as 279.5 kW."
+      },
+      "torque": {
+        "value": 363,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "363 Nm at 6,000 rpm, the article's own figure in newton-metres, not converted."
+      },
+      "zeroToHundredKph": {
+        "value": 4.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "0–100 km/h in 4.7 seconds, from the article's Berlinetta specification list, which also gives the 0–62 mph time. The 0–100 mph time in the same list is not converted."
+      },
+      "topSpeed": {
+        "value": 288,
+        "unit": "km/h",
+        "status": "conflicting-sources",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "Two top speeds in the article. A Car and Driver test, redline-limited, gives 179 mph, converted at 1 mph = 1.609344 km/h: 288.07 km/h, stored as 288 km/h; this is the measured figure recorded. The article's catalogue reference gives 295 km/h, described as past the redline limit. The two differ by about 2.4%. Neither is a manufacturer figure."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "ferrari-f355-gts",
+      "name": "GTS (1995–1999)",
+      "productionYears": {
+        "start": 1995,
+        "end": 1999
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "six-speed manual; F1 automated manual from 1997",
+      "gears": 6,
+      "engine": {
+        "code": "F129 B/C",
+        "configuration": "V8 (90°)",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3495,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-f355",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+          "sourceNote": "The article says the GTS's other specifications were identical to the Berlinetta's."
+        }
+      },
+      "power": {
+        "value": 279.5,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "The Berlinetta's 380 PS, converted at 1 PS = 0.73549875 kW: 279.5 kW. The article says the GTS's other specifications were identical to the Berlinetta's."
+      },
+      "torque": {
+        "value": 363,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-f355",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_F355",
+        "sourceNote": "The Berlinetta's 363 Nm, which the article says the GTS shares."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "ferrari-f355-spider",
+      "name": "Spider (1995–1999)",
+      "productionYears": {
+        "start": 1995,
+        "end": 1999
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "six-speed manual; F1 automated manual from 1997",
+      "gears": 6,
+      "engine": {
+        "code": "F129 B/C",
+        "configuration": "V8 (90°)",
+        "cylinders": 8
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-f355-1994/hero.webp",
+    "alt": "Red Ferrari F355 Berlinetta seen from the rear three-quarter, with its slatted engine cover, round tail lamps and five-spoke alloy wheels",
+    "width": 1600,
+    "height": 1003,
+    "caption": "A red F355 Berlinetta, showing the engine cover that the 5-valve V8 sits beneath.",
+    "credit": {
+      "author": "nakhon100",
+      "title": "File:Ferrari 355 (930042432) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_355_(930042432)_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/ferrari-f355-1994/gallery-1.webp",
+      "alt": "Silver Ferrari F355 Spider with its soft top down, seen from the rear three-quarter on a gravel drive beside a brick wall",
+      "width": 1200,
+      "height": 900,
+      "caption": "The Spider, the open version of the F355, built from 1995.",
+      "credit": {
+        "author": "The Car Spy",
+        "title": "File:1997 Ferrari F355 Spider - Flickr - The Car Spy (3).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Ferrari_F355_Spider_-_Flickr_-_The_Car_Spy_(3).jpg",
+        "licenseType": "cc-by",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-f355"]
+}

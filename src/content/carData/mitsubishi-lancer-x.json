@@ -1,0 +1,122 @@
+{
+  "id": "mitsubishi-lancer-x",
+  "name": "Mitsubishi Lancer X",
+  "fullName": "Mitsubishi Lancer X, 2007–2019",
+  "kind": "generation",
+  "parent": "mitsubishi-lancer",
+  "brandRef": "mitsubishi",
+  "productionYears": {
+    "start": 2007,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Omer Halilhodžić (2004); Norihiko Yoshimine",
+  "assembly": [
+    "Kurashiki, Japan",
+    "Catalão, Brazil",
+    "Fuzhou, China",
+    "Shah Alam, Malaysia"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2635,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "From the ninth-generation infobox."
+    },
+    "length": {
+      "value": 4570,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The pre-facelift sedan's length from the infobox. The article gives 4,625 mm for the sedan after the 2016 facelift and 4,585 mm for the Sportback hatchback, which are not used here."
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer"
+    },
+    "height": {
+      "value": 1490,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The sedan's height from the infobox. The Sportback is 1,515 mm and is not used here."
+    },
+    "kerbWeight": {
+      "value": 1230,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The infobox gives a range of 1,230–1,415 kg, and 1,570–1,593 kg for the Ralliart. The lowest figure of the main range is stored, and the range is recorded here. The article does not give the weighing standard."
+    }
+  },
+  "trims": [
+    {
+      "id": "lancer-x-2-0-pd-tdi",
+      "name": "2.0 PD-TDI (103 kW, Europe)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "BWC",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 103,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "103 kW, the article's figure for the Volkswagen-sourced 2.0-litre PD-TDI (engine code BWC) sold in Europe from 2007 to September 2010, as the article gives it in kW. The article gives no torque for it. The article's layout line gives front-wheel drive for the range, and the drive tag follows that."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer-x/hero.webp",
+    "alt": "Grey Mitsubishi Lancer X saloon seen from the front three-quarter in a car park, with the Mitsubishi emblem on the grille and alloy wheels with five spokes",
+    "width": 1600,
+    "height": 1054,
+    "caption": "A grey Lancer X saloon, the ninth-generation car that ran from 2007.",
+    "credit": {
+      "author": "IFCAR",
+      "title": "File:2012 Mitsubishi Lancer SE sedan -- 02-04-2012 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Mitsubishi_Lancer_SE_sedan_--_02-04-2012_2.jpg",
+      "licenseType": "public-domain"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mitsubishi-lancer"
+  ]
+}

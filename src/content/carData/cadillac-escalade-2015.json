@@ -1,0 +1,182 @@
+{
+  "id": "cadillac-escalade-2015",
+  "name": "Cadillac Escalade (GMT K2UL)",
+  "fullName": "Cadillac Escalade (GMT K2UL), 2015–2020",
+  "kind": "generation",
+  "parent": "cadillac-escalade",
+  "brandRef": "cadillac",
+  "generationCode": "GMT K2UL",
+  "predecessor": "cadillac-escalade-2007",
+  "productionYears": {
+    "start": 2015,
+    "end": 2020
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "segment": "suv-large",
+  "positioning": "luxury",
+  "designer": "Bob Boniface (exterior design director)",
+  "assembly": [
+    "Arlington, Texas, United States (Arlington Assembly)",
+    "Minsk, Belarus (Unison; Russian and CIS market vehicles)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 5144,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "202.5 in for the standard-length body, converted at 25.4 mm per inch (5,143.5 mm), rounded half up to whole mm. The ESV is 224.3 in."
+    },
+    "width": {
+      "value": 2045,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "80.5 in, converted at 25.4 mm per inch (2,044.7 mm), rounded to whole mm."
+    },
+    "height": {
+      "value": 1890,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "74.4 in for the standard-length body, converted at 25.4 mm per inch (1,889.76 mm), rounded to whole mm. The ESV is 74.0 in."
+    },
+    "wheelbase": {
+      "value": 2946,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "116.0 in for the standard-length body, converted at 25.4 mm per inch (2,946.4 mm), rounded to whole mm. The ESV is 130.0 in."
+    },
+    "kerbWeight": {
+      "value": 2649,
+      "unit": "kg",
+      "status": "verified",
+      "source": "nhtsa-cvs-2015-cadillac-escalade",
+      "sourceUrl": "https://vpic.nhtsa.dot.gov/api/vehicles/GetCanadianVehicleSpecifications/?Year=2015&Make=cadillac&units=Metric&format=json",
+      "sourceNote": "Not in the Wikipedia article. NHTSA's Canadian Vehicle Specifications give a curb weight of 2,649 kg for the standard-length model, the same in each model year from 2015 to 2020. The record for the ESV gives 2,740 kg. These are Canadian-market figures, so they may differ from a US-market car."
+    }
+  },
+  "trims": [
+    {
+      "id": "6-2-rwd-2015-2020",
+      "name": "6.2 L EcoTec3 V8, rear-wheel drive",
+      "productionYears": {
+        "start": 2015,
+        "end": 2020
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "Six-speed 6L80 at launch, eight-speed 8L90 from mid-2015, ten-speed 10L80 from 2018",
+      "engine": {
+        "code": "L86",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6200,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.2 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 313,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "420 hp for the EcoTec3 V8, which the article says is the only engine offered, converted at 1 hp = 0.745699872 kW (313.19 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 624,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "460 lb·ft for the EcoTec3 V8, converted at 1 lb·ft = 1.3558179483 N·m (623.68 N·m), rounded to whole N·m."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "6-2-awd-2015-2020",
+      "name": "6.2 L EcoTec3 V8, all-wheel drive",
+      "productionYears": {
+        "start": 2015,
+        "end": 2020
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "Six-speed 6L80 at launch, eight-speed 8L90 from mid-2015, ten-speed 10L80 from 2018",
+      "engine": {
+        "code": "L86",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6200,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.2 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 313,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "420 hp for the EcoTec3 V8, which the article says is the only engine offered, converted at 1 hp = 0.745699872 kW (313.19 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 624,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "460 lb·ft for the EcoTec3 V8, converted at 1 lb·ft = 1.3558179483 N·m (623.68 N·m), rounded to whole N·m."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/cadillac-escalade-2015/hero.webp",
+    "alt": "A white Cadillac Escalade ESV Platinum of the fourth generation, the extended-length body, seen from the front three-quarter angle with a chrome-trimmed grille and the Cadillac crest",
+    "width": 1600,
+    "height": 795,
+    "caption": "The extended ESV body, pictured in 2018 Platinum trim: 130 inches of wheelbase against 116 on the standard car.",
+    "credit": {
+      "author": "Kevauto",
+      "title": "File:2018 Cadillac Escalade ESV Platinum front 4.6.19.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Cadillac_Escalade_ESV_Platinum_front_4.6.19.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-cadillac-escalade",
+    "nhtsa-cvs-2015-cadillac-escalade"
+  ]
+}

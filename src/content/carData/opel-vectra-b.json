@@ -1,0 +1,144 @@
+{
+  "id": "opel-vectra-b",
+  "name": "Opel Vectra B",
+  "fullName": "Opel Vectra B, 1995–2002",
+  "kind": "generation",
+  "parent": "opel-vectra",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1995,
+    "end": 2002
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Hans Seer",
+  "assembly": [
+    "Antwerp, Belgium",
+    "Luton, England",
+    "São Caetano do Sul, Brazil",
+    "6th of October City, Egypt"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4480,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The infobox's length for the saloon and hatchback. The article gives 4,490 mm for the estate, which is not used here; the saloon and hatchback figure is the generation default."
+    },
+    "width": {
+      "value": 1710,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "height": {
+      "value": 1420,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "wheelbase": {
+      "value": 2640,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "kerbWeight": {
+      "value": 1270,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The infobox gives a range of 1,270–1,325 kg. The lowest figure is stored at generation level, and the range is recorded here. The article does not say which variant or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "vectra-b-2-0-family-ii",
+      "name": "2.0 Family II (136 PS, 100.03 kW)",
+      "productionYears": {
+        "start": 1995,
+        "end": 2002
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 100.02783,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "136 PS, the article's figure for the 2.0-litre Family II engine, converted at 1 PS = 0.73549875 kW (136 × 0.73549875 = 100.02783 kW). The article gives no production years for the engine, so the trim is shown across the generation's run."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-b-2-5-v6",
+      "name": "2.5 V6 (170 PS, 125.03 kW)",
+      "productionYears": {
+        "start": 1995,
+        "end": 2002
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6
+      },
+      "power": {
+        "value": 125.0347875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "170 PS, the article's figure for the top-of-the-line 2.5-litre V6, converted at 1 PS = 0.73549875 kW (170 × 0.73549875 = 125.0347875 kW). The article gives no production years for the engine, so the trim is shown across the generation's run."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-vectra-b/hero.webp",
+    "alt": "Silver Vauxhall Vectra B hatchback seen from the front three-quarter, with a blank white front number plate and a Vauxhall griffin badge on the grille",
+    "width": 1600,
+    "height": 755,
+    "caption": "The Vectra B in its British Vauxhall form. Across Europe the same car was sold under the Opel badge.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2001 Vauxhall Vectra Club 1.8 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Vauxhall_Vectra_Club_1.8_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-vectra"
+  ]
+}

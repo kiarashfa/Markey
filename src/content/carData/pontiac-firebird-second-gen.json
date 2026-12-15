@@ -1,0 +1,247 @@
+{
+  "id": "pontiac-firebird-second-gen",
+  "name": "Pontiac Firebird (second generation)",
+  "fullName": "Pontiac Firebird (second generation), 1970–1981",
+  "kind": "generation",
+  "parent": "pontiac-firebird",
+  "brandRef": "pontiac",
+  "productionYears": {
+    "start": 1970,
+    "end": 1981
+  },
+  "predecessor": "pontiac-firebird-first-gen",
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Bill Porter",
+  "assembly": [
+    "Norwood, Ohio, United States (1970–1981)",
+    "Van Nuys, California, United States (1970–1971, 1978–1981)"
+  ],
+  "trims": [
+    {
+      "id": "250-inline-six-1970",
+      "name": "250 inline-six (1970)",
+      "productionYears": {
+        "start": 1970,
+        "end": 1970
+      },
+      "engine": {
+        "code": "L22",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 115.58348,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "155 hp, the 1970 base engine, brake horsepower as rated before GM's 1971 change to net ratings, converted at 1 hp = 0.745699872 kW: 115.58348 kW. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 114.0 kW, 1.4% lower."
+      }
+    },
+    {
+      "id": "455-trans-am-1973",
+      "name": "455 Trans Am, L75 (1973)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1973
+      },
+      "engine": {
+        "code": "L75",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 186.42497,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "250 hp at 4,000 rpm, from the article's text, converted at 1 hp = 0.745699872 kW: 186.42497 kW. The article's 1973 engine table labels this L75 as 400 cubic inches, but its text gives 455; the text is followed here. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 183.9 kW, 1.4% lower."
+      },
+      "torque": {
+        "value": 502,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "370 lb·ft at 2,800 rpm, converted at 1 lb·ft = 1.3558179483 N·m: 501.65 N·m, stored rounded to 502 N·m."
+      }
+    },
+    {
+      "id": "455-sd-1973",
+      "name": "455 SD, LS2 (1973)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1973
+      },
+      "engine": {
+        "code": "LS2",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 216.25296,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "290 hp at 4,000 rpm, from the article's text, converted at 1 hp = 0.745699872 kW: 216.25296 kW. The article's engine table gives a 290 to 310 hp range for this engine; the text says the early 310 hp rating was reduced by camshaft changes for emissions, so the later figure is used. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 213.3 kW, 1.4% lower."
+      },
+      "torque": {
+        "value": 536,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "395 lb·ft at 3,600 rpm, converted at 1 lb·ft = 1.3558179483 N·m: 535.55 N·m, stored rounded to 536 N·m."
+      },
+      "mass": {
+        "value": 1746,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "Curb weight of 3,850 lb, converted at 1 lb = 0.45359237 kg: 1,746.33 kg, stored rounded to 1,746 kg. The article's sentence reads 'the 1974 model year; actually 1973', so the figure is attached to this 1973 trim."
+      }
+    },
+    {
+      "id": "400-w72-1978",
+      "name": "400 W72 T/A 6.6 (1978)",
+      "productionYears": {
+        "start": 1978,
+        "end": 1978
+      },
+      "engine": {
+        "code": "W72",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 164.05397,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird-second-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+        "sourceNote": "220 hp, the figure the article gives for the W72 in 1978, converted at 1 hp = 0.745699872 kW: 164.05397 kW. The article also reports 1979 National Hot Rod Association dyno testing at 260 to 280 net hp; that is a different year and a different test, so it is not used here. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 161.8 kW, 1.4% lower."
+      },
+      "dimensions": {
+        "wheelbase": {
+          "value": 2748,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+          "sourceNote": "108.2 in, converted at 25.4 mm per in: 2,748.28 mm, stored rounded to 2,748 mm. Infobox figure labelled 1978; it describes 1978 cars generally, not only the W72 Trans Am."
+        },
+        "length": {
+          "value": 4999,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+          "sourceNote": "196.8 in, converted at 25.4 mm per in: 4,998.72 mm, stored rounded to 4,999 mm. Infobox figure labelled 1978."
+        },
+        "width": {
+          "value": 1864,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+          "sourceNote": "73.4 in, converted at 25.4 mm per in: 1,864.36 mm, stored rounded to 1,864 mm. Infobox figure labelled 1978."
+        },
+        "height": {
+          "value": 1252,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird-second-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+          "sourceNote": "49.3 in, converted at 25.4 mm per in: 1,252.22 mm, stored rounded to 1,252 mm. Infobox figure labelled 1978."
+        }
+      }
+    },
+    {
+      "id": "301-turbo-1980",
+      "name": "301 Turbo, LU8 (1980)",
+      "productionYears": {
+        "start": 1980,
+        "end": 1980
+      },
+      "engine": {
+        "code": "LU8",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 156.59697,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+        "sourceNote": "210 hp, from the 1980 row of the engine table, converted at 1 hp = 0.745699872 kW: 156.59697 kW. The article gives this figure in its engine table only, not in its running text. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 154.5 kW, 1.4% lower."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/pontiac-firebird-second-gen/hero.webp",
+    "alt": "Black 1978 Pontiac Firebird Trans Am with gold bird decals across the hood and 'T/A 6.6' lettering on the hood scoop, seen from the front three-quarter",
+    "width": 1600,
+    "height": 1065,
+    "caption": "A 1978 Trans Am with the W72 'T/A 6.6' 400: the car's late-second-generation grille and block-style decals.",
+    "credit": {
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "title": "File:1978 Pontiac Trans Am (20229803048).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1978_Pontiac_Trans_Am_(20229803048).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/pontiac-firebird-second-gen/gallery-1.webp",
+      "alt": "Yellow 1975 Pontiac Firebird Esprit with a white roof, seen from the front three-quarter at a car show",
+      "width": 1200,
+      "height": 721,
+      "caption": "A 1975 Esprit, from the year the rear window was enlarged to wrap further around the body.",
+      "credit": {
+        "author": "Bob Adams from Amanzimtoti, South Africa",
+        "title": "File:1975 Pontiac Firebird Esprit (24375692873).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1975_Pontiac_Firebird_Esprit_(24375692873).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-pontiac-firebird-second-generation",
+    "wikipedia-pontiac-firebird"
+  ]
+}

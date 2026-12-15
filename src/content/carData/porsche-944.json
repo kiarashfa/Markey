@@ -1,0 +1,22 @@
+{
+  "id": "porsche-944",
+  "name": "Porsche 944",
+  "fullName": "Porsche 944, 1982–1991",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1982,
+    "end": 1991
+  },
+  "segment": "s-segment",
+  "designer": "Harm Lagaay",
+  "assembly": [
+    "Neckarsulm, Germany",
+    "Stuttgart, Germany"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-944"]
+}

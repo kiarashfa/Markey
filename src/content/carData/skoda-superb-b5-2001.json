@@ -91,12 +91,12 @@
         "sourceNote": "The engine table gives 150 hp at 5,700 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 111.85 kW. Read as PS (1 PS = 0.73549875 kW) it would be 110.32 kW, about 1.4% lower."
       },
       "torque": {
-        "value": 210.16,
+        "value": 210,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "Published as 155 lb·ft at 1,750 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 210.16 Nm."
+        "sourceNote": "Published as 155 lb·ft at 1,750 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 210 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "zeroToHundredKph": {
         "value": 9.5,
@@ -107,12 +107,12 @@
         "sourceNote": "The engine table gives 0 to 100 km/h in 9.5 s."
       },
       "topSpeed": {
-        "value": 215.65,
+        "value": 216,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "The engine table gives 134 mph, converted at 1 mile = 1.609344 km, giving 215.7 km/h. This is a speed converted between units, not a different test."
+        "sourceNote": "The engine table gives 134 mph, converted at 1 mile = 1.609344 km, giving 216 km/h. This is a speed converted between units, not a different test. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "frontalArea": {
         "value": 2.17,
@@ -152,12 +152,12 @@
         "sourceNote": "The engine table gives 190 hp at 6,000 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 141.68 kW. Read as PS (1 PS = 0.73549875 kW) it would be 139.75 kW, about 1.4% lower."
       },
       "torque": {
-        "value": 280.65,
+        "value": 281,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "Published as 207 lb·ft at 3,200 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 280.65 Nm."
+        "sourceNote": "Published as 207 lb·ft at 3,200 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 281 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "zeroToHundredKph": {
         "value": 8.0,
@@ -168,12 +168,12 @@
         "sourceNote": "The engine table gives 0 to 100 km/h in 8.0 s."
       },
       "topSpeed": {
-        "value": 236.57,
+        "value": 237,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "The engine table gives 147 mph, converted at 1 mile = 1.609344 km, giving 236.6 km/h. This is a speed converted between units, not a different test."
+        "sourceNote": "The engine table gives 147 mph, converted at 1 mile = 1.609344 km, giving 237 km/h. This is a speed converted between units, not a different test. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "frontalArea": {
         "value": 2.17,
@@ -213,12 +213,12 @@
         "sourceNote": "The engine table gives 114 hp at 4,000 rpm, with no PS or mechanical qualifier. Read as mechanical hp (1 hp = 0.745699872 kW), which gives 85.01 kW. Read as PS it would be 83.85 kW, about 1.4% lower."
       },
       "torque": {
-        "value": 284.72,
+        "value": 285,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "Published as 210 lb·ft at 1,900 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 284.72 Nm."
+        "sourceNote": "Published as 210 lb·ft at 1,900 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 285 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "zeroToHundredKph": {
         "value": 12.3,
@@ -229,12 +229,12 @@
         "sourceNote": "The engine table gives 0 to 100 km/h in 12.3 s."
       },
       "topSpeed": {
-        "value": 191.52,
+        "value": 192,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-skoda-superb",
         "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
-        "sourceNote": "The engine table gives 119 mph, converted at 1 mile = 1.609344 km, giving 191.5 km/h. This is a speed converted between units, not a different test."
+        "sourceNote": "The engine table gives 119 mph, converted at 1 mile = 1.609344 km, giving 192 km/h. This is a speed converted between units, not a different test. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "frontalArea": {
         "value": 2.17,

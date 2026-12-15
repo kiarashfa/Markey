@@ -1,0 +1,18 @@
+{
+  "id": "ford-transit",
+  "name": "Ford Transit",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 1965,
+    "end": null
+  },
+  "fullName": "Ford Transit, 1965–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-transit"
+  ]
+}

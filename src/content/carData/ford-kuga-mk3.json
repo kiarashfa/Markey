@@ -1,0 +1,101 @@
+{
+  "id": "ford-kuga-mk3",
+  "name": "Ford Kuga",
+  "fullName": "Ford Kuga Mk3 (C482), 2019–present",
+  "kind": "generation",
+  "parent": "ford-kuga",
+  "brandRef": "ford",
+  "generationCode": "C482",
+  "productionYears": {
+    "start": 2019,
+    "end": null
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "hybrid",
+    "phev",
+    "mild-hybrid"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "designer": "Andrew Bazinski; Christopher Giroux, Nedzad Mujcinovic and Jordan Demkiw (facelift)",
+  "assembly": [
+    "Spain: Valencia",
+    "Germany: Cologne",
+    "China: Chongqing",
+    "Taiwan: Zhongli, Taoyuan",
+    "United States: Louisville, Kentucky (as the Escape)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4531,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "Lowest of the article's figures, 4,531 mm. The article gives a range of 4,531–4,541 mm across variants."
+    },
+    "width": {
+      "value": 1838,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "Lowest of the article's figures, 1,838 mm. The article gives a range of 1,838–1,856 mm across variants."
+    },
+    "height": {
+      "value": 1694,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "Lowest of the article's figures, 1,694 mm. The article gives a range of 1,694–1,703 mm across variants."
+    },
+    "wheelbase": {
+      "value": 2690,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1591,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,591 kg. The published range is 1,591–1,716 kg."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/ford-kuga-mk3/hero.webp",
+    "alt": "White Ford Kuga third-generation plug-in hybrid SUV seen from the front three-quarter angle, with a chrome-slatted grille and dark alloy wheels, parked in a car park",
+    "width": 1600,
+    "height": 903,
+    "caption": "The third-generation Kuga, on the C2 platform it shares with the Focus, in its plug-in hybrid form.",
+    "credit": {
+      "author": "Alexander Migl",
+      "title": "File:Ford Kuga (third generation) PHEV IMG 3320.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_Kuga_(third_generation)_PHEV_IMG_3320.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-kuga"
+  ]
+}

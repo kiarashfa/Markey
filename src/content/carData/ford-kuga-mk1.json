@@ -1,0 +1,119 @@
+{
+  "id": "ford-kuga-mk1",
+  "name": "Ford Kuga",
+  "fullName": "Ford Kuga Mk1 (C394), 2008–2013",
+  "kind": "generation",
+  "parent": "ford-kuga",
+  "brandRef": "ford",
+  "generationCode": "C394",
+  "productionYears": {
+    "start": 2008,
+    "end": 2013
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "assembly": [
+    "Germany: Saarlouis"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4443,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one length for the generation."
+    },
+    "width": {
+      "value": 1842,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one width for the generation."
+    },
+    "height": {
+      "value": 1710,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one height for the generation."
+    },
+    "wheelbase": {
+      "value": 2690,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1613,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-ford-kuga",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+      "sourceNote": "The article gives one weight, 1,613 kg, without saying kerb or dry, so the basis is unknown. It also gives no variant for it."
+    }
+  },
+  "trims": [
+    {
+      "id": "2-0-duratorq-163-awd",
+      "name": "2.0 Duratorq 163 PS AWD",
+      "productionYears": {
+        "start": 2008,
+        "end": 2013
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "power": {
+        "value": 119.88629625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-kuga",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Kuga",
+        "sourceNote": "163 PS, converted at 1 PS = 0.73549875 kW. The article gives this output for the AWD and PowerShift models. The years are the generation's production span, since the article gives none for this variant."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-kuga-mk1/hero.webp",
+    "alt": "Grey Ford Kuga first-generation SUV with silver roof rails, seen from the front three-quarter angle on a tree-lined street, with a Ford badge on the grille",
+    "width": 1600,
+    "height": 928,
+    "caption": "A first-generation Kuga, with roof rails and the Ford oval on the grille.",
+    "credit": {
+      "author": "EurovisionNim",
+      "title": "File:2012 Ford Kuga (TE) Trend AWD wagon (2018-08-31) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Ford_Kuga_(TE)_Trend_AWD_wagon_(2018-08-31)_01.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-kuga"
+  ]
+}

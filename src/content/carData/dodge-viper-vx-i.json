@@ -1,0 +1,395 @@
+{
+  "id": "dodge-viper-vx-i",
+  "name": "Dodge Viper (VX I)",
+  "fullName": "Dodge Viper (VX I), 2013–2017",
+  "kind": "generation",
+  "parent": "dodge-viper",
+  "brandRef": "dodge",
+  "generationCode": "VX I",
+  "productionYears": {
+    "start": 2013,
+    "end": 2017
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Scott Krugger",
+  "assembly": [
+    "Conner Avenue Assembly, Detroit, Michigan, United States"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4463,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-vx-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "sourceNote": "175.7 in, converted at 25.4 mm per inch (4,462.78 mm), rounded to whole mm."
+    },
+    "width": {
+      "value": 1941,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-vx-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "sourceNote": "76.4 in, converted at 25.4 mm per inch (1,940.56 mm), rounded to whole mm."
+    },
+    "height": {
+      "value": 1247,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-vx-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "sourceNote": "49.1 in, converted at 25.4 mm per inch (1,247.14 mm), rounded to whole mm."
+    },
+    "wheelbase": {
+      "value": 2512,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-vx-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "sourceNote": "98.9 in, converted at 25.4 mm per inch (2,512.06 mm), rounded to whole mm."
+    }
+  },
+  "trims": [
+    {
+      "id": "srt-viper-2013-2014",
+      "name": "SRT Viper (2013–2014)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2014
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec TR-6060 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWF/EWG",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8382,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-vx-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+          "sourceNote": "Stated as 8,382 cc in the article's engine paragraph. The infobox rounds it to 8.4 L."
+        }
+      },
+      "power": {
+        "value": 477,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "640 hp in 2013 and 2014, converted at 1 hp = 0.745699872 kW (477.25 kW), rounded to whole kW. The article raised this by 5 hp in 2015, which is recorded on the next trim."
+      },
+      "torque": {
+        "value": 813,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "600 lb·ft at 4,950 rpm, converted at 1 lb·ft = 1.3558179483 N·m (813.49 N·m), rounded to whole N·m. The article gives this for the V10 in every trim."
+      },
+      "mass": {
+        "value": 1521,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "3,354 lb for the base car in the infobox, converted at 0.45359237 kg per lb (1,521.2 kg), rounded to whole kg. Not dated by model year in the article."
+      },
+      "topSpeed": {
+        "value": 332,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "206 mph, the article's figure for the standard car, converted at 1 mph = 1.609344 km/h (331.52 km/h), rounded to whole km/h."
+      },
+      "dragCoefficient": {
+        "value": 0.364,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper",
+        "sourceNote": "The main Dodge Viper article gives a drag coefficient of 0.364 for the fifth-generation body. The VX I article gives 0.37 for the standard car. The two agree to the rounding of the second figure."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "srt-viper-2015-2017",
+      "name": "SRT Viper (2015–2017)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2017
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec TR-6060 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWF/EWG",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8382,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-vx-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+          "sourceNote": "Stated as 8,382 cc in the article's engine paragraph. The infobox rounds it to 8.4 L."
+        }
+      },
+      "power": {
+        "value": 481,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "645 hp from 2015, after the article's 5 hp increase, converted at 1 hp = 0.745699872 kW (480.97 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 813,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "600 lb·ft at 4,950 rpm, converted at 1 lb·ft = 1.3558179483 N·m (813.49 N·m), rounded to whole N·m. The article gives this for the V10 in every trim."
+      },
+      "mass": {
+        "value": 1521,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "3,354 lb for the base car in the infobox, converted at 0.45359237 kg per lb (1,521.2 kg), rounded to whole kg. Not dated by model year in the article."
+      },
+      "topSpeed": {
+        "value": 332,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "206 mph, the article's figure for the standard car, converted at 1 mph = 1.609344 km/h (331.52 km/h), rounded to whole km/h."
+      },
+      "dragCoefficient": {
+        "value": 0.364,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper",
+        "sourceNote": "The main Dodge Viper article gives a drag coefficient of 0.364 for the fifth-generation body. The VX I article gives 0.37 for the standard car. The two agree to the rounding of the second figure."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "srt-viper-gts-2013-2014",
+      "name": "SRT Viper GTS (2013–2014)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2014
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec TR-6060 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWF/EWG",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8382,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-vx-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+          "sourceNote": "Stated as 8,382 cc in the article's engine paragraph. The infobox rounds it to 8.4 L."
+        }
+      },
+      "power": {
+        "value": 477,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "640 hp in 2013 and 2014, converted at 1 hp = 0.745699872 kW (477.25 kW), rounded to whole kW. The article gives the same engine for the GTS."
+      },
+      "torque": {
+        "value": 813,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "600 lb·ft at 4,950 rpm, converted at 1 lb·ft = 1.3558179483 N·m (813.49 N·m), rounded to whole N·m. The article gives this for the V10 in every trim."
+      },
+      "mass": {
+        "value": 1556,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "3,431 lb for the GTS in the infobox, converted at 0.45359237 kg per lb (1,556.2 kg), rounded to whole kg. The infobox gives the same weight for the ACR."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "srt-viper-gts-2015-2017",
+      "name": "SRT Viper GTS (2015–2017)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2017
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec TR-6060 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWF/EWG",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8382,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-vx-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+          "sourceNote": "Stated as 8,382 cc in the article's engine paragraph. The infobox rounds it to 8.4 L."
+        }
+      },
+      "power": {
+        "value": 481,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "645 hp from 2015, after the article's 5 hp increase, converted at 1 hp = 0.745699872 kW (480.97 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 813,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "600 lb·ft at 4,950 rpm, converted at 1 lb·ft = 1.3558179483 N·m (813.49 N·m), rounded to whole N·m. The article gives this for the V10 in every trim."
+      },
+      "mass": {
+        "value": 1556,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "3,431 lb for the GTS in the infobox, converted at 0.45359237 kg per lb (1,556.2 kg), rounded to whole kg. The infobox gives the same weight for the ACR."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "srt-viper-acr-2016-2017",
+      "name": "SRT Viper ACR (2016–2017)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2017
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec TR-6060 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWF/EWG",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8382,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-vx-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+          "sourceNote": "Stated as 8,382 cc in the article's engine paragraph. The infobox rounds it to 8.4 L."
+        }
+      },
+      "power": {
+        "value": 481,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "645 hp at 6,200 rpm, the same output as the other trims, converted at 1 hp = 0.745699872 kW (480.97 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 813,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "600 lb·ft at 5,000 rpm, converted at 1 lb·ft = 1.3558179483 N·m (813.49 N·m), rounded to whole N·m. The article gives this for the V10 in every trim."
+      },
+      "mass": {
+        "value": 1556,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "3,431 lb for the GTS and ACR in the infobox, converted at 0.45359237 kg per lb (1,556.2 kg), rounded to whole kg."
+      },
+      "topSpeed": {
+        "value": 285,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "177 mph with the ACR Extreme Aero Package fitted, converted at 1 mph = 1.609344 km/h (284.85 km/h), rounded to whole km/h. The article gives no top speed for the ACR without that package."
+      },
+      "dragCoefficient": {
+        "value": 0.54,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-vx-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+        "sourceNote": "0.54 with the ACR Extreme Aero Package fitted, which the article gives as the reason for the lower top speed. The article gives 0.37 for the standard Viper. The figure does not describe the ACR without the package."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/dodge-viper-vx-i/hero.webp",
+    "alt": "A yellow Dodge Viper ACR coupé with black and red stripes and a large carbon-fibre rear wing, seen from the front three-quarter angle",
+    "width": 1600,
+    "height": 1025,
+    "caption": "The 2016 ACR with the Extreme Aero Package fitted: the setup whose top speed the article gives as 177 mph.",
+    "credit": {
+      "author": "MercurySable99",
+      "title": "File:2016 Dodge Viper ACR with Extreme Aero package, front left, 06-16-2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Dodge_Viper_ACR_with_Extreme_Aero_package,_front_left,_06-16-2024.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dodge-viper-vx-i",
+    "wikipedia-dodge-viper"
+  ]
+}

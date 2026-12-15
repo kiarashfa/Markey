@@ -1,0 +1,155 @@
+{
+  "id": "dodge-viper-sr-i",
+  "name": "Dodge Viper (SR I)",
+  "fullName": "Dodge Viper (SR I), 1992–1995",
+  "kind": "generation",
+  "parent": "dodge-viper",
+  "brandRef": "dodge",
+  "generationCode": "SR I",
+  "productionYears": {
+    "start": 1992,
+    "end": 1995
+  },
+  "bodyStyles": [
+    "roadster"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Tom Gale",
+  "assembly": [
+    "New Mack Assembly, Detroit, Michigan, United States"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4450,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-sr-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "width": {
+      "value": 1920,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-sr-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "height": {
+      "value": 1120,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-sr-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "wheelbase": {
+      "value": 2446,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-sr-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "kerbWeight": {
+      "value": 1490,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-sr-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+      "sourceNote": "The article gives a curb weight of 1,490 kg, published in kilograms, so no conversion."
+    }
+  },
+  "trims": [
+    {
+      "id": "rt-10-roadster-1992-1995",
+      "name": "RT/10 roadster (1992–1995)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1995
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed BorgWarner T56 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWA",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8000,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-sr-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+          "sourceNote": "8.0 L as stated in the article (488.1 cu in, which is 7,999.6 cc), recorded as 8,000 cc."
+        }
+      },
+      "power": {
+        "value": 298,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-sr-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+        "sourceNote": "400 hp at 4,600 rpm, converted at 1 hp = 0.745699872 kW (298.28 kW), rounded to whole kW. Mechanical horsepower, the unit the article's own conversion uses."
+      },
+      "torque": {
+        "value": 630,
+        "unit": "Nm",
+        "status": "conflicting-sources",
+        "source": "wikipedia-dodge-viper-sr-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+        "sourceNote": "The same article gives two torque figures. The infobox gives 465 lb·ft, which converts to 630.455 N·m and is recorded here, rounded to whole N·m, as the article's specification figure. The engine paragraph gives 450 lb·ft at 3,600 rpm, cited to a 1992 Road & Track road test, which would be 610 N·m. The two differ by 3%. Neither figure is attributed to the manufacturer."
+      },
+      "mass": {
+        "value": 1490,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-sr-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+        "sourceNote": "Curb weight of 1,490 kg, published in kilograms."
+      },
+      "topSpeed": {
+        "value": 262,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-sr-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_I)",
+        "sourceNote": "A maximum speed of 163 mph, measured in a Car and Driver test that the article reports, converted at 1 mph = 1.609344 km/h (262.32 km/h), rounded to whole km/h. A single magazine test, not a manufacturer figure."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/dodge-viper-sr-i/hero.webp",
+    "alt": "A yellow Dodge Viper RT/10 roadster seen from the front three-quarter angle, with its roof partly down and the Viper badge on the nose",
+    "width": 1600,
+    "height": 949,
+    "caption": "The RT/10 that went on sale in January 1992: a canvas roof, zipped vinyl windows and no airbags.",
+    "credit": {
+      "author": "Alexander-93",
+      "title": "File:Dodge Viper RT-10 1X7A6634.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_Viper_RT-10_1X7A6634.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dodge-viper-sr-i",
+    "wikipedia-dodge-viper"
+  ]
+}

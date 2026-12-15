@@ -1,0 +1,123 @@
+{
+  "id": "citroen-berlingo-third",
+  "name": "Citroën Berlingo",
+  "fullName": "Citroën Berlingo third generation, 2018–present",
+  "kind": "generation",
+  "parent": "citroen-berlingo",
+  "brandRef": "citroen",
+  "generationCode": "K9",
+  "productionYears": {
+    "start": 2018,
+    "end": null
+  },
+  "bodyStyles": [
+    "van",
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "bev"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "designer": "Gilles Vidal",
+  "assembly": [
+    "Spain: Vigo",
+    "Portugal: Mangualde",
+    "United Kingdom: Ellesmere Port",
+    "Turkey: Bursa",
+    "Algeria: Oran"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4403,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "Lowest of the article's range, 4,403–4,753 mm, across body lengths and versions."
+    },
+    "width": {
+      "value": 1848,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "The article's single width figure for the generation."
+    },
+    "height": {
+      "value": 1796,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "Lowest of the article's range, 1,796–1,860 mm, across roof heights and versions."
+    },
+    "wheelbase": {
+      "value": 2785,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-citroen-berlingo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+      "sourceNote": "Lowest of the article's range, 2,785–2,975 mm, across versions."
+    }
+  },
+  "trims": [
+    {
+      "id": "e-berlingo-electric",
+      "name": "ë-Berlingo electric",
+      "productionYears": {
+        "start": 2021,
+        "end": null
+      },
+      "engine": {
+        "configuration": "single motor",
+        "aspiration": "electric"
+      },
+      "drivetrain": "fwd",
+      "powertrain": "bev",
+      "power": {
+        "value": 100.04783,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "136 PS, the article's figure for the electric motor, converted at 1 PS = 0.73549875 kW. This is a single motor and is not summed with any other."
+      },
+      "batteryCapacity": {
+        "value": 50,
+        "unit": "kWh",
+        "status": "estimated",
+        "source": "wikipedia-citroen-berlingo",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo",
+        "sourceNote": "The article gives the battery as 50/52 kWh without saying whether either figure is usable or gross. The lower figure is stored. The article's infobox range for the electric range belongs to a different vehicle and is not used."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-berlingo-third/hero.webp",
+    "alt": "White third-generation Citroën Berlingo passenger van with roof rails and grey-trimmed wheels, seen from the front three-quarter angle on a grass verge",
+    "width": 1600,
+    "height": 904,
+    "caption": "A third-generation Berlingo, the passenger version with roof rails. It is built on the EMP2 platform.",
+    "credit": {
+      "author": "Alexander-93",
+      "title": "File:Citroën Berlingo III IMG 9227.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Berlingo_III_IMG_9227.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-berlingo"
+  ]
+}

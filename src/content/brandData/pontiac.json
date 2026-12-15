@@ -1,0 +1,24 @@
+{
+  "id": "pontiac",
+  "name": "Pontiac",
+  "countryOfOrigin": "United States",
+  "founded": 1926,
+  "defunct": 2010,
+  "logo": {
+    "src": "/images/brands/pontiac.webp",
+    "alt": "The Pontiac arrowhead badge: a red arrowhead inside a chrome frame, above the grey PONTIAC wordmark",
+    "width": 1200,
+    "height": 675,
+    "credit": {
+      "title": "File:Pontiac automobile logo.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontiac_automobile_logo.png",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "Displayed unmodified to identify the marque's cars, editorially and without any suggestion of endorsement or affiliation. Commons records the file as public domain for copyright purposes and carries a trademark notice; the basis for display here is trademark nominative use, not a copyright licence."
+    }
+  },
+  "accentColor": "#A52E43",
+  "accentColorNote": "Sampled from the badge artwork itself (the logo raster stored on this site): the mean of the 6,593 red-dominant pixels, 0.8% of the image, in the arrowhead's red fill. The fill is a gradient, so this is an average of its shades, not a published brand colour.",
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-pontiac-automobile", "commons-file-pontiac-automobile-logo-png"]
+}

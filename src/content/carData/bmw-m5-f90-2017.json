@@ -25,36 +25,36 @@
   "designer": "Seungmo Lim",
   "dimensions": {
     "length": {
-      "value": 4964.94,
+      "value": 4965,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-bmw-m5",
       "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
-      "sourceNote": "Published as 195.47 in, converted at 1 in = 25.4 mm. The article takes the figure from a BMW Blog comparison."
+      "sourceNote": "Published as 195.47 in, converted at 1 in = 25.4 mm. The article takes the figure from a BMW Blog comparison. Stored rounded to a whole mm, the precision of the published figure."
     },
     "width": {
-      "value": 1902.97,
+      "value": 1903,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-bmw-m5",
       "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
-      "sourceNote": "Published as 74.92 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 74.92 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "height": {
-      "value": 1472.95,
+      "value": 1473,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-bmw-m5",
       "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
-      "sourceNote": "Published as 57.99 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 57.99 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "wheelbase": {
-      "value": 2981.96,
+      "value": 2982,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-bmw-m5",
       "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M5",
-      "sourceNote": "Published as 117.4 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 117.4 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     }
   },
   "trims": [

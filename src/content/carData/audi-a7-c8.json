@@ -1,0 +1,324 @@
+{
+  "id": "audi-a7-c8",
+  "name": "Audi A7",
+  "fullName": "Audi A7, 2018–2025",
+  "kind": "generation",
+  "parent": "audi-a7",
+  "brandRef": "audi",
+  "generationCode": "4K8",
+  "productionYears": {
+    "start": 2018,
+    "end": 2025
+  },
+  "bodyStyles": [
+    "liftback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "mild-hybrid",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "e-segment",
+  "positioning": "premium",
+  "designer": "Sebastiano Russo",
+  "assembly": [
+    "Neckarsulm, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4969,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+      "sourceNote": "The liftback's length from the second-generation infobox. The article gives 5,095 mm for the China-built A7L sedan, which is a different body and market and is not used here."
+    },
+    "width": {
+      "value": 1926,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7"
+    },
+    "height": {
+      "value": 1422,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7"
+    },
+    "wheelbase": {
+      "value": 2926,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+      "sourceNote": "The liftback's wheelbase. The article gives 3,024 mm for the China-built A7L sedan, which is not used here."
+    },
+    "kerbWeight": {
+      "value": 1890,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+      "sourceNote": "The second-generation infobox's single weight figure. It does not name the variant, the weighing standard or the market."
+    }
+  },
+  "trims": [
+    {
+      "id": "audi-a7-c8-2-0-tfsi-45",
+      "name": "2.0 TFSI 45 (252 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2025
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1995,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 185.345685,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "252 PS, the article's figure for the 45 TFSI, converted at 1 PS = 0.73549875 kW (252 × 0.73549875 = 185.345685 kW). The same table row covers the 45 TFSI quattro with identical figures; the trim is tagged front-wheel drive as the base car."
+      },
+      "torque": {
+        "value": 370,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "370 Nm at 1,600–4,500 rpm, from the article's petrol engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c8-3-0-tfsi-55-quattro",
+      "name": "3.0 TFSI 55 quattro (340 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2025
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2995,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 250.069575,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "340 PS at 5,000–6,400 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (340 × 0.73549875 = 250.069575 kW). The article's separate 55 TFSI quattro S line row adds a 48-volt mild-hybrid system with the same output; that variant is not stored as its own trim."
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "500 Nm at 1,370–4,500 rpm, from the article's petrol engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c8-3-0-tdi-50-quattro",
+      "name": "3.0 TDI 50 quattro (286 PS)",
+      "productionYears": {
+        "start": 2018,
+        "end": 2025
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2967,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's diesel engine table."
+        }
+      },
+      "power": {
+        "value": 210.352643,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "286 PS at 3,750–4,000 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (286 × 0.73549875 = 210.352643 kW)."
+      },
+      "torque": {
+        "value": 600,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "600 Nm at 2,250–3,250 rpm, from the article's diesel engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's diesel engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's diesel engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c8-s7-2-9-tfsi",
+      "name": "S7 2.9 TFSI quattro (450 PS)",
+      "productionYears": {
+        "start": 2019,
+        "end": 2025
+      },
+      "drivetrain": "awd",
+      "powertrain": "mild-hybrid",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2894,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 330.974437,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "450 PS, the article's figure, converted at 1 PS = 0.73549875 kW (450 × 0.73549875 = 330.974437 kW). The engine has a 48-volt mild-hybrid system."
+      },
+      "torque": {
+        "value": 600,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "600 Nm, from the article's petrol engine table. The table gives no rpm for this figure."
+      },
+      "zeroToHundredKph": {
+        "value": 4.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a7-c8/hero.webp",
+    "alt": "Dark-blue second-generation Audi A7 liftback seen from the front three-quarter, parked beside a red brick wall, with its single-frame grille and LED headlamps",
+    "width": 1600,
+    "height": 850,
+    "caption": "The second-generation A7 in its launch years, a liftback with the single-frame grille of the 2018 range.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2019 Audi A7 3.0 quattro Premium Plus in Brilliant Black, front left.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Audi_A7_3.0_quattro_Premium_Plus_in_Brilliant_Black,_front_left.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a7"
+  ]
+}

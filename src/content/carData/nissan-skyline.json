@@ -1,0 +1,18 @@
+{
+  "id": "nissan-skyline",
+  "name": "Nissan Skyline",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "nissan",
+  "productionYears": {
+    "start": 1957,
+    "end": null
+  },
+  "fullName": "Nissan Skyline, 1957–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-skyline"
+  ]
+}

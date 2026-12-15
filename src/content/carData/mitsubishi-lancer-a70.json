@@ -1,0 +1,187 @@
+{
+  "id": "mitsubishi-lancer-a70",
+  "name": "Mitsubishi Lancer",
+  "fullName": "Mitsubishi Lancer (A70), 1973–1985",
+  "kind": "generation",
+  "parent": "mitsubishi-lancer",
+  "brandRef": "mitsubishi",
+  "generationCode": "A70",
+  "productionYears": {
+    "start": 1973,
+    "end": 1985
+  },
+  "bodyStyles": [
+    "saloon",
+    "coupe",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "designer": "Shinichi Yamamura (design); Munechika Namba (engineering)",
+  "assembly": [],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2340,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-a70",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+      "sourceNote": "The sedan's wheelbase from the infobox."
+    },
+    "length": {
+      "value": 3960,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-a70",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+      "sourceNote": "The infobox gives a range of 3,960–4,105 mm across the body styles. The lowest figure is stored as the generation default, and the range is recorded here."
+    },
+    "width": {
+      "value": 1525,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-a70",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+      "sourceNote": "The infobox gives a range of 1,525–1,545 mm. The lowest figure is stored."
+    },
+    "height": {
+      "value": 1360,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-a70",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+      "sourceNote": "The infobox gives a range of 1,360–1,385 mm. The lowest figure is stored."
+    },
+    "kerbWeight": {
+      "value": 765,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer-a70",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+      "sourceNote": "The infobox gives a range of 765–900 kg across the body styles. The lowest figure is stored, and the range is recorded here. The article does not give the weighing standard."
+    }
+  },
+  "trims": [
+    {
+      "id": "lancer-a70-1-2",
+      "name": "1.2 (55 PS, DIN)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1985
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 40.45243125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "55 PS, the claimed DIN output the article gives for the European 1.2, converted at 1 PS = 0.73549875 kW (55 × 0.73549875 = 40.45243125 kW). The article does not name this engine code in the European text. The production years are the generation's, because the article gives none for this engine."
+      },
+      "topSpeed": {
+        "value": 150,
+        "unit": "km/h",
+        "status": "estimated",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "The first of the three top speeds the article gives (150, 155 and 165 km/h), assigned to the 1.2 by the same order as the engines. The pairing is not stated in the article."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lancer-a70-1-4-4g33",
+      "name": "1.4 Saturn 4G33 (68 PS, DIN)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1985
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "4G33",
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 50.013915,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "68 PS, the claimed DIN output the article gives for the European 1.4, converted at 1 PS = 0.73549875 kW (68 × 0.73549875 = 50.013915 kW). The article says the 1.4 was sold only in four-door sedans in Europe. The production years are the generation's, because the article gives none for this engine."
+      },
+      "topSpeed": {
+        "value": 155,
+        "unit": "km/h",
+        "status": "estimated",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "The article gives three top speeds, 150, 155 and 165 km/h, in the same order as its three European engines (55, 68 and 82 PS). The assignment of 155 km/h to the 1.4 follows that order and is the author's; the article does not name the pairing."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lancer-a70-1-6-gsr",
+      "name": "1.6 GSR (82 PS, DIN)",
+      "productionYears": {
+        "start": 1973,
+        "end": 1985
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 60.3108975,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "82 PS, the article's claimed DIN output for the European 1.6 GSR, converted at 1 PS = 0.73549875 kW (82 × 0.73549875 = 60.3108975 kW). The article says the 1.6 was reserved for the two-door car. The production years are the generation's, because the article gives none for this engine."
+      },
+      "topSpeed": {
+        "value": 165,
+        "unit": "km/h",
+        "status": "estimated",
+        "source": "wikipedia-mitsubishi-lancer-a70",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_(A70)",
+        "sourceNote": "The third of the three top speeds the article gives (150, 155 and 165 km/h), assigned by the author to the 1.6 by the same order as the engines. The pairing is not stated in the article."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer-a70/hero.webp",
+    "alt": "Yellow first-generation Mitsubishi Lancer four-door saloon seen from the front three-quarter on a kerb, with its chrome bumper and twin round headlamps",
+    "width": 1600,
+    "height": 727,
+    "caption": "A first-generation Lancer saloon. The A70 was sold as the Colt Lancer in the United Kingdom and as the Dodge Colt in the United States.",
+    "credit": {
+      "author": "Riley from Christchurch, New Zealand",
+      "title": "File:1979 Mitsubishi Lancer (14125809182).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1979_Mitsubishi_Lancer_(14125809182).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mitsubishi-lancer-a70"
+  ]
+}

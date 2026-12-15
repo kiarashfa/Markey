@@ -1,0 +1,327 @@
+{
+  "id": "audi-a7-c7",
+  "name": "Audi A7",
+  "fullName": "Audi A7, 2010–2018",
+  "kind": "generation",
+  "parent": "audi-a7",
+  "brandRef": "audi",
+  "generationCode": "4G8",
+  "productionYears": {
+    "start": 2010,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "liftback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "e-segment",
+  "positioning": "premium",
+  "designer": "Stefan Sielaff",
+  "assembly": [
+    "Neckarsulm, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4974,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "width": {
+      "value": 1910,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7"
+    },
+    "height": {
+      "value": 1420,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7"
+    },
+    "wheelbase": {
+      "value": 2914,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7"
+    },
+    "kerbWeight": {
+      "value": 1910,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-audi-a7",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+      "sourceNote": "The infobox's weight, which carries a citation to a US used-car specification for the 2012 model. The article does not give the variant, the weighing standard or the market, so this is a single published figure rather than a measurement of each trim."
+    }
+  },
+  "trims": [
+    {
+      "id": "audi-a7-c7-2-8-fsi",
+      "name": "2.8 FSI multitronic (204 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "multitronic",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2773,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 150.041745,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "204 PS at 5,250–6,250 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (204 × 0.73549875 = 150.041745 kW)."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "280 Nm at 3,000–5,000 rpm, from the article's petrol engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 8.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 235,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c7-3-0-tfsi-quattro",
+      "name": "3.0 TFSI quattro (300 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2017
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "7-speed S tronic",
+      "gears": 7,
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "supercharged",
+        "displacement": {
+          "value": 2995,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 220.649625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "300 PS at 5,250–6,500 rpm, the article's figure for the non-US 3.0 TFSI quattro, converted at 1 PS = 0.73549875 kW (300 × 0.73549875 = 220.649625 kW). The article's US-market rows for the same engine are not used."
+      },
+      "torque": {
+        "value": 440,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "440 Nm at 2,900–4,500 rpm, from the article's petrol engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 5.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c7-3-0-tdi-quattro",
+      "name": "3.0 TDI quattro (245 PS)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2012
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "transmission": "7-speed S tronic",
+      "gears": 7,
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2967,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's diesel engine table."
+        }
+      },
+      "power": {
+        "value": 180.197194,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "245 PS at 4,000–4,500 rpm, the article's figure for the 2010 to 2012 quattro, converted at 1 PS = 0.73549875 kW (245 × 0.73549875 = 180.197194 kW)."
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "500 Nm at 1,750–2,500 rpm, from the article's diesel engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 6.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's diesel engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's diesel engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "audi-a7-c7-s7-4-0-tfsi",
+      "name": "S7 4.0 TFSI quattro (420 PS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2017
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "7-speed S tronic",
+      "gears": 7,
+      "engine": {
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 3993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-audi-a7",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+          "sourceNote": "From the article's petrol engine table."
+        }
+      },
+      "power": {
+        "value": 308.909475,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "420 PS at 5,500–6,400 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (420 × 0.73549875 = 308.909475 kW)."
+      },
+      "torque": {
+        "value": 550,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "550 Nm at 1,400–5,200 rpm, from the article's petrol engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 4.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-audi-a7",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Audi_A7",
+        "sourceNote": "From the article's petrol engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a7-c7/hero.webp",
+    "alt": "White first-generation Audi A7 fastback seen from the rear three-quarter on a city road, with a twin exhaust and a wide rear light bar",
+    "width": 1600,
+    "height": 694,
+    "caption": "The first-generation A7, a four-door fastback that shares its platform with the A6.",
+    "credit": {
+      "author": "EurovisionNim",
+      "title": "File:2011 Audi A7 (4G) 3.0 TFSI quattro hatchback (2016-01-07) 02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Audi_A7_(4G)_3.0_TFSI_quattro_hatchback_(2016-01-07)_02.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-audi-a7"
+  ]
+}

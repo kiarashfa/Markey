@@ -1,0 +1,286 @@
+{
+  "id": "opel-adam-2012",
+  "name": "Opel Adam",
+  "fullName": "Opel Adam (2012–2019)",
+  "kind": "generation",
+  "parent": "opel-adam",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 2012,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "a-segment",
+  "positioning": "mainstream",
+  "designer": "Darren Luke",
+  "assembly": [
+    "Germany: Eisenach (Opel Eisenach GmbH)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3698,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-adam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+      "sourceNote": "Infobox figure, matching the article's text of 3.70 m."
+    },
+    "width": {
+      "value": 1720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-adam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+      "sourceNote": "Infobox figure, matching the article's text of 1.72 m."
+    },
+    "height": {
+      "value": 1484,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-adam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+      "sourceNote": "Infobox figure."
+    },
+    "wheelbase": {
+      "value": 2311,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-adam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+      "sourceNote": "Infobox figure."
+    },
+    "kerbWeight": {
+      "value": 1086,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-adam",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+      "sourceNote": "The infobox gives a range of 1,086–1,135 kg across the trim levels and marks it as a range. The lowest figure is stored at generation level, and the article does not say which trim it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-0-turbo-115-ps",
+      "name": "1.0 Turbo 115 PS",
+      "productionYears": {
+        "start": 2014,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "B10XFL/XFT",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-adam",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 84.5824,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 1.0T SIDI at 115 PS, from 5,000 to 6,000 rpm. Converted at 1 PS = 0.73549875 kW: 84.5824 kW. The 90 PS version of the same engine is not stored as a trim."
+      },
+      "torque": {
+        "value": 170,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 170 Nm at 1,800 to 4,700 rpm for the 115 PS version."
+      },
+      "seats": 4,
+      "prices": []
+    },
+    {
+      "id": "1-4-100-ps",
+      "name": "1.4 100 PS",
+      "productionYears": {
+        "start": 2012,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "A14XEL",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1398,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-adam",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam"
+        }
+      },
+      "power": {
+        "value": 73.5499,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 100 PS at 6,000 rpm for the 1.4 ecoFLEX. Converted at 1 PS = 0.73549875 kW: 73.5499 kW."
+      },
+      "torque": {
+        "value": 130,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 130 Nm at 4,000 rpm."
+      },
+      "seats": 4,
+      "prices": []
+    },
+    {
+      "id": "1-4-87-ps",
+      "name": "1.4 87 PS",
+      "productionYears": {
+        "start": 2012,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "A14XEL",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1398,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-adam",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam"
+        }
+      },
+      "power": {
+        "value": 63.9884,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 87 PS at 6,000 rpm for the 1.4 ecoFLEX. Converted at 1 PS = 0.73549875 kW: 63.9884 kW."
+      },
+      "torque": {
+        "value": 130,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 130 Nm at 4,000 rpm."
+      },
+      "seats": 4,
+      "prices": []
+    },
+    {
+      "id": "1-2-70-ps",
+      "name": "1.2 70 PS",
+      "productionYears": {
+        "start": 2012,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "A12XEL",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1229,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-adam",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam"
+        }
+      },
+      "power": {
+        "value": 51.4849,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 70 PS at 5,600 rpm for the 1.2 ecoFLEX. Converted at 1 PS = 0.73549875 kW: 51.4849 kW."
+      },
+      "torque": {
+        "value": 115,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's engine table: 115 Nm at 4,000 rpm."
+      },
+      "seats": 4,
+      "prices": []
+    },
+    {
+      "id": "adam-s",
+      "name": "Adam S (1.4 Turbo)",
+      "productionYears": {
+        "start": 2014,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "B14NEH",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110.3248,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 150 hp, with no PS or mechanical qualifier, in its Adam S paragraph. The rest of the article's engine figures are in PS, so the PS reading is used: 150 PS at 1 PS = 0.73549875 kW gives 110.3248 kW. Read as mechanical horsepower instead, 150 hp would be 111.85 kW, a difference of about 1.4%."
+      },
+      "zeroToHundredKph": {
+        "value": 8.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-opel-adam",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Adam",
+        "sourceNote": "The article's Adam S paragraph: 0–100 km/h (62 mph) in 8.5 seconds."
+      },
+      "seats": 4,
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-adam-2012/hero.webp",
+    "alt": "Yellow-green Opel Adam three-door hatchback with a white roof, seen from the front three-quarter on tarmac beside a brick wall and corrugated sheds",
+    "width": 1600,
+    "height": 882,
+    "caption": "The Adam came in three trim levels and a wide choice of roof and body colours, which the article puts at over 61,000 exterior combinations.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Opel Adam 1.4 Slam – Frontansicht, 15. Januar 2014, Düsseldorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Adam_1.4_Slam_%E2%80%93_Frontansicht,_15._Januar_2014,_D%C3%BCsseldorf.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "licenseNote": "Commons lists this file as CC BY-SA 3.0 Germany, a jurisdiction-specific version of the licence, with the author as M 93."
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-adam"
+  ]
+}

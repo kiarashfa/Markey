@@ -1,0 +1,20 @@
+{
+  "id": "porsche-carrera-gt",
+  "name": "Porsche Carrera GT",
+  "fullName": "Porsche Carrera GT, 2003–2006",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 2003,
+    "end": 2006
+  },
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-carrera-gt"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "seat-leon-1m",
+  "name": "SEAT León",
+  "fullName": "SEAT León (1M), 1999–2006",
+  "kind": "generation",
+  "parent": "seat-leon",
+  "brandRef": "seat",
+  "generationCode": "1M",
+  "productionYears": {
+    "start": 1999,
+    "end": 2006
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Giorgetto Giugiaro at Italdesign",
+  "assembly": [
+    "Martorell, Spain",
+    "Brussels, Belgium"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2513,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "length": {
+      "value": 4183,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "width": {
+      "value": 1742,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "height": {
+      "value": 1439,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "From the first-generation infobox."
+    },
+    "kerbWeight": {
+      "value": 1210,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-seat-leon",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "sourceNote": "The infobox gives a range of 1,210–1,628 kg. The lowest figure is stored at generation level, and the range is recorded here. The article does not say which engine or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "leon-1m-1-4-16v",
+      "name": "1.4 16v (75 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "AHW",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's first-generation engine table. The table lists AHW, APE, AUA, AXP and BCA as codes for this engine, and AHW is the first."
+        }
+      },
+      "power": {
+        "value": 55.16240625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "75 PS at 5,000 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (75 × 0.73549875 = 55.16240625 kW). Production dates are the table's, from November 1999 to October 2005."
+      },
+      "torque": {
+        "value": 126,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "126 Nm at 3,800 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "leon-1m-1-8-20vt-cupra",
+      "name": "1.8 20vT Cupra (180 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "AJQ",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1781,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's first-generation engine table."
+        }
+      },
+      "power": {
+        "value": 132.38977500,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "180 PS at 5,500 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (180 × 0.73549875 = 132.389775 kW). The article's engine table gives the power and torque for the 2003 to 2006 Cupra R separately, and that model is not stored here."
+      },
+      "torque": {
+        "value": 235,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "235 Nm at 1,950–5,000 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "leon-1m-1-9-tdi-90",
+      "name": "1.9 TDI (90 PS)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "AGR",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1896,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's first-generation engine table."
+        }
+      },
+      "power": {
+        "value": 66.1948875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "90 PS at 3,750 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (90 × 0.73549875 = 66.1948875 kW)."
+      },
+      "torque": {
+        "value": 210,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "210 Nm at 1,900 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "leon-1m-2-8-vr6-cupra-4",
+      "name": "2.8 VR6 Cupra 4 (204 PS, 4WD)",
+      "productionYears": {
+        "start": 2000,
+        "end": 2004
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "AUE",
+        "configuration": "VR6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 2792,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-seat-leon",
+          "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+          "sourceNote": "From the article's first-generation engine table."
+        }
+      },
+      "power": {
+        "value": 150.04174500,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "204 PS at 6,200 rpm, the article's engine table, converted at 1 PS = 0.73549875 kW (204 × 0.73549875 = 150.041745 kW). The article's prose gives 150 kW for the same Cupra 4 engine, which agrees within rounding. The Cupra 4 is four-wheel drive with the Haldex system the article describes."
+      },
+      "torque": {
+        "value": 265,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-seat-leon",
+        "sourceUrl": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+        "sourceNote": "265 Nm at 3,400 rpm, from the article's engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/seat-leon-1m/hero.webp",
+    "alt": "Red first-generation SEAT León five-door hatchback seen from the rear three-quarter on a town street, with a blank yellow rear number plate and the León badge on the tailgate",
+    "width": 1600,
+    "height": 897,
+    "caption": "A first-generation (1M) León hatchback, the car that Giugiaro styled at Italdesign.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2004 SEAT Leon SX 1.6.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_SEAT_Leon_SX_1.6.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-seat-leon"
+  ]
+}

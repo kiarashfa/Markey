@@ -1,0 +1,174 @@
+{
+  "id": "nissan-skyline-c10",
+  "name": "Nissan Skyline",
+  "fullName": "Nissan Skyline C10, 1968–1972",
+  "kind": "generation",
+  "parent": "nissan-skyline",
+  "brandRef": "nissan",
+  "generationCode": "C10",
+  "productionYears": {
+    "start": 1968,
+    "end": 1972
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "c-segment",
+  "designer": "Shinichiro Sakurai",
+  "assembly": [
+    "Japan: Musashimurayama"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4135,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 4,135 mm for the 4-cylinder coupé. The article also gives 4,265–4,275 mm (wagon), 4,330 mm (6-cylinder and GT-R coupés), 4,395 mm (GT-R sedan) and 4,400–4,430 mm (6-cylinder sedan)."
+    },
+    "width": {
+      "value": 1595,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,595 mm, given without a variant. The GT-R sedan is 1,610 mm and the GT-R coupé 1,665 mm."
+    },
+    "height": {
+      "value": 1370,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,370 mm for the GT-R coupé. The article runs to 1,405 mm for the 4-cylinder sedan."
+    },
+    "wheelbase": {
+      "value": 2490,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The 4-cylinder sedan, coupé and wagon. The GT-R coupé is 2,570 mm and the 6-cylinder and GT-R sedans 2,640 mm."
+    },
+    "kerbWeight": {
+      "value": 945,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 945 kg for the 4-cylinder coupé. The full published range is 945–1,110 kg (coupé), 960–1,130 kg (sedan) and 1,015–1,035 kg (wagon)."
+    }
+  },
+  "trims": [
+    {
+      "id": "2000gt-r",
+      "name": "2000GT-R (PGC10/KPGC10)",
+      "productionYears": {
+        "start": 1969,
+        "end": 1972
+      },
+      "engine": {
+        "code": "S20",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-nissan-skyline",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 118,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "The article gives 160 hp (118 kW) and this kW figure is recorded as published. Read as PS, the unit the article uses for its other Japanese engine figures, 160 PS would be 117.7 kW. Read as mechanical hp it would be 119 kW, about 1% higher."
+      },
+      "torque": {
+        "value": 180,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "2000gt-x",
+      "name": "2000GT-X (KGC10)",
+      "productionYears": {
+        "start": 1971,
+        "end": 1972
+      },
+      "engine": {
+        "code": "L20SU",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 1998,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-nissan-skyline",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 95.6148375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "130 PS from the L20SU engine, the article's own unit, converted at 1 PS = 0.73549875 kW. The article's models list gives the same engine as 130 hp (96 kW)."
+      },
+      "torque": {
+        "value": 172,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-skyline-c10/hero.webp",
+    "alt": "White two-door hardtop Nissan Skyline of the C10 generation, seen from the front three-quarter angle, with a chrome-trimmed grille, round chrome mirror and a radio antenna",
+    "width": 1600,
+    "height": 869,
+    "caption": "A C10 hardtop coupé. Unlike the Prince-era cars before it, the C10 was marketed with a Nissan badge.",
+    "credit": {
+      "author": "TTTNIS",
+      "title": "File:Nissan Skyline Hardtop C10 2000GT-X.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_Hardtop_C10_2000GT-X.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-skyline"
+  ]
+}

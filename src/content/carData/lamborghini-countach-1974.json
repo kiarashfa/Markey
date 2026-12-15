@@ -26,12 +26,12 @@
   ],
   "dimensions": {
     "length": {
-      "value": 4139.946,
+      "value": 4140,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-lamborghini-countach",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-      "sourceNote": "Published as 162.99 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 162.99 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "width": {
       "value": 2000,
@@ -42,20 +42,20 @@
       "sourceNote": "The infobox gives 2000 mm with a qualifier, 'Rest', which the article does not explain. Stored as given."
     },
     "height": {
-      "value": 1070.102,
+      "value": 1070,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-lamborghini-countach",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-      "sourceNote": "Published as 42.13 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 42.13 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "wheelbase": {
-      "value": 2450.084,
+      "value": 2450,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-lamborghini-countach",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-      "sourceNote": "Published as 96.46 in, converted at 1 in = 25.4 mm."
+      "sourceNote": "Published as 96.46 in, converted at 1 in = 25.4 mm. Stored rounded to a whole mm, the precision of the published figure."
     }
   },
   "trims": [
@@ -91,12 +91,12 @@
         "sourceNote": "Published in kW as 276 kW at 8,000 rpm."
       },
       "torque": {
-        "value": 360.71,
+        "value": 361,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-lamborghini-countach",
         "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-        "sourceNote": "Published as 266 lb·ft at 5,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 360.71 Nm."
+        "sourceNote": "Published as 266 lb·ft at 5,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 361 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "mass": {
         "value": 1300.5,
@@ -142,12 +142,12 @@
         "sourceNote": "Published as 350 PS at 7,500 rpm. Converted at 1 PS = 0.73549875 kW, giving 257.4246 kW, stored as 257.42 kW."
       },
       "torque": {
-        "value": 360.71,
+        "value": 361,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-lamborghini-countach",
         "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-        "sourceNote": "The article says the torque was the same as the LP400's, 266 lb·ft, converted at 1 lb·ft = 1.3558179 Nm, giving 360.71 Nm."
+        "sourceNote": "The article says the torque was the same as the LP400's, 266 lb·ft, converted at 1 lb·ft = 1.3558179 Nm, giving 361 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "mass": {
         "value": 1351,
@@ -192,12 +192,12 @@
         "sourceNote": "Published in kW as 276 kW at 7,000 rpm. The article says power 'grew slightly' to this figure, which is the same as its figure for the LP400, so the article's own wording and numbers do not agree and only the number is stored."
       },
       "torque": {
-        "value": 409.45,
+        "value": 409,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-lamborghini-countach",
         "sourceUrl": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
-        "sourceNote": "Published as 302 lb·ft at 4,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 409.45 Nm."
+        "sourceNote": "Published as 302 lb·ft at 4,500 rpm, converted at 1 lb·ft = 1.3558179 Nm, giving 409 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "prices": [],
       "marketVariants": []

@@ -1,0 +1,317 @@
+{
+  "id": "fiat-124-spider-2016",
+  "name": "Fiat 124 Spider (2016)",
+  "fullName": "Fiat 124 Spider (2016–2019)",
+  "kind": "generation",
+  "parent": "fiat-124",
+  "brandRef": "fiat",
+  "productionYears": {
+    "start": 2016,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Centro Stile Fiat under Alberto Dilillo; Ruben Wainberg (Abarth)",
+  "assembly": [
+    "Japan: Hiroshima (Mazda Hiroshima plant)",
+    "Italy: Turin (final assembly of the Abarth 124 Spider)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4054,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-spider-2016",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "sourceNote": "Infobox figure."
+    },
+    "width": {
+      "value": 1740,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-spider-2016",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "sourceNote": "Infobox figure."
+    },
+    "height": {
+      "value": 1233,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-spider-2016",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "sourceNote": "Infobox figure."
+    },
+    "wheelbase": {
+      "value": 2310,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-spider-2016",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "sourceNote": "Infobox figure. The car is built on the Mazda ND platform."
+    },
+    "kerbWeight": {
+      "value": 1050,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-fiat-124-spider-2016",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+      "sourceNote": "The infobox gives a range of 1,050–1,080 kg and marks it as a range. The lowest figure is stored, and the article does not say which trim it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-4-multiair-140-ps-manual",
+      "name": "1.4 MultiAir 140 PS, manual (2016–2019)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2019
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1368,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-spider-2016",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 102.9698,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, European Spider, MT6 row: 140 PS at 5,000 rpm. Converted at 1 PS = 0.73549875 kW: 102.9698 kW."
+      },
+      "torque": {
+        "value": 240,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table: 240 Nm at 2,250 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 7.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, 0–100 km/h column, MT6 row."
+      },
+      "topSpeed": {
+        "value": 215,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, MT6 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "1-4-multiair-140-ps-automatic",
+      "name": "1.4 MultiAir 140 PS, automatic (2016–2019)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2019
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed automatic (Aisin B400)",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1368,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-spider-2016",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 102.9698,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, European Spider, AT6 row: 140 PS at 5,000 rpm. Converted at 1 PS = 0.73549875 kW: 102.9698 kW."
+      },
+      "torque": {
+        "value": 240,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table: 240 Nm at 2,250 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 7.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, 0–100 km/h column, AT6 row."
+      },
+      "topSpeed": {
+        "value": 214,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, AT6 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "abarth-1-4-multiair-170-ps-manual",
+      "name": "Abarth 124 Spider 170 PS, manual (2016–2019)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2019
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1368,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-spider-2016",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 125.0348,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider, MT6 row: 170 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW: 125.0348 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider: 250 Nm at 2,500 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 6.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, 0–100 km/h column, Abarth Spider MT6 row."
+      },
+      "topSpeed": {
+        "value": 232,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider MT6 row."
+      },
+      "prices": []
+    },
+    {
+      "id": "abarth-1-4-multiair-170-ps-automatic",
+      "name": "Abarth 124 Spider 170 PS, automatic (2016–2019)",
+      "productionYears": {
+        "start": 2016,
+        "end": 2019
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed automatic",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1368,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-fiat-124-spider-2016",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 125.0348,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider, AT6 row: 170 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW: 125.0348 kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider: 250 Nm at 2,500 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 6.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, 0–100 km/h column, Abarth Spider AT6 row."
+      },
+      "topSpeed": {
+        "value": 229,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-fiat-124-spider-2016",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fiat_124_Spider_(2016)",
+        "sourceNote": "The article's engines table, Abarth Spider AT6 row."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-124-spider-2016/hero.webp",
+    "alt": "White Fiat 124 Spider roadster with its soft top down, seen from the front three-quarter on a road, with a UK registration plate",
+    "width": 1600,
+    "height": 1000,
+    "caption": "The 2016 Spider was built by Mazda on the MX-5 platform, a roadster the article says was revived in the 124 name through a joint venture.",
+    "credit": {
+      "author": "Charles01",
+      "title": "File:Fiat 124 Spider 1368cc registered September 2016.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_124_Spider_1368cc_registered_September_2016.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-fiat-124-spider-2016"
+  ]
+}

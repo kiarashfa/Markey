@@ -88,12 +88,12 @@
         "sourceNote": "Published as 195 PS for catalyst-equipped markets, converted at 1 PS = 0.73549875 kW. Cars sold without a catalytic converter were rated 200 PS (147.10 kW). No torque figure is published for this base engine in the source, so torque is omitted rather than estimated."
       },
       "topSpeed": {
-        "value": 234.96,
+        "value": 235,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-bmw-m3",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M3#E30",
-        "sourceNote": "Published as 146 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 146 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],
@@ -180,12 +180,12 @@
         "sourceNote": "At 4,750 rpm."
       },
       "topSpeed": {
-        "value": 247.84,
+        "value": 248,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-bmw-m3",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_M3#E30",
-        "sourceNote": "Published as 154 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 154 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],

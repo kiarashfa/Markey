@@ -1,0 +1,219 @@
+{
+  "id": "opel-vectra-c",
+  "name": "Opel Vectra C",
+  "fullName": "Opel Vectra C, 2002–2008",
+  "kind": "generation",
+  "parent": "opel-vectra",
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 2002,
+    "end": 2008
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Rüsselsheim, Germany",
+    "Ellesmere Port, England",
+    "Zaporizhzhia, Ukraine",
+    "6th of October City, Egypt"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4596,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The infobox's pre-facelift length for the saloon and hatchback. The post-facelift saloon and hatchback is 4,611 mm and the estate is 4,822 mm pre-facelift and 4,839 mm after it; those are not used here, so the pre-facelift saloon figure is the generation default."
+    },
+    "width": {
+      "value": 1798,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra"
+    },
+    "height": {
+      "value": 1460,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The infobox's height for the saloon and hatchback. The estate is 1,500 mm and is not used here."
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The infobox's wheelbase for the saloon and hatchback. The estate is 2,830 mm and is not used here."
+    },
+    "kerbWeight": {
+      "value": 1393,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-vectra",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "sourceNote": "The single weight the infobox gives for the generation. It does not name the variant, the body or the weighing standard."
+    }
+  },
+  "trims": [
+    {
+      "id": "vectra-c-1-8-family-1",
+      "name": "1.8 Family 1 (90 kW, pre-facelift)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 90,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "90 kW, as the article gives it for the base engine. The facelift paragraph says this engine was upgraded to the 103 kW Z18XER in 2005, which sets the end year."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-c-2-2-ecotec",
+      "name": "2.2 Ecotec (108 kW)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2004
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 108,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "108 kW, as the article gives it for the chain-driven 2.2 Ecotec that made up most petrol production. The article says the 2.2 was upgraded in 2004, which sets the end year."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-c-2-2-direct",
+      "name": "2.2 Direct (115 kW)",
+      "productionYears": {
+        "start": 2004,
+        "end": 2008
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 115,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "115 kW, as the article gives it for the 2.2 upgraded in 2004 with high-pressure direct injection."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-c-2-8-v6-turbo",
+      "name": "2.8 V6 turbo (185 kW)",
+      "productionYears": {
+        "start": 2006,
+        "end": 2008
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 185,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "185 kW, the figure the article gives for the 2.8-litre turbo V6 as available for the Vectra later in 2006. The article also gives 170 kW for the same engine family after the 2005 facelift, which is an earlier tune and is not stored here."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "vectra-c-1-9-cdti-16v",
+      "name": "1.9 CDTI 16v (110 kW)",
+      "productionYears": {
+        "start": 2004,
+        "end": 2008
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-vectra",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Vectra",
+        "sourceNote": "110 kW, as the article gives it for the 16-valve version of the 1.9 CDTI, which replaced the four-cylinder diesel in October 2004. The 8-valve version at 89 kW is not used here."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-vectra-c/hero.webp",
+    "alt": "Silver facelifted Opel Vectra C saloon seen from the front three-quarter, parked on a paved forecourt beside other cars",
+    "width": 1600,
+    "height": 932,
+    "caption": "The facelifted Vectra C saloon, the 2005 update that the article's own caption labels as the facelift.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Opel Vectra C 2.2 Direkt front.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Vectra_C_2.2_Direkt_front.JPG",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-vectra"
+  ]
+}

@@ -112,12 +112,12 @@
         "sourceNote": "The article's engine table gives 0 to 100 km/h in 12.3 s."
       },
       "topSpeed": {
-        "value": 157.72,
+        "value": 158,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-toyota-aygo",
         "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
-        "sourceNote": "The article's engine table gives 98 mph, converted at 1 mile = 1.609344 km, giving 157.7 km/h. This is a speed converted between units, not a different test."
+        "sourceNote": "The article's engine table gives 98 mph, converted at 1 mile = 1.609344 km, giving 158 km/h. This is a speed converted between units, not a different test. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "fuelEconomy": {
         "value": 4.3,
@@ -176,12 +176,12 @@
         "sourceNote": "The article's engine table gives 0 to 100 km/h in 14.8 s."
       },
       "topSpeed": {
-        "value": 154.49,
+        "value": 154,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-toyota-aygo",
         "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Aygo",
-        "sourceNote": "The article's engine table gives 96 mph, converted at 1 mile = 1.609344 km, giving 154.5 km/h. This is a speed converted between units, not a different test."
+        "sourceNote": "The article's engine table gives 96 mph, converted at 1 mile = 1.609344 km, giving 154 km/h. This is a speed converted between units, not a different test. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "fuelEconomy": {
         "value": 4.0,

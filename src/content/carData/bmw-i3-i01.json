@@ -86,12 +86,12 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)"
       },
       "topSpeed": {
-        "value": 149.67,
+        "value": 150,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-bmw-i3-hatchback",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
-        "sourceNote": "Published as electronically limited to 93 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as electronically limited to 93 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "batteryCapacity": {
         "value": 18.2,
@@ -102,12 +102,12 @@
         "sourceNote": "Usable capacity of the 60 Ah lithium-ion pack; gross capacity is 22 kWh."
       },
       "electricRange": {
-        "value": 130.36,
+        "value": 130,
         "unit": "km",
         "status": "verified",
         "source": "wikipedia-bmw-i3-hatchback",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
-        "sourceNote": "EPA-rated range, published as 81 mi, converted at 1 mi = 1.609344 km. The NEDC-cycle figure for the same car was published as 80-100 mi; the two are not averaged here."
+        "sourceNote": "EPA-rated range, published as 81 mi, converted at 1 mi = 1.609344 km. The NEDC-cycle figure for the same car was published as 80-100 mi; the two are not averaged here. Stored rounded to a whole km, the precision of the published figure."
       },
       "electricConsumption": {
         "value": 16.9,
@@ -167,12 +167,12 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)"
       },
       "electricRange": {
-        "value": 115.87,
+        "value": 116,
         "unit": "km",
         "status": "verified",
         "source": "wikipedia-bmw-i3-hatchback",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
-        "sourceNote": "EPA all-electric range before the generator engages, published as 72 mi, converted at 1 mi = 1.609344 km. Total range with the petrol generator running was published as 150 mi (241.40 km), a different, combined-mode figure, not stored here as the electric range."
+        "sourceNote": "EPA all-electric range before the generator engages, published as 72 mi, converted at 1 mi = 1.609344 km. Total range with the petrol generator running was published as 150 mi (241.40 km), a different, combined-mode figure, not stored here as the electric range. Stored rounded to a whole km, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],
@@ -199,12 +199,12 @@
         "sourceNote": "Published as 181 hp (the upper end of a 170-181 hp i3/i3s range), converted at 1 hp = 0.745699872 kW. The sportier i3s sits at the top of that range; the standard i3 on the same 120 Ah battery is the 170 hp (126.77 kW) car."
       },
       "torque": {
-        "value": 269.81,
+        "value": 270,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-bmw-i3-hatchback",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
-        "sourceNote": "Published as 199 lb-ft (the upper end of a 184-199 lb-ft range), converted at 1 lb-ft = 1.35581795 Nm."
+        "sourceNote": "Published as 199 lb-ft (the upper end of a 184-199 lb-ft range), converted at 1 lb-ft = 1.35581795 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "mass": {
         "value": 1340,
@@ -223,12 +223,12 @@
         "sourceNote": "Usable capacity of the 120 Ah pack; gross capacity is 42.2 kWh."
       },
       "electricRange": {
-        "value": 246.23,
+        "value": 246,
         "unit": "km",
         "status": "verified",
         "source": "wikipedia-bmw-i3-hatchback",
         "sourceUrl": "https://en.wikipedia.org/wiki/BMW_i3_(hatchback)",
-        "sourceNote": "EPA-rated combined range for the 120 Ah i3/i3s, published as 153 mi, converted at 1 mi = 1.609344 km."
+        "sourceNote": "EPA-rated combined range for the 120 Ah i3/i3s, published as 153 mi, converted at 1 mi = 1.609344 km. Stored rounded to a whole km, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],

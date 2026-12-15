@@ -1,0 +1,21 @@
+{
+  "id": "lamborghini-sesto-elemento",
+  "name": "Lamborghini Sesto Elemento",
+  "fullName": "Lamborghini Sesto Elemento, 2011–2012",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "lamborghini",
+  "productionYears": {
+    "start": 2011,
+    "end": 2012
+  },
+  "segment": "s-segment",
+  "designer": "Filippo Perini",
+  "assembly": [
+    "Sant'Agata Bolognese, Italy"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-lamborghini-sesto-elemento"]
+}

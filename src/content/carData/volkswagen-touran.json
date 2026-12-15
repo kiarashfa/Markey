@@ -1,0 +1,20 @@
+{
+  "id": "volkswagen-touran",
+  "name": "Volkswagen Touran",
+  "fullName": "Volkswagen Touran, 2002–2026",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 2002,
+    "end": 2026
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-touran"
+  ]
+}

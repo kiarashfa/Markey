@@ -1,0 +1,18 @@
+{
+  "id": "ferrari-250-gto",
+  "name": "Ferrari 250 GTO",
+  "fullName": "Ferrari 250 GTO, 1962–1964",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1962,
+    "end": 1964
+  },
+  "segment": "s-segment",
+  "designer": "Giotto Bizzarrini, Sergio Scaglietti",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-250-gto"]
+}

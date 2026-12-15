@@ -1,0 +1,18 @@
+{
+  "id": "citroen-berlingo",
+  "name": "Citroën Berlingo",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "citroen",
+  "productionYears": {
+    "start": 1996,
+    "end": null
+  },
+  "fullName": "Citroën Berlingo, 1996–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-berlingo"
+  ]
+}

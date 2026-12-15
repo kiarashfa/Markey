@@ -1,0 +1,268 @@
+{
+  "id": "porsche-928-1977",
+  "name": "Porsche 928",
+  "fullName": "Porsche 928, 1977–1995",
+  "kind": "generation",
+  "parent": "porsche-928",
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1977,
+    "end": 1995
+  },
+  "bodyStyles": [
+    "coupe",
+    "liftback"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Wolfgang Möbius, Anatole Lapine",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2500,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-928",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928"
+    },
+    "kerbWeight": {
+      "value": 1450,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-928",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+      "sourceNote": "Lowest value of the 1,450–1,620 kg range the infobox gives for the whole run. The article does not say which variant or year the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "porsche-928-4-5-l",
+      "name": "4.5 L (1978–1979)",
+      "productionYears": {
+        "start": 1978,
+        "end": 1979
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "five-speed manual or three-speed automatic",
+      "engine": {
+        "code": "M28/01–M28/18",
+        "configuration": "water-cooled V8",
+        "cylinders": 8
+      },
+      "power": {
+        "value": 176.5,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-928",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+        "sourceNote": "240 PS in Europe, converted at 1 PS = 0.73549875 kW: 176.52 kW, stored as 176.5 kW. The European rating is the article's manufacturer figure for this engine."
+      },
+      "dimensions": {
+        "length": {
+          "value": 4520,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-porsche-928",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+          "sourceNote": "The infobox gives 4,520 mm without a date and 4,524 mm for 1988–1995, so the 4,520 mm figure is read as the earlier cars' length."
+        },
+        "height": {
+          "value": 1275,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-porsche-928",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+          "sourceNote": "The infobox's height for cars before 1989."
+        }
+      },
+      "prices": [],
+      "marketVariants": [
+        {
+          "market": "US",
+          "overrides": {
+            "power": {
+              "value": 163.3,
+              "unit": "kW",
+              "status": "estimated",
+              "source": "wikipedia-porsche-928",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+              "sourceNote": "219 hp for cars sold in North America (the article ties the lower figure to smog equipment), read as mechanical horsepower, 1 hp = 0.745699872 kW: 163.3 kW. Read as metric PS the same figure would be 161.1 kW, about 1.3% lower. The article gives its European figure in PS, so the hp reading is the one the contrast supports."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-928-s",
+      "name": "S (4.7 L, 1980–1983)",
+      "productionYears": {
+        "start": 1980,
+        "end": 1983
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M28/19–M28/22",
+        "configuration": "water-cooled V8",
+        "cylinders": 8
+      },
+      "power": {
+        "value": 220.6,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-928",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+        "sourceNote": "300 PS, the European rating at the S's debut, converted at 1 PS = 0.73549875 kW: 220.65 kW, stored as 220.6 kW. The article gives the North American S of 1983 and 1984 as limited to 234 hp, which is not part of this figure."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-928-s2",
+      "name": "S2 (4.7 L, 1984–1986)",
+      "productionYears": {
+        "start": 1984,
+        "end": 1986
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M28/19–M28/22",
+        "configuration": "water-cooled V8",
+        "cylinders": 8
+      },
+      "power": {
+        "value": 228.0,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-928",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+        "sourceNote": "310 PS in European specification from the 1984 model year, converted at 1 PS = 0.73549875 kW: 228.00 kW. The S2 name was used in the United Kingdom for 1984 to 1986."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-928-s4",
+      "name": "S4 (5.0 L, 1987–1991)",
+      "productionYears": {
+        "start": 1987,
+        "end": 1991
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M28/41–M28/47",
+        "configuration": "water-cooled V8",
+        "cylinders": 8
+      },
+      "power": {
+        "value": 235.4,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-928",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+        "sourceNote": "320 PS for all markets except Australia, converted at 1 PS = 0.73549875 kW: 235.36 kW, stored as 235.4 kW."
+      },
+      "prices": [],
+      "marketVariants": [
+        {
+          "market": "AU",
+          "overrides": {
+            "power": {
+              "value": 220.6,
+              "unit": "kW",
+              "status": "verified",
+              "source": "wikipedia-porsche-928",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+              "sourceNote": "300 PS for the Australian market, which the article ties to preparation for lower-grade fuel, converted at 1 PS = 0.73549875 kW: 220.65 kW, stored as 220.6 kW."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "porsche-928-gts",
+      "name": "GTS (5.4 L, 1992–1995)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1995
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M28/49–M28/50",
+        "configuration": "water-cooled V8",
+        "cylinders": 8
+      },
+      "power": {
+        "value": 257.4,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-928",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+        "sourceNote": "350 PS, converted at 1 PS = 0.73549875 kW: 257.42 kW, stored as 257.4 kW."
+      },
+      "dimensions": {
+        "length": {
+          "value": 4524,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-porsche-928",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+          "sourceNote": "The infobox's length for 1988–1995."
+        },
+        "height": {
+          "value": 1282,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-porsche-928",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_928",
+          "sourceNote": "The infobox's height for 1990–1995."
+        }
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-928-1977/hero.webp",
+    "alt": "Red Porsche 928S coupé seen from the front three-quarter, with round headlamps, a black front air dam and alloy wheels",
+    "width": 1600,
+    "height": 932,
+    "caption": "A 1984 928 S, with the front and rear spoilers that the S added to the original shape.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:1984 Porsche 928S in Guards Red, front left.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Porsche_928S_in_Guards_Red,_front_left.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/porsche-928-1977/gallery-1.webp",
+      "alt": "Brown Porsche 928 coupé seen from the front three-quarter on grass, with a plain nose and no front spoiler",
+      "width": 1200,
+      "height": 658,
+      "caption": "A 1978 car in copper brown, from the first years of the design, before the 1980 S.",
+      "credit": {
+        "author": "Mr.choppers",
+        "title": "File:1978 Porsche 928 in Copper Brown Metallic, front right.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1978_Porsche_928_in_Copper_Brown_Metallic,_front_right.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-928"]
+}

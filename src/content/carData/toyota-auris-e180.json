@@ -1,0 +1,243 @@
+{
+  "id": "toyota-auris-e180",
+  "name": "Toyota Auris",
+  "fullName": "Toyota Auris, 2012–2018",
+  "kind": "generation",
+  "parent": "toyota-auris",
+  "brandRef": "toyota",
+  "generationCode": "E180",
+  "productionYears": {
+    "start": 2012,
+    "end": 2018
+  },
+  "bodyStyles": [
+    "hatchback",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Koichi Suga",
+  "assembly": [
+    "Toyota, Aichi, Japan",
+    "Burnaston, England"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4275,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "The five-door hatchback's length for 2012 to 2015, from the infobox. The article gives 4,330 mm for the hatchback from 2015 to 2018 and 4,560 mm to 4,595 mm for the Touring Sports estate; those are not used here, so the first-years hatchback is the generation default."
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris"
+    },
+    "height": {
+      "value": 1460,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "The hatchback's height for 2012 to 2015, from the infobox. The article gives 1,475 mm for the hatchback from 2015, and 1,475 mm (2012 to 2015) and 1,485 mm (2015 to 2018) for the Touring Sports estate. None of those are used here."
+    },
+    "wheelbase": {
+      "value": 2600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "The article gives 2,600 mm for both the hatchback and the Touring Sports."
+    },
+    "kerbWeight": {
+      "value": 1190,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "The infobox gives a range of 1,190–1,480 kg. The lowest figure is stored at generation level, and the range is recorded here. The article does not say which body, engine or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "auris-e180-1-2-turbo",
+      "name": "1.2 turbo 8NR-FTS (120T)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "8NR-FTS",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1196,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's engine list and Japanese lineup table."
+        }
+      },
+      "prices": [],
+      "marketVariants": [
+        {
+          "market": "JP",
+          "alsoKnownAs": "120T 2WD",
+          "overrides": {
+            "power": {
+              "value": 85.317855,
+              "unit": "kW",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure. The article gives no European engine table for this generation. 116 PS at 5,200–5,600 rpm, converted at 1 PS = 0.73549875 kW (116 × 0.73549875 = 85.317855 kW)."
+            },
+            "torque": {
+              "value": 185,
+              "unit": "Nm",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure from the article's Japanese lineup table: 185 Nm at 1,500–4,000 rpm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "auris-e180-1-8-180s",
+      "name": "1.8 2ZR-FAE (180S)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "2ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1797,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's engine list and Japanese lineup table."
+        }
+      },
+      "prices": [],
+      "marketVariants": [
+        {
+          "market": "JP",
+          "alsoKnownAs": "180S 2WD",
+          "overrides": {
+            "power": {
+              "value": 105.176321,
+              "unit": "kW",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure. 143 PS at 6,200 rpm, converted at 1 PS = 0.73549875 kW (143 × 0.73549875 = 105.176321 kW)."
+            },
+            "torque": {
+              "value": 173,
+              "unit": "Nm",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure: 173 Nm at 4,000 rpm, from the article's Japanese lineup table."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "auris-e180-1-8-rs",
+      "name": "1.8 2ZR-FAE (RS)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "2ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1797,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's engine list and Japanese lineup table."
+        }
+      },
+      "prices": [],
+      "marketVariants": [
+        {
+          "market": "JP",
+          "alsoKnownAs": "RS 2WD",
+          "overrides": {
+            "power": {
+              "value": 105.91182,
+              "unit": "kW",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure. 144 PS at 6,200 rpm, converted at 1 PS = 0.73549875 kW (144 × 0.73549875 = 105.91182 kW)."
+            },
+            "torque": {
+              "value": 180,
+              "unit": "Nm",
+              "status": "verified",
+              "source": "wikipedia-toyota-auris",
+              "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+              "sourceNote": "Japanese-market figure: 180 Nm at 3,800 rpm, from the article's Japanese lineup table."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-auris-e180/hero.webp",
+    "alt": "White pre-facelift Toyota Auris Touring Sports estate seen from the front three-quarter, with its hybrid badge on the front wing",
+    "width": 1600,
+    "height": 814,
+    "caption": "The pre-facelift Auris Touring Sports, the estate version of the second generation.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Toyota Auris Touring Sports Hybrid Executive (II) – Frontansicht, 25. August 2013, Düsseldorf.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Auris_Touring_Sports_Hybrid_Executive_(II)_–_Frontansicht,_25._August_2013,_Düsseldorf.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-auris"
+  ]
+}

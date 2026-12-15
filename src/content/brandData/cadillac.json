@@ -1,0 +1,23 @@
+{
+  "id": "cadillac",
+  "name": "Cadillac",
+  "legalName": "Cadillac Motor Car Division",
+  "countryOfOrigin": "United States",
+  "founded": 1902,
+  "logo": {
+    "src": "/images/brands/cadillac.svg",
+    "alt": "The Cadillac crest: a black shield-shaped emblem built from horizontal bars and blocks, above the word CADILLAC in spaced capitals",
+    "credit": {
+      "author": "Cadillac",
+      "title": "File:Cadillac Logo 2021.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_Logo_2021.svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "Displayed unmodified to identify this manufacturer's cars, editorially and without any suggestion of endorsement or affiliation. Commons records the file as public domain for copyright purposes with an explicit 'trademarked' restriction; the basis for display here is trademark nominative use, not a copyright licence."
+    }
+  },
+  "accentColor": "#000000",
+  "accentColorNote": "Sampled from the single fill colour (#000000) used in the paths of the mark's own SVG source. The crest is a black-on-white monochrome mark, so its accent is black.",
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-cadillac", "commons-file-cadillac-logo-2021-svg"]
+}

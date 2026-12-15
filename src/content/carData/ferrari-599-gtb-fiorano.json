@@ -1,0 +1,179 @@
+{
+  "id": "ferrari-599-gtb-fiorano",
+  "name": "Ferrari 599 GTB Fiorano",
+  "fullName": "Ferrari 599 GTB Fiorano, 2006–2012",
+  "kind": "generation",
+  "parent": "ferrari-599",
+  "brandRef": "ferrari",
+  "generationCode": "F141",
+  "productionYears": {
+    "start": 2006,
+    "end": 2012
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Jason Castriota at Pininfarina",
+  "assembly": [
+    "Maranello, Italy"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4665,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-599",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "sourceNote": "From the article's infobox."
+    },
+    "width": {
+      "value": 1962,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-599",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "sourceNote": "From the article's infobox."
+    },
+    "height": {
+      "value": 1336,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-599",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "sourceNote": "From the article's infobox."
+    },
+    "wheelbase": {
+      "value": 2750,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-599",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "sourceNote": "From the article's infobox."
+    },
+    "kerbWeight": {
+      "value": 1793,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ferrari-599",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+      "sourceNote": "The infobox's 'weight' for the GTB, given as 3,953 lb and converted at 1 lb = 0.45359237 kg to 1,793 kg. The infobox attributes it to a Car and Driver road test and does not name the weighing standard. The article's body gives a different quantity, a 'dry weight' of 1,690 kg, which is not used here. Stored rounded to a whole kg, the precision of the published figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "599-gtb-fiorano",
+      "name": "599 GTB Fiorano (V12, 6-speed)",
+      "productionYears": {
+        "start": 2006,
+        "end": 2012
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual or 6-speed F1 automated manual",
+      "gears": 6,
+      "engine": {
+        "code": "F140 C",
+        "configuration": "V12",
+        "cylinders": 12,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 5999,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-599",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+          "sourceNote": "Stated in the article's engine section as 5,999 cc (5.999 litres). The infobox gives the same figure."
+        }
+      },
+      "power": {
+        "value": 456.009225,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-599",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+        "sourceNote": "620 PS at 7,600 rpm, the article's native figure, converted at 1 PS = 0.73549875 kW (620 × 0.73549875 = 456.009225 kW). Stored unrounded."
+      },
+      "torque": {
+        "value": 608,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-599",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+        "sourceNote": "608 Nm at 5,600 rpm, as the article's specification table gives it in Nm."
+      },
+      "mass": {
+        "value": 1793,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-ferrari-599",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+        "sourceNote": "The infobox's GTB weight, 3,953 lb converted at 1 lb = 0.45359237 kg. The infobox lists separate weights for the HGTE package (3,922 lb) and the GTO (3,850 lb), which are not stored on this trim. The weighing standard is not stated. Stored rounded to a whole kg, the precision of the published figure."
+      },
+      "zeroToHundredKph": {
+        "value": 3.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-599",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+        "sourceNote": "The article's performance section says these figures are claimed by Ferrari. The Motor Trend 0–60 mph time in the same article is a different quantity and is not converted."
+      },
+      "topSpeed": {
+        "value": 330,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-599",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_599",
+        "sourceNote": "The article's performance section says this is claimed by Ferrari."
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-599-gtb-fiorano/hero.webp",
+    "alt": "Grey Ferrari 599 GTB Fiorano photographed in profile on a city street, with a shop front and a Ferrari prancing horse badge on the side",
+    "width": 1600,
+    "height": 1067,
+    "caption": "The 599 in profile: a long bonnet, flying-buttress C-pillars and a fixed-roof two-seat body.",
+    "credit": {
+      "author": "Alexandre Prévot from Nancy, France",
+      "title": "File:Ferrari 599 GTB Fiorano - Flickr - Alexandre Prévot (30).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTB_Fiorano_-_Flickr_-_Alexandre_Pr%C3%A9vot_(30).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/ferrari-599-gtb-fiorano/gallery-1.webp",
+      "alt": "Front wheel and yellow brake calipers of a black Ferrari 599, with the prancing horse badge on the wing and a grey wheel with a central yellow Ferrari emblem",
+      "width": 1200,
+      "height": 751,
+      "caption": "A front wheel and brake calipers on a black 599.",
+      "credit": {
+        "author": "Alexandre Prévot",
+        "title": "File:Ferrari 599 GTB Fiorano Pirelli tires and Brembo brakes.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTB_Fiorano_Pirelli_tires_and_Brembo_brakes.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-599"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "nissan-skyline-r32",
+  "name": "Nissan Skyline",
+  "fullName": "Nissan Skyline R32, 1989–1994",
+  "kind": "generation",
+  "parent": "nissan-skyline",
+  "brandRef": "nissan",
+  "generationCode": "R32",
+  "productionYears": {
+    "start": 1989,
+    "end": 1994
+  },
+  "bodyStyles": [
+    "coupe",
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd",
+    "4wd"
+  ],
+  "segment": "d-segment",
+  "designer": "Naganori Ito",
+  "assembly": [
+    "Japan: Musashimurayama"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4530,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 4,530 mm for the coupé. The sedan is 4,580 mm and the GT-R 4,545 mm."
+    },
+    "width": {
+      "value": 1695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,695 mm for the standard cars. The GT-R is 1,755 mm."
+    },
+    "height": {
+      "value": 1325,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,325 mm for the coupé. The article runs to 1,360 mm for the sedan."
+    },
+    "wheelbase": {
+      "value": 2615,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1120,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,120 kg for the rear-wheel-drive cars. The full published range is 1,120–1,380 kg (RWD), 1,390–1,480 kg (AWD) and 1,430–1,500 kg (GT-R)."
+    }
+  },
+  "trims": [
+    {
+      "id": "gts",
+      "name": "GTS (HCR32)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1993
+      },
+      "engine": {
+        "code": "RB20DE",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 114.00230625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "155 PS from the DOHC RB20DE, converted at 1 PS = 0.73549875 kW. The article gives this engine as 2.0 L."
+      },
+      "torque": {
+        "value": 154,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "gts-t",
+      "name": "GTS-t (HCR32)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1993
+      },
+      "engine": {
+        "code": "RB20DET",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 158.13223125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "215 PS from the DOHC turbo RB20DET, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 265,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "gt-r",
+      "name": "GT-R (BNR32)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1994
+      },
+      "engine": {
+        "code": "RB26DETT",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "4wd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 205.93965,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "280 PS, converted at 1 PS = 0.73549875 kW. The article gives this as the rated figure under the Japanese industry agreement; it also states that the engine's actual output was about 320 PS (316 hp)."
+      },
+      "torque": {
+        "value": 368,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-skyline-r32/hero.webp",
+    "alt": "Dark grey Nissan Skyline GT-R (R32) coupé on a white showroom floor, seen from the front three-quarter angle, with a rear spoiler and a Nissan badge on the wall behind",
+    "width": 1280,
+    "height": 715,
+    "caption": "The R32 GT-R, the car that gave this generation its reputation in touring car racing.",
+    "credit": {
+      "author": "Tennen-Gas",
+      "title": "File:Nissan Skyline R32 GT-R 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R32_GT-R_001.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-skyline"
+  ]
+}

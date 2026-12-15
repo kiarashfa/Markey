@@ -1,0 +1,220 @@
+{
+  "id": "dodge-viper-zb-i",
+  "name": "Dodge Viper (ZB I)",
+  "fullName": "Dodge Viper (ZB I), 2003–2006",
+  "kind": "generation",
+  "parent": "dodge-viper",
+  "brandRef": "dodge",
+  "generationCode": "ZB I",
+  "productionYears": {
+    "start": 2003,
+    "end": 2006
+  },
+  "bodyStyles": [
+    "convertible",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "premium",
+  "designer": "Osamu Shikado (roadster); Ralph Gilles (coupé)",
+  "assembly": [
+    "Conner Avenue Assembly, Detroit, Michigan, United States"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4460,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-zb-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "width": {
+      "value": 1922,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-zb-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    },
+    "wheelbase": {
+      "value": 2510,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-dodge-viper-zb-i",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+      "sourceNote": "Published in millimetres in the article's infobox, so no conversion."
+    }
+  },
+  "trims": [
+    {
+      "id": "srt-10-roadster-2003-2006",
+      "name": "SRT-10 roadster (2003–2006)",
+      "productionYears": {
+        "start": 2003,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec T56 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWC",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8300,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-zb-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+          "sourceNote": "8.3 L as stated in the article (506.5 cu in), recorded as 8,300 cc. The main Dodge Viper article gives 8,285 cc for the same engine, a difference of 0.2%."
+        }
+      },
+      "power": {
+        "value": 373,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "500 hp for the roadster, converted at 1 hp = 0.745699872 kW (372.85 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 712,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "525 lb·ft for the roadster, converted at 1 lb·ft = 1.3558179483 N·m (711.83 N·m), rounded to whole N·m."
+      },
+      "mass": {
+        "value": 1530,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "The infobox's roadster weight of 1,530 kg, published in kilograms."
+      },
+      "topSpeed": {
+        "value": 305,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "189.5 mph, converted at 1 mph = 1.609344 km/h (304.97 km/h), rounded to whole km/h."
+      },
+      "dimensions": {
+        "height": {
+          "value": 1230,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-zb-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+          "sourceNote": "The roadster's height, published in millimetres in the infobox, so no conversion."
+        }
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "srt-10-coupe-2006",
+      "name": "SRT-10 coupé (2006)",
+      "productionYears": {
+        "start": 2006,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed Tremec T56 manual",
+      "gears": 6,
+      "engine": {
+        "code": "EWC",
+        "configuration": "V10",
+        "cylinders": 10,
+        "displacement": {
+          "value": 8300,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-zb-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+          "sourceNote": "8.3 L as stated in the article (506.5 cu in), recorded as 8,300 cc. The main Dodge Viper article gives 8,285 cc for the same engine, a difference of 0.2%."
+        }
+      },
+      "power": {
+        "value": 380,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "510 hp for the coupé, converted at 1 hp = 0.745699872 kW (380.37 kW), rounded to whole kW."
+      },
+      "torque": {
+        "value": 725,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "535 lb·ft for the coupé, converted at 1 lb·ft = 1.3558179483 N·m (725.36 N·m), rounded to whole N·m."
+      },
+      "mass": {
+        "value": 1556,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "The infobox's coupé weight of 1,556 kg, published in kilograms."
+      },
+      "topSpeed": {
+        "value": 310,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-dodge-viper-zb-i",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+        "sourceNote": "192.6 mph for the coupé, converted at 1 mph = 1.609344 km/h (309.9 km/h), rounded to whole km/h."
+      },
+      "dimensions": {
+        "height": {
+          "value": 1210,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-dodge-viper-zb-i",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_I)",
+          "sourceNote": "The coupé's height, published in millimetres in the infobox, so no conversion."
+        }
+      },
+      "seats": 2,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/dodge-viper-zb-i/hero.webp",
+    "alt": "A red 2003 Dodge Viper SRT-10 roadster seen from the front three-quarter angle, with its soft top up and a black side sill",
+    "width": 1600,
+    "height": 925,
+    "caption": "The SRT-10 roadster of 2003, the first car on the third-generation body and the first to carry the 8.3-litre engine.",
+    "credit": {
+      "author": "Calreyn88",
+      "title": "File:2003 Dodge VIPER SRT10 Roadster.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2003_Dodge_VIPER_SRT10_Roadster.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dodge-viper-zb-i",
+    "wikipedia-dodge-viper"
+  ]
+}

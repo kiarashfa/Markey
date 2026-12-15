@@ -1,0 +1,241 @@
+{
+  "id": "cadillac-escalade-2002",
+  "name": "Cadillac Escalade (GMT 800)",
+  "fullName": "Cadillac Escalade (GMT 800), 2002–2006",
+  "kind": "generation",
+  "parent": "cadillac-escalade",
+  "brandRef": "cadillac",
+  "generationCode": "GMT 800",
+  "successor": "cadillac-escalade-2007",
+  "productionYears": {
+    "start": 2002,
+    "end": 2006
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "segment": "suv-large",
+  "positioning": "luxury",
+  "designer": "Wayne Cherry",
+  "assembly": [
+    "Arlington, Texas, United States (Arlington Assembly; standard length only)",
+    "Silao, Guanajuato, Mexico (Silao Assembly; ESV and EXT only)",
+    "Kaliningrad, Russia (Avtotor)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 5052,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "198.9 in for the standard-length body, converted at 25.4 mm per inch (5,052.06 mm), rounded to whole mm. The ESV is 221.4 in."
+    },
+    "width": {
+      "value": 2004,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "78.9 in for the standard-length body, converted at 25.4 mm per inch (2,004.06 mm), rounded to whole mm. The ESV is 79.5 in."
+    },
+    "height": {
+      "value": 1943,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "76.5 in, converted at 25.4 mm per inch (1,943.1 mm), rounded to whole mm. The infobox gives this first and unlabelled, ahead of the ESV and ESV Platinum heights, so it is read as the standard-length figure."
+    },
+    "wheelbase": {
+      "value": 2946,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "116.0 in for the standard-length body, converted at 25.4 mm per inch (2,946.4 mm), rounded to whole mm. The ESV is 130.0 in."
+    },
+    "kerbWeight": {
+      "value": 2631,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "The infobox gives a single unqualified weight of 5,800 lb. Converted at 0.45359237 kg per lb (2,630.84 kg), rounded to whole kg. The article does not say which variant the figure describes, or whether it is kerb weight in the strict sense."
+    }
+  },
+  "trims": [
+    {
+      "id": "5-3-lm7-2002-2003",
+      "name": "5.3 L LM7 V8 (2002–2003)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2003
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed 4L60-E automatic",
+      "gears": 4,
+      "engine": {
+        "code": "LM7",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 5300,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "5.3 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 213,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "285 hp for the 2002–2003 LM7 (VIN code T), converted at 1 hp = 0.745699872 kW (212.52 kW), rounded to whole kW. Mechanical horsepower, which is the unit the article's own conversion uses."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "5-3-lm7-2004-2005",
+      "name": "5.3 L LM7 V8 (2004–2005)",
+      "productionYears": {
+        "start": 2004,
+        "end": 2005
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed 4L60-E automatic",
+      "gears": 4,
+      "engine": {
+        "code": "LM7",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 5300,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "5.3 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 220,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "295 hp for the 2004–2005 LM7 (VIN code T), converted at 1 hp = 0.745699872 kW (219.98 kW), rounded to whole kW. Mechanical horsepower, which is the unit the article's own conversion uses."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "6-0-lq9-rwd-2005-2006",
+      "name": "6.0 L LQ9 HO V8, rear-wheel drive (2005–2006)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed 4L60-E automatic",
+      "gears": 4,
+      "engine": {
+        "code": "LQ9",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6000,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.0 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 257,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "345 hp for the high-output LQ9 (VIN code N), converted at 1 hp = 0.745699872 kW (257.27 kW), rounded to whole kW. The article says the high-output 6.0 became standard on every Escalade from mid-year 2005, which is why this rear-drive trim starts in 2005."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "6-0-lq9-awd-2002-2006",
+      "name": "6.0 L LQ9 HO V8, all-wheel drive (2002–2006)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2006
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "4-speed 4L65-E automatic",
+      "gears": 4,
+      "engine": {
+        "code": "LQ9",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6000,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.0 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 257,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "345 hp for the high-output LQ9 (VIN code N), converted at 1 hp = 0.745699872 kW (257.27 kW), rounded to whole kW. The article names this engine as the sole choice on all-wheel-drive models."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/cadillac-escalade-2002/hero.webp",
+    "alt": "A white Cadillac Escalade of the second generation seen from the front three-quarter angle, with a chrome-barred grille and the Cadillac crest at its centre",
+    "width": 1600,
+    "height": 1086,
+    "caption": "The 2005 model pictured. Its chassis is shared with the Chevrolet Tahoe and GMC Yukon family.",
+    "credit": {
+      "author": "Bejara70",
+      "title": "File:2005 Cadillac Escalade Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005_Cadillac_Escalade_Front.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-cadillac-escalade"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dodge-viper",
+  "name": "Dodge Viper",
+  "fullName": "Dodge Viper, 1991–2017",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "dodge",
+  "productionYears": {
+    "start": 1991,
+    "end": 2017
+  },
+  "segment": "s-segment",
+  "positioning": "premium",
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/dodge-viper/hero.webp",
+    "alt": "A blue Dodge Viper GTS coupé with white racing stripes, seen from the front three-quarter angle on a country road",
+    "width": 1360,
+    "height": 1024,
+    "caption": "A fifth-generation Viper GTS. The article calls the VX I the fifth and final generation.",
+    "credit": {
+      "author": "Calreyn88",
+      "title": "File:Dodge Viper (55242).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_Viper_(55242).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-dodge-viper"
+  ]
+}

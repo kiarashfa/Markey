@@ -70,12 +70,12 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)"
       },
       "topSpeed": {
-        "value": 185.07,
+        "value": 185,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-ford-focus-first-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)",
-        "sourceNote": "Published as 115 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 115 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 5,
       "prices": [],
@@ -125,12 +125,12 @@
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)"
       },
       "topSpeed": {
-        "value": 186.68,
+        "value": 187,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-ford-focus-first-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)",
-        "sourceNote": "Published as 116 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 116 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 5,
       "prices": [],
@@ -182,12 +182,12 @@
         "sourceNote": "Torque-limited off the line owing to the front-wheel-drive layout, per the article's own note on this figure."
       },
       "topSpeed": {
-        "value": 239.79,
+        "value": 240,
         "unit": "km/h",
         "status": "verified",
         "source": "wikipedia-ford-focus-first-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)",
-        "sourceNote": "Published as 149 mph, converted at 1 mph = 1.609344 km/h."
+        "sourceNote": "Published as 149 mph, converted at 1 mph = 1.609344 km/h. Stored rounded to a whole km/h, the precision of the published figure."
       },
       "seats": 5,
       "prices": [],

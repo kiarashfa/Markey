@@ -1,0 +1,290 @@
+{
+  "id": "honda-nsx-1990",
+  "name": "Honda NSX (first generation)",
+  "fullName": "Honda NSX, 1990–2022",
+  "kind": "generation",
+  "parent": "honda-nsx",
+  "brandRef": "honda",
+  "productionYears": {
+    "start": 1990,
+    "end": 2005
+  },
+  "bodyStyles": [
+    "coupe",
+    "targa"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Masahito Nakano, Shigeru Uehara",
+  "successor": "honda-nsx-2016",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2530,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-nsx-first-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)"
+    },
+    "width": {
+      "value": 1810,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-honda-nsx-first-generation",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)"
+    }
+  },
+  "trims": [
+    {
+      "id": "honda-nsx-3-0-manual-1990",
+      "name": "3.0 L manual (1990–1996)",
+      "productionYears": {
+        "start": 1990,
+        "end": 1996
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "five-speed manual",
+      "gears": 5,
+      "engine": {
+        "code": "C30A",
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 2977,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-first-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+          "sourceNote": "2,977 cc, the infobox's figure for the Honda C30A V6."
+        }
+      },
+      "power": {
+        "value": 201.5,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "274 PS, the article's figure for the manual 3.0 L before the 1997 update, converted at 1 PS = 0.73549875 kW: 201.53 kW, stored as 201.5 kW. The infobox gives 270 hp for the 3.0 L, read as mechanical horsepower, which is 201.3 kW; the two agree."
+      },
+      "torque": {
+        "value": 285,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "285 Nm, the article's figure for the 3.0 L before the 1997 update. The infobox's 210 lb·ft converts to 284.7 Nm, stored as 285 Nm."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "honda-nsx-3-0-auto-1990",
+      "name": "3.0 L automatic (1990–2005)",
+      "productionYears": {
+        "start": 1990,
+        "end": 2005
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "automatic; four-speed SportShift from 1994",
+      "engine": {
+        "code": "C30A",
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 2977,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-first-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+          "sourceNote": "2,977 cc, the infobox's figure for the Honda C30A V6, which the article says automatic cars kept throughout the generation."
+        }
+      },
+      "power": {
+        "value": 187.9,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "252 hp for automatic models, from the infobox, read as mechanical horsepower as the infobox's own conversion does: 187.92 kW, stored as 187.9 kW."
+      },
+      "torque": {
+        "value": 285,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "210 lb·ft, the infobox's figure for the 3.0 L and automatic models, converted at 1 lb·ft = 1.3558179 N·m: 284.7 N·m, stored as 285 N·m."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "honda-nsx-3-2-manual-1997",
+      "name": "3.2 L manual (1997–2005)",
+      "productionYears": {
+        "start": 1997,
+        "end": 2005
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C32B",
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 3179,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-first-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+          "sourceNote": "3,179 cc, the infobox's figure for the Honda C32B V6."
+        }
+      },
+      "power": {
+        "value": 216.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "294 PS, the article's figure for the 1997 3.2 L manual, converted at 1 PS = 0.73549875 kW: 216.24 kW, stored as 216.2 kW. The infobox's 290 hp for this engine converts to 216.3 kW; the two agree."
+      },
+      "torque": {
+        "value": 305,
+        "unit": "Nm",
+        "status": "conflicting-sources",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "Two figures for the 3.2 L. The 1997 update section gives 305 Nm, the figure recorded here. The infobox gives 224 lb·ft, which converts at 1 lb·ft = 1.3558179 N·m to 303.7 N·m, stored as 304 N·m. The two differ by about 0.3%."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "honda-nsx-r-1992",
+      "name": "NSX-R (1992–1995)",
+      "productionYears": {
+        "start": 1992,
+        "end": 1995
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 2977,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-first-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+          "sourceNote": "The article gives the NSX-R's engine as the 3.0-litre unit. 2,977 cc is the infobox's figure for the 3.0 L."
+        }
+      },
+      "mass": {
+        "value": 1230,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "The article's final weight for the NSX-R, 1,230 kg, after about 120 kg was removed from the standard car."
+      },
+      "topSpeed": {
+        "value": 270,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "168 mph, the article's figure for the NSX-R with its changed final drive, converted at 1 mph = 1.609344 km/h: 270.37 km/h, stored as 270 km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "honda-nsx-r-2002",
+      "name": "NSX-R (2002–2005)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2005
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "C32B",
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 3179,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-honda-nsx-first-generation",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+          "sourceNote": "3,179 cc, the infobox's figure for the 3.2 L Honda C32B V6, the engine the article gives for the 2002 NSX-R."
+        }
+      },
+      "power": {
+        "value": 216.3,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "290 hp, Honda's rating, which the article says is identical to the standard NSX. Read as mechanical horsepower, 1 hp = 0.745699872 kW: 216.25 kW, stored as 216.3 kW. The article says the press has long suspected a higher true output; that is not stored."
+      },
+      "mass": {
+        "value": 1270,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-honda-nsx-first-generation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+        "sourceNote": "The article's figure for the 2002 NSX-R, 1,270 kg."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/honda-nsx-1990/hero.webp",
+    "alt": "Red first-generation Honda NSX coupé seen from the front three-quarter on grass, with its low nose and alloy wheels",
+    "width": 1546,
+    "height": 928,
+    "caption": "A 1993 NSX, from before the 2002 facelift.",
+    "credit": {
+      "author": "Charles01",
+      "title": "File:Honda NSX 1993 Castle Hedingham 2008.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_NSX_1993_Castle_Hedingham_2008.JPG",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/honda-nsx-1990/gallery-1.webp",
+      "alt": "Yellow Honda NSX seen from the front three-quarter at a show, with its wide low nose and alloy wheels",
+      "width": 1200,
+      "height": 725,
+      "caption": "A 1996 NSX in yellow, seen at a show.",
+      "credit": {
+        "author": "Calreyn88",
+        "title": "File:1996 Honda NSX 1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Honda_NSX_1.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-honda-nsx-first-generation", "wikipedia-honda-nsx"]
+}

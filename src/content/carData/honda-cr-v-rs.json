@@ -86,12 +86,12 @@
         "sourceNote": "Published as 187 hp at 6,000 rpm, with no PS or kW qualifier. Read as mechanical horsepower, the reading the article's own unit template uses, and converted at 1 hp = 0.745699872 kW, giving 139.45 kW. The article describes the 1.5-litre grades as 2WD in its Argentine passage, so the front-wheel-drive setting is taken from that; the table row itself does not state a drivetrain."
       },
       "torque": {
-        "value": 242.69,
+        "value": 243,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-honda-cr-v-sixth-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Honda_CR-V_(sixth_generation)",
-        "sourceNote": "Published as 179 lb-ft at 1,700–5,000 rpm, converted at 1 lb-ft = 1.3558179483 N⋅m, giving 242.69 N⋅m."
+        "sourceNote": "Published as 179 lb-ft at 1,700–5,000 rpm, converted at 1 lb-ft = 1.3558179483 N⋅m, giving 243 N⋅m. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "prices": [],
       "marketVariants": []

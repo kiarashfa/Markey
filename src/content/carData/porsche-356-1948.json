@@ -1,0 +1,115 @@
+{
+  "id": "porsche-356-1948",
+  "name": "Porsche 356 pre-A and A",
+  "fullName": "Porsche 356, 1948–1965",
+  "kind": "generation",
+  "parent": "porsche-356",
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1948,
+    "end": 1959
+  },
+  "bodyStyles": [
+    "coupe",
+    "convertible",
+    "roadster"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "successor": "porsche-356-1959",
+  "hero": {
+    "src": "/images/cars/porsche-356-1948/hero.webp",
+    "alt": "Black Porsche 356 pre-A coupé photographed from the front three-quarter, with its rounded nose, chrome bumper and steel wheels",
+    "width": 1600,
+    "height": 1037,
+    "caption": "A 1952 pre-A coupé, the body the 356 kept through its first decade.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:1952 Porsche 356 1500 Super in Black (Greenwich), front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1952_Porsche_356_1500_Super_in_Black_(Greenwich),_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "trims": [
+    {
+      "id": "porsche-356-pre-a-1100",
+      "name": "pre-A 1100 cc (Type 369)",
+      "productionYears": {
+        "start": 1948,
+        "end": 1953
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "four-speed manual",
+      "gears": 4,
+      "engine": {
+        "configuration": "air-cooled flat-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1100,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-356",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+          "sourceNote": "Stated as 1,100 cc in the body text, and as the 1.1 L Type 369 engine in the pre-A infobox for 1948–1953."
+        }
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-356-a-1582",
+      "name": "A 1582 cc (most typical engine)",
+      "productionYears": {
+        "start": 1955,
+        "end": 1959
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "four-speed manual",
+      "gears": 4,
+      "engine": {
+        "configuration": "air-cooled flat-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 1582,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-356",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+          "sourceNote": "Stated as 1582 cc for the 356 A engine the article calls the most typical."
+        }
+      },
+      "power": {
+        "value": 44.1,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-356",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+        "sourceNote": "60 PS at 4,500 rpm, converted at 1 PS = 0.73549875 kW: 60 × 0.73549875 = 44.13 kW, stored as 44.1 kW. The article gives this output for the most typical 356 A engine, so it is attached to this trim and not to the other A engines."
+      },
+      "torque": {
+        "value": 110,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-356",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_356",
+        "sourceNote": "Maximum torque of 110 Nm at 2,800 rpm, the article's own figure in newton-metres, not converted."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-356"]
+}

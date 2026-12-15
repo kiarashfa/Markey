@@ -1,0 +1,165 @@
+{
+  "id": "opel-zafira-a-1999",
+  "name": "Opel Zafira (A)",
+  "fullName": "Opel Zafira (A), 1999–2005",
+  "kind": "generation",
+  "parent": "opel-zafira",
+  "brandRef": "opel",
+  "generationCode": "T98",
+  "successor": "opel-zafira-b-2005",
+  "productionYears": {
+    "start": 1999,
+    "end": 2005
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Germany: Bochum (Opel-Werk Bochum)",
+    "Thailand: Rayong (GM Thailand)",
+    "Brazil: São José dos Campos (GM Brazil)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4317,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "width": {
+      "value": 1742,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "height": {
+      "value": 1684,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "wheelbase": {
+      "value": 2694,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "kerbWeight": {
+      "value": 1320,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "The infobox gives a range of 1,320–1,560 kg and marks it as a range across the body and engine combinations. The lowest figure is stored, and the article does not say which combination it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "opc-2-0-turbo-192-ps",
+      "name": "OPC 2.0 Turbo 192 PS (2001–2005)",
+      "productionYears": {
+        "start": 2001,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual only",
+      "engine": {
+        "code": "Z20LET",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 141.2158,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's OPC paragraph: 192 PS, converted at 1 PS = 0.73549875 kW: 141.2158 kW."
+      },
+      "zeroToHundredKph": {
+        "value": 8.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's OPC paragraph: 0–100 km/h (62 mph) in 8.2 seconds."
+      },
+      "topSpeed": {
+        "value": 220,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's OPC paragraph: top speed 220 km/h."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "2-2-turbodiesel-125-ps",
+      "name": "2.2 turbodiesel 125 PS (2002–2005)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "Y22DTR",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 91.9373,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's engine text: a 125 PS 2.2-litre option was added in January 2002. Converted at 1 PS = 0.73549875 kW: 91.9373 kW."
+      },
+      "seats": 7,
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-zafira-a-1999/hero.webp",
+    "alt": "Silver Opel Zafira A seven-seat MPV seen from the front three-quarter, with roof rails, parked on a brick-paved drive beside a hedge",
+    "width": 1600,
+    "height": 932,
+    "caption": "The first Zafira, from 1999. Its split back seat could fold into the floor, which Opel marketed as Flex 7.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2001 Opel Zafira (RHD) 1.8.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Opel_Zafira_(RHD)_1.8.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-zafira"
+  ]
+}

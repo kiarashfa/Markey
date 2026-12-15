@@ -1,0 +1,126 @@
+{
+  "id": "ferrari-288-gto-1984",
+  "name": "Ferrari 288 GTO",
+  "fullName": "Ferrari 288 GTO, 1984–1987",
+  "kind": "generation",
+  "parent": "ferrari-288-gto",
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1984,
+    "end": 1987
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Leonardo Fioravanti at Pininfarina; Nicola Materazzi (chief engineer)",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2450,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-288-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO"
+    },
+    "length": {
+      "value": 4290,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-288-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO"
+    },
+    "width": {
+      "value": 1910,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-288-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO"
+    },
+    "height": {
+      "value": 1120,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-288-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO"
+    }
+  },
+  "trims": [
+    {
+      "id": "ferrari-288-gto-road",
+      "name": "288 GTO road car",
+      "productionYears": {
+        "start": 1984,
+        "end": 1987
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "five-speed manual",
+      "gears": 5,
+      "engine": {
+        "code": "F114 B 000",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2855,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-288-gto",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+          "sourceNote": "Stated as 2,855 cc in the infobox for the F114 B 000 engine."
+        }
+      },
+      "power": {
+        "value": 294.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-288-gto",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+        "sourceNote": "400 PS, converted at 1 PS = 0.73549875 kW: 294.20 kW, stored as 294.2 kW."
+      },
+      "torque": {
+        "value": 496,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-288-gto",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+        "sourceNote": "496 Nm, the infobox's own figure in newton-metres, not converted."
+      },
+      "topSpeed": {
+        "value": 288,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-288-gto",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+        "sourceNote": "179 mph, the top speed the article gives from its Road & Track test, converted at 1 mph = 1.609344 km/h: 288.07 km/h, rounded to 288 km/h. The article gives this as a US-unit figure from a single test, not a manufacturer specification."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-288-gto-1984/hero.webp",
+    "alt": "Red Ferrari 288 GTO coupé seen from the front three-quarter on a white studio floor, with its louvred bonnet, nose intakes and alloy wheels",
+    "width": 1600,
+    "height": 1074,
+    "caption": "A 288 GTO shown indoors, with the wide body and vented bonnet that set it apart from the 308 it was based on.",
+    "credit": {
+      "author": "GTHO",
+      "title": "File:Ferrari 288 GTO (1).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_288_GTO_(1).JPG",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-ferrari-288-gto"]
+}

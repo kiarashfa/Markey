@@ -1,0 +1,165 @@
+{
+  "id": "ferrari-250-gto-1962",
+  "name": "Ferrari 250 GTO",
+  "fullName": "Ferrari 250 GTO, 1962–1964",
+  "kind": "generation",
+  "parent": "ferrari-250-gto",
+  "brandRef": "ferrari",
+  "productionYears": {
+    "start": 1962,
+    "end": 1964
+  },
+  "bodyStyles": [
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Giotto Bizzarrini, Sergio Scaglietti",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-250-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+    },
+    "length": {
+      "value": 4325,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-250-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+    },
+    "width": {
+      "value": 1600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-250-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+    },
+    "height": {
+      "value": 1210,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-250-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO"
+    },
+    "kerbWeight": {
+      "value": 880,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ferrari-250-gto",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+      "sourceNote": "Lowest value of the 880–950 kg range the infobox gives for the car. The article does not say which body series or chassis the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "ferrari-250-gto-series-i",
+      "name": "Series I bodywork (1962–1963)",
+      "productionYears": {
+        "start": 1962,
+        "end": 1963
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "five-speed manual",
+      "gears": 5,
+      "engine": {
+        "code": "Tipo 168 Comp/62",
+        "configuration": "V12 (60°)",
+        "cylinders": 12,
+        "displacement": {
+          "value": 2953,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-250-gto",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+          "sourceNote": "Stated as 2,953 cc in the infobox."
+        }
+      },
+      "power": {
+        "value": 220.6,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-250-gto",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+        "sourceNote": "300 PS at 7,500 rpm, converted at 1 PS = 0.73549875 kW: 220.65 kW, stored as 220.6 kW. The infobox gives this output for the car in general, and the article says the factory made minor engine changes in 1964, so the figure is attached to the Series I trim only."
+      },
+      "torque": {
+        "value": 294,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-250-gto",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+        "sourceNote": "30 kgm at 5,500 rpm, converted at 1 kgf·m = 9.80665 N·m: 294.20 N·m, stored as 294 N·m. The infobox gives this output in general; it is attached to the Series I trim for the same reason as the power figure."
+      },
+      "prices": [
+        {
+          "amount": 18000,
+          "currency": "USD",
+          "market": "US",
+          "year": 1962,
+          "status": "verified",
+          "source": "wikipedia-ferrari-250-gto",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+          "sourceNote": "The article gives $18,000 as the US price when the car was new. The article's first private sale, at $18,500 in July 1962, is a sale price and is not recorded here."
+        }
+      ],
+      "marketVariants": []
+    },
+    {
+      "id": "ferrari-250-gto-series-ii",
+      "name": "Series II bodywork, GTO '64 (1964)",
+      "productionYears": {
+        "start": 1964,
+        "end": 1964
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "five-speed manual",
+      "gears": 5,
+      "engine": {
+        "code": "Tipo 168 Comp/62",
+        "configuration": "V12 (60°)",
+        "cylinders": 12,
+        "displacement": {
+          "value": 2953,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-250-gto",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+          "sourceNote": "Stated as 2,953 cc in the infobox, for the whole run."
+        }
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-250-gto-1962/hero.webp",
+    "alt": "Dark red Ferrari 250 GTO coupé seen from the front three-quarter on grass, with its long nose, wire wheels and side air vents",
+    "width": 1600,
+    "height": 1009,
+    "caption": "Chassis 4091GT, rebodied by the factory in 1964 in the Series II style.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:1962 Ferrari 250 GTO sn 4091GT, front right.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1962_Ferrari_250_GTO_sn_4091GT,_front_right.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-250-gto"
+  ]
+}

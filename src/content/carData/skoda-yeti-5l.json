@@ -1,0 +1,482 @@
+{
+  "id": "skoda-yeti-5l",
+  "name": "Škoda Yeti",
+  "fullName": "Škoda Yeti, 2009–2017",
+  "kind": "generation",
+  "parent": "skoda-yeti",
+  "brandRef": "skoda-auto",
+  "generationCode": "5L",
+  "productionYears": {
+    "start": 2009,
+    "end": 2017
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "Thomas Ingenlath",
+  "assembly": [
+    "Kvasiny, Czech Republic",
+    "Nizhny Novgorod, Russia",
+    "Aurangabad, India",
+    "Yizheng, China",
+    "Oskemen, Kazakhstan",
+    "Solomonovo, Ukraine"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4222,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-skoda-yeti",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "sourceNote": "The article's infobox gives 4222 mm and its body text gives 4,223 mm. The two differ by 1 mm, and the article does not say which is the manufacturer's figure, so the infobox value is shown and both are recorded here."
+    },
+    "width": {
+      "value": 1793,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-yeti",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+    },
+    "height": {
+      "value": 1691,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-skoda-yeti",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+    },
+    "wheelbase": {
+      "value": 2578,
+      "unit": "mm",
+      "status": "conflicting-sources",
+      "source": "wikipedia-skoda-yeti",
+      "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "sourceNote": "The article's infobox gives 2578 mm and its body text gives 2,579 mm. The two differ by 1 mm, and the article does not say which is the manufacturer's figure, so the infobox value is shown and both are recorded here."
+    }
+  },
+  "trims": [
+    {
+      "id": "yeti-1-2-tsi-fwd",
+      "name": "1.2 TSI 77 kW (FWD, 6-speed manual)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "engine": {
+        "code": "CBZB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-yeti",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+        }
+      },
+      "power": {
+        "value": 77,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "77 kW (105 PS; 103 hp) at 5,000 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 175,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "175 Nm at 1,500–4,100 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 11.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article's metric 0–100 km/h column for this row. The same row also gives a 0–62 mph time, which is a different quantity and is not used."
+      },
+      "topSpeed": {
+        "value": 175,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "From the article's engine table, production 2009–2015."
+      },
+      "dragCoefficient": {
+        "value": 0.37,
+        "unit": "",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives a 0.37 drag coefficient for the Yeti without naming a trim, test or date. The author has assigned that model figure to this trim, and the same figure is recorded on every trim for the same reason."
+      },
+      "bootVolume": {
+        "value": 405,
+        "unit": "L",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives 405 litres with the rear seats in place and 1,760 litres with them removed. The seats-up figure is recorded here, and assigned to each trim by the author because the schema holds boot volume per trim. The article does not state its measurement basis (EPA, VDA or other)."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "yeti-1-6-tdi-greenline",
+      "name": "1.6 TDI CR GreenLine 77 kW (FWD, 5-speed manual)",
+      "productionYears": {
+        "start": 2010,
+        "end": 2015
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "5-speed manual",
+      "gears": 5,
+      "engine": {
+        "code": "CAYC",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-yeti",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+        }
+      },
+      "power": {
+        "value": 77,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "77 kW (105 PS; 103 hp) at 4,400 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "250 Nm at 1,500–2,500 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 12.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article's metric 0–100 km/h column for this row. The 0–62 mph column is not used."
+      },
+      "topSpeed": {
+        "value": 176,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "From the article's engine table, production 2010–2015."
+      },
+      "dragCoefficient": {
+        "value": 0.37,
+        "unit": "",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives a 0.37 drag coefficient for the Yeti without naming a trim, test or date. The author has assigned that model figure to this trim, and the same figure is recorded on every trim for the same reason."
+      },
+      "bootVolume": {
+        "value": 405,
+        "unit": "L",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives 405 litres with the rear seats in place and 1,760 litres with them removed. The seats-up figure is recorded here, and assigned to each trim by the author because the schema holds boot volume per trim. The article does not state its measurement basis (EPA, VDA or other)."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "yeti-1-8-tsi-awd",
+      "name": "1.8 TSI 112 kW (AWD, 6-speed manual)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2017
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "engine": {
+        "code": "CDAB",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1798,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-yeti",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+        }
+      },
+      "power": {
+        "value": 112,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "112 kW (152 PS; 150 hp) at 4,300–6,200 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "250 Nm at 1,500–4,200 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 8.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article's metric 0–100 km/h column for this row. The 0–62 mph column is not used."
+      },
+      "topSpeed": {
+        "value": 196,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "From the article's engine table, which gives production from 2009 with no end year. The trim is shown to 2017, the end of the generation."
+      },
+      "dragCoefficient": {
+        "value": 0.37,
+        "unit": "",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives a 0.37 drag coefficient for the Yeti without naming a trim, test or date. The author has assigned that model figure to this trim, and the same figure is recorded on every trim for the same reason."
+      },
+      "bootVolume": {
+        "value": 405,
+        "unit": "L",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives 405 litres with the rear seats in place and 1,760 litres with them removed. The seats-up figure is recorded here, and assigned to each trim by the author because the schema holds boot volume per trim. The article does not state its measurement basis (EPA, VDA or other)."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "yeti-2-0-tdi-awd",
+      "name": "2.0 TDI CR 103 kW (AWD, 6-speed manual)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2017
+      },
+      "drivetrain": "awd",
+      "powertrain": "diesel",
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "engine": {
+        "code": "CFHC",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-yeti",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+        }
+      },
+      "power": {
+        "value": 103,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "103 kW (140 PS; 138 hp) at 4,200 rpm, as the article's engine table gives it in kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "320 Nm at 1,750–2,500 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 9.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article's metric 0–100 km/h column for this row. The 0–62 mph column is not used."
+      },
+      "topSpeed": {
+        "value": 190,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "From the article's engine table, which gives production from 2009 with no end year. The trim is shown to 2017, the end of the generation."
+      },
+      "dragCoefficient": {
+        "value": 0.37,
+        "unit": "",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives a 0.37 drag coefficient for the Yeti without naming a trim, test or date. The author has assigned that model figure to this trim, and the same figure is recorded on every trim for the same reason."
+      },
+      "bootVolume": {
+        "value": 405,
+        "unit": "L",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives 405 litres with the rear seats in place and 1,760 litres with them removed. The seats-up figure is recorded here, and assigned to each trim by the author because the schema holds boot volume per trim. The article does not state its measurement basis (EPA, VDA or other)."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "yeti-1-4-tsi-awd",
+      "name": "1.4 TSI 110 kW (AWD, 6-speed DSG)",
+      "productionYears": {
+        "start": 2015,
+        "end": 2017
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "6-speed DSG",
+      "gears": 6,
+      "engine": {
+        "code": "CDGA",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1395,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-skoda-yeti",
+          "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti"
+        }
+      },
+      "power": {
+        "value": 110,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "110 kW (150 PS; 148 hp) at 5,000 rpm, as the article's engine table gives it in kW. Post-facelift row."
+      },
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "250 Nm at 1,500–3,500 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 8.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article's metric 0–100 km/h column for the DSG row. The 0–62 mph column is not used."
+      },
+      "topSpeed": {
+        "value": 192,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "From the article's engine table, production from 2015."
+      },
+      "dragCoefficient": {
+        "value": 0.37,
+        "unit": "",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives a 0.37 drag coefficient for the Yeti without naming a trim, test or date. The author has assigned that model figure to this trim, and the same figure is recorded on every trim for the same reason."
+      },
+      "bootVolume": {
+        "value": 405,
+        "unit": "L",
+        "status": "estimated",
+        "source": "wikipedia-skoda-yeti",
+        "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+        "sourceNote": "The article gives 405 litres with the rear seats in place and 1,760 litres with them removed. The seats-up figure is recorded here, and assigned to each trim by the author because the schema holds boot volume per trim. The article does not state its measurement basis (EPA, VDA or other)."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/skoda-yeti/hero.webp",
+    "alt": "Silver pre-facelift Škoda Yeti parked at the kerb, seen from the front three-quarter with its plain white number plate, roof rails and dark wheel arches",
+    "width": 1600,
+    "height": 816,
+    "caption": "The pre-facelift Yeti. The 2013 facelift changed the bumpers and the four-wheel-drive coupling but stayed within this generation.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2011 Skoda Yeti S TSi 1.2 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Skoda_Yeti_S_TSi_1.2_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/skoda-yeti/gallery-1.webp",
+      "alt": "Red facelifted Škoda Yeti with a black roof, black grille and black alloy wheels, standing on a motor show stand",
+      "width": 1200,
+      "height": 799,
+      "caption": "A facelifted Yeti in two-tone red and black on a motor show stand.",
+      "credit": {
+        "author": "Jakub \"Flyz1\" Maciejewski",
+        "title": "File:Škoda Yeti (MSP16).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Yeti_(MSP16).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-skoda-yeti"
+  ]
+}

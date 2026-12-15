@@ -1,0 +1,22 @@
+{
+  "id": "dodge",
+  "name": "Dodge",
+  "countryOfOrigin": "United States",
+  "founded": 1900,
+  "logo": {
+    "src": "/images/brands/dodge.svg",
+    "alt": "The Dodge logo: the word DODGE in wide black capitals, with a red, angular three-part emblem at its right end",
+    "credit": {
+      "author": "Stellantis N.V.",
+      "title": "File:Dodge 2022 logo.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_2022_logo.svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "Displayed unmodified to identify this manufacturer's cars, editorially and without any suggestion of endorsement or affiliation. Commons records the file as public domain for copyright purposes; the basis for display here is trademark nominative use, not a copyright licence."
+    }
+  },
+  "accentColor": "#e02826",
+  "accentColorNote": "Sampled from the red fill (#E02826) of the emblem in the mark's own SVG source. The wordmark is black (#000000). The red is the only chromatic colour in the mark, so it is taken as the accent; the black is not used.",
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-dodge", "commons-file-dodge-2022-logo-svg"]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "pontiac-firebird-first-gen",
+  "name": "Pontiac Firebird (first generation)",
+  "fullName": "Pontiac Firebird (first generation), 1967–1969",
+  "kind": "generation",
+  "parent": "pontiac-firebird",
+  "brandRef": "pontiac",
+  "productionYears": {
+    "start": 1967,
+    "end": 1969
+  },
+  "successor": "pontiac-firebird-second-gen",
+  "bodyStyles": [
+    "coupe",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Jack Humbert",
+  "assembly": [
+    "Lordstown, Ohio, United States (1967–1969)",
+    "Van Nuys, California, United States (1968–1969)",
+    "Norwood, Ohio, United States (1969)"
+  ],
+  "trims": [
+    {
+      "id": "326-v8-1967",
+      "name": "326 V8, two-barrel (1967)",
+      "productionYears": {
+        "start": 1967,
+        "end": 1967
+      },
+      "engine": {
+        "code": "L30",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 186.42497,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+        "sourceNote": "250 hp, the brake horsepower rating in use before GM's 1971 change to net ratings, converted at 1 hp = 0.745699872 kW: 186.42497 kW. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 183.9 kW, 1.4% lower."
+      },
+      "dimensions": {
+        "wheelbase": {
+          "value": 2746,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+          "sourceNote": "108.1 in, converted at 25.4 mm per in: 2,745.74 mm, stored rounded to 2,746 mm. Infobox figure for the 1967 car."
+        },
+        "length": {
+          "value": 4796,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+          "sourceNote": "188.8 in, converted at 25.4 mm per in: 4,795.52 mm, stored rounded to 4,796 mm. Infobox figure for the 1967 car."
+        },
+        "width": {
+          "value": 1844,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+          "sourceNote": "72.6 in, converted at 25.4 mm per in: 1,844.04 mm, stored rounded to 1,844 mm. Infobox figure for the 1967 car."
+        },
+        "height": {
+          "value": 1308,
+          "unit": "mm",
+          "status": "verified",
+          "source": "wikipedia-pontiac-firebird",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+          "sourceNote": "51.5 in, converted at 25.4 mm per in: 1,308.1 mm, stored rounded to 1,308 mm. Infobox figure for the 1967 car."
+        }
+      }
+    },
+    {
+      "id": "400-ram-air-1967",
+      "name": "400 Ram Air V8 (1967)",
+      "productionYears": {
+        "start": 1967,
+        "end": 1967
+      },
+      "engine": {
+        "code": "L67",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 242.35276,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+        "sourceNote": "325 hp, brake horsepower as rated before 1971, converted at 1 hp = 0.745699872 kW: 242.35276 kW. The article's 1967 engine table gives the L67 Ram Air 400 this figure. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 239.0 kW, 1.4% lower."
+      }
+    },
+    {
+      "id": "400-ram-air-iv-1969",
+      "name": "400 Ram Air IV V8 (1969)",
+      "productionYears": {
+        "start": 1969,
+        "end": 1969
+      },
+      "engine": {
+        "code": "L67",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 257.26646,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-pontiac-firebird",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+        "sourceNote": "345 hp at 5,000 rpm, brake horsepower as rated before 1971, converted at 1 hp = 0.745699872 kW: 257.26646 kW. The article gives hp with no mechanical or metric qualifier; read as mechanical horsepower, which fits its US units. Read as metric PS the figure would be 253.7 kW, 1.4% lower."
+      },
+      "torque": {
+        "value": 583,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-pontiac-firebird",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+        "sourceNote": "430 lb·ft at 3,400 rpm, converted at 1 lb·ft = 1.3558179483 N·m: 583.0 N·m, stored rounded to 583 N·m."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/pontiac-firebird-first-gen/hero.webp",
+    "alt": "Light-blue 1967 Pontiac Firebird hardtop coupe seen from the front three-quarter, with a chrome-framed grille and four headlamps",
+    "width": 1600,
+    "height": 812,
+    "caption": "The 1967 car: bumpers built into the nose, which the article calls the start of a Pontiac styling trend.",
+    "credit": {
+      "author": "Riley from Christchurch, New Zealand",
+      "title": "File:1967 Pontiac Firebird 400 (30250531103) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_400_(30250531103)_(cropped).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/pontiac-firebird-first-gen/gallery-1.webp",
+      "alt": "Gold 1967 Pontiac Firebird convertible with the top down, seen from the front three-quarter",
+      "width": 1200,
+      "height": 668,
+      "caption": "The convertible, offered alongside the hardtop coupe through the 1969 model year.",
+      "credit": {
+        "author": "MercurySable99",
+        "title": "File:1967 Pontiac Firebird 400 convertible, front left, 08-27-2023.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_400_convertible,_front_left,_08-27-2023.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-pontiac-firebird"
+  ]
+}

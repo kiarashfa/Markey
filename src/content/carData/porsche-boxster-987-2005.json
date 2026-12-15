@@ -1,0 +1,225 @@
+{
+  "id": "porsche-boxster-987-2005",
+  "name": "Porsche Boxster and Cayman (987)",
+  "fullName": "Porsche Boxster and Cayman (987), 2005–2012",
+  "kind": "generation",
+  "parent": "porsche-boxster-cayman",
+  "brandRef": "porsche",
+  "generationCode": "987",
+  "predecessor": "porsche-boxster-986-1996",
+  "successor": "porsche-boxster-981-2012",
+  "productionYears": {
+    "start": 2005,
+    "end": 2012
+  },
+  "bodyStyles": [
+    "roadster",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "dimensions": {
+    "wheelbase": {
+      "value": 2416,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-987",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+      "sourceNote": "Infobox figure, the same for the Boxster and the Cayman."
+    },
+    "kerbWeight": {
+      "value": 1295,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-boxster-and-cayman-987",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+      "sourceNote": "Infobox figure for the Boxster only. The same infobox gives 1340 kg for the Cayman, which is not stored at generation level because the two bodies differ in weight. The article gives no year or transmission for the figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "boxster-2-7-2005",
+      "name": "Boxster 2.7 (2005–2006)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 176,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "Body text: the base engine is a 2.7-litre 176 kW flat-6. The 2005 year table gives 240 PS, which converts to 176.5 kW at 1 PS = 0.73549875 kW; the article's own kW figure is stored."
+      },
+      "zeroToHundredKph": {
+        "value": 6.2,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 0–100 km/h column, 2005 row, manual (5-speed) version."
+      },
+      "topSpeed": {
+        "value": 256,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 2005 row, manual (5-speed) version."
+      },
+      "prices": []
+    },
+    {
+      "id": "boxster-s-3-2-2005",
+      "name": "Boxster S 3.2 (2005–2006)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 206,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "Body text: the Boxster S gets a 3.2-litre 206 kW engine. The 2005 year table gives 280 PS, which converts to 205.9 kW at 1 PS = 0.73549875 kW; the article's kW figure is stored."
+      },
+      "zeroToHundredKph": {
+        "value": 5.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 0–100 km/h column, 2005 row, manual (6-speed) version."
+      },
+      "topSpeed": {
+        "value": 268,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 2005 row, manual (6-speed) version."
+      },
+      "prices": []
+    },
+    {
+      "id": "boxster-2-7-2007",
+      "name": "Boxster 2.7 (2007–2008)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2008
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 183,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "Conflict inside one article. The 2007 body text gives 183 kW for the revised base engine (the same as the Cayman); the year table gives 245 PS for the same engine, which is 180.2 kW at 1 PS = 0.73549875 kW. The stored figure is the body text's kW value. The two differ by under 2%."
+      },
+      "zeroToHundredKph": {
+        "value": 6.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 0–100 km/h column, 2007 row, manual (5-speed) version."
+      },
+      "topSpeed": {
+        "value": 258,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 2007 row, manual (5-speed) version."
+      },
+      "prices": []
+    },
+    {
+      "id": "boxster-s-3-4-2007",
+      "name": "Boxster S 3.4 (2007–2008)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2008
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "flat-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 220,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "Conflict inside one article. The 2007 body text gives 220 kW for the upgraded 3.4-litre Boxster S engine (the same as the Cayman S); the year table gives 295 PS for the same engine, which is 217.0 kW at 1 PS = 0.73549875 kW. The stored figure is the body text's kW value. The two differ by under 2%."
+      },
+      "zeroToHundredKph": {
+        "value": 5.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 0–100 km/h column, 2007 row, manual (6-speed) version."
+      },
+      "topSpeed": {
+        "value": 272,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-boxster-and-cayman-987",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+        "sourceNote": "The article's Boxster year table, 2007 row, manual (6-speed) version."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-boxster-987-2005/hero.webp",
+    "alt": "Red Porsche Boxster roadster with its black soft top raised, seen in profile on a wet street in front of a brick house and a black railing",
+    "width": 1600,
+    "height": 1200,
+    "caption": "A Boxster with its soft top raised. The 987 went on sale as a roadster in 2005, and the fixed-roof Cayman joined it in 2006.",
+    "credit": {
+      "author": "Robert-brook",
+      "title": "File:A red Porsche Boxster convertible.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_red_Porsche_Boxster_convertible.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-boxster-and-cayman-987"
+  ]
+}

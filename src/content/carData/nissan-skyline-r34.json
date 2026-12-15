@@ -1,0 +1,221 @@
+{
+  "id": "nissan-skyline-r34",
+  "name": "Nissan Skyline",
+  "fullName": "Nissan Skyline R34, 1998–2002",
+  "kind": "generation",
+  "parent": "nissan-skyline",
+  "brandRef": "nissan",
+  "generationCode": "R34",
+  "productionYears": {
+    "start": 1998,
+    "end": 2002
+  },
+  "bodyStyles": [
+    "saloon",
+    "coupe"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd",
+    "4wd",
+    "awd"
+  ],
+  "segment": "d-segment",
+  "designer": "Kozo Watanabe",
+  "assembly": [
+    "Japan: Musashimurayama"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4580,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 4,580 mm for the coupé. The GT-R is 4,600 mm and the sedan 4,705 mm."
+    },
+    "width": {
+      "value": 1720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,720 mm for the coupé. The sedan is 1,725 mm and the GT-R 1,785 mm."
+    },
+    "height": {
+      "value": 1340,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "Lowest of the article's figures, 1,340 mm for the coupé. The GT-R is 1,360 mm and the sedan runs to 1,385 mm."
+    },
+    "wheelbase": {
+      "value": 2665,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The article gives one wheelbase for the generation."
+    },
+    "kerbWeight": {
+      "value": 1330,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-nissan-skyline",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,330 kg for the coupé. The full published range is 1,330–1,460 kg (coupé), 1,360–1,490 kg (sedan) and 1,540–1,580 kg (GT-R)."
+    }
+  },
+  "trims": [
+    {
+      "id": "gt",
+      "name": "GT (HR34)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2002
+      },
+      "engine": {
+        "code": "RB20DE",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 114.00230625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "155 PS, converted at 1 PS = 0.73549875 kW. The article's model table gives this figure for the 4-door GT and the 2-door GT alike."
+      },
+      "torque": {
+        "value": 186,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "25gt",
+      "name": "25GT (ER34)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2002
+      },
+      "engine": {
+        "code": "RB25DE NEO",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "naturally-aspirated"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 147.09975,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "200 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 255,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "25gt-turbo",
+      "name": "25GT Turbo (ER34)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2002
+      },
+      "engine": {
+        "code": "RB25DET",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 205.93965,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "280 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 343,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "gt-r",
+      "name": "GT-R (BNR34)",
+      "productionYears": {
+        "start": 1999,
+        "end": 2002
+      },
+      "engine": {
+        "code": "RB26DETT",
+        "configuration": "inline-6",
+        "cylinders": 6,
+        "aspiration": "turbocharged"
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 205.93965,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-nissan-skyline",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+        "sourceNote": "280 PS, the figure the article gives as advertised, converted at 1 PS = 0.73549875 kW. The article gives no torque figure for the standard GT-R, so none is recorded."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-skyline-r34/hero.webp",
+    "alt": "Millennium Jade green Nissan Skyline GT-R (R34) coupé on a white showroom floor, seen from the front three-quarter angle, with a GT-R badge on the grille and a rear spoiler",
+    "width": 1280,
+    "height": 715,
+    "caption": "The R34 GT-R in Millennium Jade. The article's caption identifies this car as a GT-R M·spec Nür in that colour.",
+    "credit": {
+      "author": "Tennen-Gas",
+      "title": "File:Nissan Skyline R34 GT-R Nür 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R34_GT-R_Nür_001.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-skyline"
+  ]
+}

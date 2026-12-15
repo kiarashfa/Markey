@@ -1,0 +1,296 @@
+{
+  "id": "opel-zafira-c-2011",
+  "name": "Opel Zafira (C)",
+  "fullName": "Opel Zafira (C) Tourer, 2011–2019",
+  "kind": "generation",
+  "parent": "opel-zafira",
+  "brandRef": "opel",
+  "generationCode": "A11",
+  "predecessor": "opel-zafira-b-2005",
+  "productionYears": {
+    "start": 2011,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "lpg",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Quentin Huber (facelift, exterior)",
+  "assembly": [
+    "Germany: Bochum (until 2014)",
+    "Germany: Rüsselsheim (from 2014)",
+    "Russia: Kaliningrad (2012–2015)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4660,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the Zafira C."
+    },
+    "width": {
+      "value": 1820,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the Zafira C."
+    },
+    "height": {
+      "value": 1690,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the Zafira C."
+    },
+    "wheelbase": {
+      "value": 2760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "Infobox figure for the Zafira C."
+    },
+    "kerbWeight": {
+      "value": 1565,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-opel-zafira",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "sourceNote": "The infobox gives a range of 1,565–1,685 kg across the body and engine combinations. The lowest figure is stored, and the article does not say which combination it belongs to."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-6-sidi-turbo-170-ps",
+      "name": "1.6 SIDI Turbo 170 PS (2013–2019)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 125.0348,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 170 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW: 125.0348 kW."
+      },
+      "torque": {
+        "value": 260,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 260 Nm at 1,650–3,200 rpm. The table's overboost figure of 280 Nm at 4,250 rpm is not stored as the torque."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "1-6-sidi-turbo-200-ps",
+      "name": "1.6 SIDI Turbo 200 PS (2014–2019)",
+      "productionYears": {
+        "start": 2014,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 147.0998,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 200 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW: 147.0998 kW."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's petrol engine table: 280 Nm at 1,650–3,500 rpm. The table's overboost figure of 300 Nm at 4,250 rpm is not stored as the torque."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "2-0-cdti-165-ps",
+      "name": "2.0 CDTI 165 PS (2012–2014)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2014
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1956,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        }
+      },
+      "power": {
+        "value": 121.3573,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 165 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW: 121.3573 kW."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 350 Nm at 1,750–2,500 rpm."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "2-0-cdti-bi-turbo-195-ps",
+      "name": "2.0 CDTI Bi-Turbo 195 PS (2012–2019)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1956,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 143.4223,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 195 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW: 143.4223 kW."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 400 Nm at 1,750–2,500 rpm."
+      },
+      "seats": 7,
+      "prices": []
+    },
+    {
+      "id": "1-6-cdti-136-ps",
+      "name": "1.6 CDTI 136 PS (2013–2019)",
+      "productionYears": {
+        "start": 2013,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-zafira",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira"
+        }
+      },
+      "power": {
+        "value": 100.0278,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 136 PS at 3,500–4,000 rpm. Converted at 1 PS = 0.73549875 kW: 100.0278 kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-zafira",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Zafira",
+        "sourceNote": "The article's diesel engine table: 320 Nm at 2,000 rpm."
+      },
+      "seats": 7,
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-zafira-c-2011/hero.webp",
+    "alt": "Silver Opel Zafira Tourer on a motor show stand, seen from the front three-quarter on a reflective black floor",
+    "width": 1600,
+    "height": 1067,
+    "caption": "The third Zafira, called the Zafira Tourer, was shown as a concept in 2011 and went on sale that November. The article says it was largely based on the Astra J.",
+    "credit": {
+      "author": "Thesupermat",
+      "title": "File:Opel Zafira Tourer - Mondial de l'Automobile de Paris 2014 - 001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_Tourer_-_Mondial_de_l'Automobile_de_Paris_2014_-_001.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-zafira"
+  ]
+}

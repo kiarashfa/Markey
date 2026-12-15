@@ -112,12 +112,12 @@
         "sourceNote": "The electronically limited top speed, published as 261 mph and converted at 1 mile = 1.609344 km, giving 420.0 km/h. Without the limiter's key the article gives 233 to 236 mph, which is not stored."
       },
       "mass": {
-        "value": 1995.81,
+        "value": 1996,
         "unit": "kg",
         "status": "estimated",
         "source": "wikipedia-bugatti-chiron",
         "sourceUrl": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
-        "sourceNote": "The infobox gives 4,400 lb, marked as an estimate, which is 1,995.81 kg at 1 lb = 0.45359237 kg. The estimate comes from a 2016 first-look review cited by the article, and it is not a manufacturer weight."
+        "sourceNote": "The infobox gives 4,400 lb, marked as an estimate, which is 1,996 kg at 1 lb = 0.45359237 kg. The estimate comes from a 2016 first-look review cited by the article, and it is not a manufacturer weight. Stored rounded to a whole kg, the precision of the published figure."
       },
       "frontalArea": {
         "value": 2.1,

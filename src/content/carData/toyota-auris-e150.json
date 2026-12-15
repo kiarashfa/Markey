@@ -1,0 +1,261 @@
+{
+  "id": "toyota-auris-e150",
+  "name": "Toyota Auris",
+  "fullName": "Toyota Auris, 2006–2012",
+  "kind": "generation",
+  "parent": "toyota-auris",
+  "brandRef": "toyota",
+  "generationCode": "E150",
+  "productionYears": {
+    "start": 2006,
+    "end": 2012
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Koichi Suga and Samuel Guinefoleau",
+  "assembly": [
+    "Toyota, Aichi, Japan",
+    "Kanegasaki, Iwate, Japan",
+    "Adapazarı, Turkey",
+    "Burnaston, England"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4224,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "From the first-generation infobox. The article gives one length for the body, so it is the generation default."
+    },
+    "width": {
+      "value": 1760,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris"
+    },
+    "height": {
+      "value": 1516,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris"
+    },
+    "wheelbase": {
+      "value": 2600,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris"
+    },
+    "kerbWeight": {
+      "value": 1240,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-toyota-auris",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+      "sourceNote": "The infobox gives a range of 1,240–1,370 kg. The lowest figure is stored at generation level, and the range is recorded here. The article does not say which engine or weighing standard the range describes."
+    }
+  },
+  "trims": [
+    {
+      "id": "auris-e150-1-33-dual-vvt-i",
+      "name": "1.33 Dual VVT-i (101 PS)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2012
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "1NR-FE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1329,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's European engine table."
+        }
+      },
+      "power": {
+        "value": 74.285374,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "101 PS at 6,000 rpm, the article's figure from its European engine table, converted at 1 PS = 0.73549875 kW (101 × 0.73549875 = 74.285374 kW)."
+      },
+      "torque": {
+        "value": 132,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "132 Nm at 3,800 rpm, from the article's European engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "auris-e150-1-6-valvematic",
+      "name": "1.6 Valvematic (132 PS)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2012
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "1ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's European engine table."
+        }
+      },
+      "power": {
+        "value": 97.085835,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "132 PS at 6,400 rpm, the article's figure from its European engine table, converted at 1 PS = 0.73549875 kW (132 × 0.73549875 = 97.085835 kW)."
+      },
+      "torque": {
+        "value": 160,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "160 Nm at 4,400 rpm, from the article's European engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "auris-e150-1-8-valvematic",
+      "name": "1.8 Valvematic (147 PS)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2012
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "2ZR-FAE",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1797,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's European engine table."
+        }
+      },
+      "power": {
+        "value": 108.118316,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "147 PS at 6,400 rpm, the article's figure from its European engine table, converted at 1 PS = 0.73549875 kW (147 × 0.73549875 = 108.118316 kW)."
+      },
+      "torque": {
+        "value": 180,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "180 Nm at 4,000 rpm, from the article's European engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "auris-e150-2-2-d-cat",
+      "name": "2.2 D-CAT (177 PS)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2012
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "2AD-FHV",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2231,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-toyota-auris",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+          "sourceNote": "From the article's European engine table."
+        }
+      },
+      "power": {
+        "value": 130.183279,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "177 PS at 3,600 rpm, the article's figure from its European engine table, converted at 1 PS = 0.73549875 kW (177 × 0.73549875 = 130.183279 kW)."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-toyota-auris",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Toyota_Auris",
+        "sourceNote": "400 Nm at 2,000–2,800 rpm, from the article's European engine table."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-auris-e150/hero.webp",
+    "alt": "Silver first-generation Toyota Auris five-door hatchback seen from the front three-quarter on a brick paved forecourt, with a Toyota emblem on its wide grille",
+    "width": 1600,
+    "height": 903,
+    "caption": "A facelifted first-generation Auris five-door, photographed in Germany in 2012.",
+    "credit": {
+      "author": "M 93",
+      "title": "File:Toyota Auris Life (Facelift) – Frontansicht, 18. März 2012, Wuppertal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Auris_Life_(Facelift)_–_Frontansicht,_18._März_2012,_Wuppertal.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-toyota-auris"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "peugeot-106",
+  "name": "Peugeot 106",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 1991,
+    "end": 2003
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-106"
+  ]
+}

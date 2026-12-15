@@ -1,0 +1,201 @@
+{
+  "id": "cadillac-escalade-2007",
+  "name": "Cadillac Escalade (GMT900)",
+  "fullName": "Cadillac Escalade (GMT900), 2007–2014",
+  "kind": "generation",
+  "parent": "cadillac-escalade",
+  "brandRef": "cadillac",
+  "generationCode": "GMT900",
+  "predecessor": "cadillac-escalade-2002",
+  "successor": "cadillac-escalade-2015",
+  "productionYears": {
+    "start": 2007,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd",
+    "awd"
+  ],
+  "segment": "suv-large",
+  "positioning": "luxury",
+  "designer": "Wayne Cherry",
+  "assembly": [
+    "Arlington, Texas, United States (Arlington Assembly)",
+    "Silao, Guanajuato, Mexico (Silao Assembly; EXT only)",
+    "Kaliningrad, Russia (Avtotor)"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 5144,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "202.5 in for the standard-length body, converted at 25.4 mm per inch (5,143.5 mm), rounded half up to whole mm. The ESV is 222.9 in."
+    },
+    "width": {
+      "value": 2007,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "79.0 in, converted at 25.4 mm per inch (2,006.6 mm), rounded to whole mm."
+    },
+    "wheelbase": {
+      "value": 2946,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-cadillac-escalade",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+      "sourceNote": "116.0 in for the standard-length body, converted at 25.4 mm per inch (2,946.4 mm), rounded to whole mm. The ESV is 130.0 in."
+    },
+    "kerbWeight": {
+      "value": null,
+      "unit": "kg",
+      "status": "placeholder",
+      "sourceNote": "The article gives no kerb weight for this generation. NHTSA's Canadian Vehicle Specifications list curb weights of 2,527 to 2,581 kg for the standard-length all-wheel-drive model across the 2007 to 2014 model years. Those are Canadian-market records that change by model year, so no single figure is stored for the generation."
+    }
+  },
+  "trims": [
+    {
+      "id": "6-2-rwd-2007-2014",
+      "name": "6.2 L Vortec 6200 V8, rear-wheel drive",
+      "productionYears": {
+        "start": 2007,
+        "end": 2014
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed 6L80 automatic",
+      "gears": 6,
+      "engine": {
+        "code": "L92",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6200,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.2 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 301,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "403 hp for the 6.2 L V8, converted at 1 hp = 0.745699872 kW (300.52 kW), rounded to whole kW. The article gives this for the engine, not by drive layout, so the same figure is recorded on both drive variants."
+      },
+      "torque": {
+        "value": 565,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "417 lb·ft for the 6.2 L V8, converted at 1 lb·ft = 1.3558179483 N·m (565.38 N·m), rounded to whole N·m. Engine figure, as the article gives it."
+      },
+      "dragCoefficient": {
+        "value": 0.363,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "The article gives 0.363 for the new body of this generation, so it applies to both drive variants."
+      },
+      "fuelEconomy": {
+        "value": 14.7,
+        "unit": "L/100km",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "EPA combined rating of 16 mpg (US) for the 2013 short-wheelbase 2WD model, as the article reports it from fueleconomy.gov. Converted at 1 mpg (US) = 235.215 / mpg L/100km, giving 14.70 L/100km. This is the 2013 model year only and does not describe the whole 2007 to 2014 run."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "6-2-awd-2007-2014",
+      "name": "6.2 L Vortec 6200 V8, all-wheel drive",
+      "productionYears": {
+        "start": 2007,
+        "end": 2014
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "6-speed 6L80 automatic",
+      "gears": 6,
+      "engine": {
+        "code": "L92",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 6200,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-cadillac-escalade",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+          "sourceNote": "6.2 L as stated in the article, converted at 1 L = 1,000 cc."
+        }
+      },
+      "power": {
+        "value": 301,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "403 hp for the 6.2 L V8, converted at 1 hp = 0.745699872 kW (300.52 kW), rounded to whole kW. The article gives this for the engine, not by drive layout, so the same figure is recorded on both drive variants."
+      },
+      "torque": {
+        "value": 565,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "417 lb·ft for the 6.2 L V8, converted at 1 lb·ft = 1.3558179483 N·m (565.38 N·m), rounded to whole N·m. Engine figure, as the article gives it."
+      },
+      "dragCoefficient": {
+        "value": 0.363,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-cadillac-escalade",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+        "sourceNote": "The article gives 0.363 for the new body of this generation, so it applies to both drive variants."
+      },
+      "seats": 8,
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/cadillac-escalade-2007/hero.webp",
+    "alt": "A white Cadillac Escalade of the third generation seen from the front three-quarter angle, with a vertical-bar grille and a round blue and chrome badge at its centre",
+    "width": 1600,
+    "height": 862,
+    "caption": "The 2009 model pictured, on the GMT900 platform that the Escalade shared with its Chevrolet and GMC companions from 2007.",
+    "credit": {
+      "author": "MercurySable99",
+      "title": "File:2009 Cadillac Escalade AWD, front left, 08-24-2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Cadillac_Escalade_AWD,_front_left,_08-24-2022.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-cadillac-escalade"
+  ]
+}

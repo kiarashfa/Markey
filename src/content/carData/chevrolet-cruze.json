@@ -1,0 +1,18 @@
+{
+  "id": "chevrolet-cruze",
+  "name": "Chevrolet Cruze",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "chevrolet",
+  "productionYears": {
+    "start": 2008,
+    "end": 2023
+  },
+  "fullName": "Chevrolet Cruze, 2008–2023",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-chevrolet-cruze"
+  ]
+}

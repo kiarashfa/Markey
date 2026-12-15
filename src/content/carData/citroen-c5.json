@@ -1,0 +1,16 @@
+{
+  "id": "citroen-c5",
+  "name": "Citroën C5",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "citroen",
+  "productionYears": {
+    "start": 2000,
+    "end": 2019
+  },
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-citroen-c5"
+  ]
+}

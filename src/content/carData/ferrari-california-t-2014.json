@@ -1,0 +1,139 @@
+{
+  "id": "ferrari-california-t-2014",
+  "name": "Ferrari California T",
+  "fullName": "Ferrari California T (2014–2017)",
+  "kind": "generation",
+  "parent": "ferrari-california",
+  "brandRef": "ferrari",
+  "generationCode": "F149M",
+  "predecessor": "ferrari-california-2008",
+  "productionYears": {
+    "start": 2014,
+    "end": 2017
+  },
+  "bodyStyles": [
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "dimensions": {
+    "length": {
+      "value": 4570,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure for the California T."
+    },
+    "width": {
+      "value": 1910,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure for the California T."
+    },
+    "height": {
+      "value": 1322,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure for the California T."
+    },
+    "wheelbase": {
+      "value": 2670,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure for the California T."
+    },
+    "kerbWeight": {
+      "value": 1730,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "The infobox's European figure, 3,813 lb, converted at 1 lb = 0.45359237 kg (1,730 kg). The infobox's US figure, 4,064 lb, comes from a Car and Driver test and is a different basis, so it is not stored. Stored rounded to a whole kg, the precision of the published figure."
+    }
+  },
+  "trims": [
+    {
+      "id": "california-t",
+      "name": "California T (2014–2017)",
+      "productionYears": {
+        "start": 2014,
+        "end": 2017
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "7-speed dual-clutch",
+      "engine": {
+        "code": "F154 BB",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 3855,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-california",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California"
+        },
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 412,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Article text: 412 kW at 7,500 rpm, matching the infobox."
+      },
+      "torque": {
+        "value": 755,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Article text: 755 Nm at 4,750 rpm."
+      },
+      "topSpeed": {
+        "value": 315,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Published as 196 mph in the article, converted at 1 mi = 1.609344 km: 315 km/h, stored to two decimals. Stored rounded to a whole km/h, the precision of the published figure."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-california-t-2014/hero.webp",
+    "alt": "Silver Ferrari California T convertible with its roof stowed, photographed three-quarter front on a show stand at a motor show, with people standing behind it",
+    "width": 1600,
+    "height": 1067,
+    "caption": "The turbocharged second generation, shown at the 2014 Paris show. Its front fascia was influenced by the F12, the article says.",
+    "credit": {
+      "author": "Thesupermat",
+      "title": "File:Ferrari California T - Mondial de l'Automobile de Paris 2014 - 003.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_California_T_-_Mondial_de_l'Automobile_de_Paris_2014_-_003.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-california"
+  ]
+}

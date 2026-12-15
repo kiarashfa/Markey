@@ -1,0 +1,18 @@
+{
+  "id": "nissan-x-trail",
+  "name": "Nissan X-Trail",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "nissan",
+  "productionYears": {
+    "start": 2000,
+    "end": null
+  },
+  "fullName": "Nissan X-Trail, 2000–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-nissan-x-trail"
+  ]
+}

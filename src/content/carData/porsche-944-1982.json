@@ -1,0 +1,288 @@
+{
+  "id": "porsche-944-1982",
+  "name": "Porsche 944",
+  "fullName": "Porsche 944, 1982–1991",
+  "kind": "generation",
+  "parent": "porsche-944",
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1982,
+    "end": 1991
+  },
+  "bodyStyles": [
+    "coupe",
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "designer": "Harm Lagaay",
+  "dimensions": {
+    "wheelbase": {
+      "value": 2400,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-944",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944"
+    },
+    "width": {
+      "value": 1735,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-944",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944"
+    },
+    "height": {
+      "value": 1275,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-944",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944"
+    }
+  },
+  "trims": [
+    {
+      "id": "porsche-944-2-5-l-1982",
+      "name": "2.5 L (1982–1987)",
+      "productionYears": {
+        "start": 1982,
+        "end": 1987
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/40",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 2479,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-944",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+          "sourceNote": "Stated as 2479 cc for the all-alloy four."
+        }
+      },
+      "power": {
+        "value": 119.9,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "163 PS in Europe for 1982 to 1987, from the article's models table, converted at 1 PS = 0.73549875 kW: 119.88 kW, stored as 119.9 kW. US cars were rated 143 hp (1982 to 1985) and 147 hp (1985 to 1987); those are not split into this trim."
+      },
+      "mass": {
+        "value": 1180,
+        "unit": "kg",
+        "status": "estimated",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "The infobox's kerb weight for pre-1988 cars. The infobox also says that some of its weights are dry weights and does not say which."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-944-2-5-l-1988",
+      "name": "2.5 L (1988)",
+      "productionYears": {
+        "start": 1988,
+        "end": 1988
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/40",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 117.7,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "160 PS for the 1988 2.5 L, from the models table, converted at 1 PS = 0.73549875 kW: 117.68 kW, stored as 117.7 kW."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-944-s",
+      "name": "S (1987–1988)",
+      "productionYears": {
+        "start": 1987,
+        "end": 1988
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/40",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 139.8,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "190 PS, from the article's models table and its S section, converted at 1 PS = 0.73549875 kW: 139.76 kW, stored as 139.8 kW."
+      },
+      "mass": {
+        "value": 1296,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "The curb weight the S section gives for the car it describes."
+      },
+      "zeroToHundredKph": {
+        "value": 6.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "0–100 km/h in 6.5 seconds, the article's best figure for the S, which it gives with the 1,296 kg curb weight. Published in km/h, so no conversion."
+      },
+      "topSpeed": {
+        "value": 232,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "The top speed the article's S section gives, published in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-944-turbo",
+      "name": "Turbo (951), 1986–1988",
+      "productionYears": {
+        "start": 1986,
+        "end": 1988
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/51",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 161.8,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "Two figures for the standard Turbo in the article. The Turbo section and the models table give 220 PS, which converts at 1 PS = 0.73549875 kW to 161.81 kW, stored as 161.8 kW; this is the figure taken here because it is the one given for the Turbo itself. The Turbo S section gives the standard Turbo as 223 PS, which converts to 164.0 kW, about 1.4% higher. The article does not say which is the manufacturer's figure or whether the 223 PS belongs to a later year, so both are recorded. The North American car is given as 217 hp and is not converted here."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-944-turbo-s",
+      "name": "Turbo S (1988–1991)",
+      "productionYears": {
+        "start": 1988,
+        "end": 1991
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/52",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged"
+      },
+      "power": {
+        "value": 183.9,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "250 PS at 6,000 rpm, from the article's Turbo S section and its models table for 1989 to 1991, converted at 1 PS = 0.73549875 kW: 183.87 kW, stored as 183.9 kW."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "350 Nm at 4,000 rpm, the article's own figure in newton-metres, not converted."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "porsche-944-s2",
+      "name": "S2 (3.0 L, 1989–1991)",
+      "productionYears": {
+        "start": 1989,
+        "end": 1991
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "M44/41",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 155.2,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "211 PS, from the models table and the S2 section, converted at 1 PS = 0.73549875 kW: 155.19 kW, stored as 155.2 kW."
+      },
+      "topSpeed": {
+        "value": 240,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "The figure the article gives for cars with a manual transmission, published in km/h."
+      },
+      "zeroToHundredKph": {
+        "value": 6.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-944",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_944",
+        "sourceNote": "0–100 km/h in 6.8 seconds, the article's figure for the S2. The article's 0–97 km/h figure of 6.0 seconds is a different measurement and is not used."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-944-1982/hero.webp",
+    "alt": "Red Porsche 944 Turbo coupé seen from the front three-quarter, with its rounded nose and alloy wheels, parked on tarmac",
+    "width": 1600,
+    "height": 1070,
+    "caption": "A 1989 944 Turbo, the turbocharged car of the range.",
+    "credit": {
+      "author": "MercurySable99",
+      "title": "File:1989 Porsche 944 Turbo, front left, 07-05-2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1989_Porsche_944_Turbo,_front_left,_07-05-2024.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-944"]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "ferrari-california-2008",
+  "name": "Ferrari California",
+  "fullName": "Ferrari California (2008–2014)",
+  "kind": "generation",
+  "parent": "ferrari-california",
+  "brandRef": "ferrari",
+  "generationCode": "F149",
+  "successor": "ferrari-california-t-2014",
+  "productionYears": {
+    "start": 2008,
+    "end": 2014
+  },
+  "bodyStyles": [
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "dimensions": {
+    "length": {
+      "value": 4563,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure, sourced in the article to italiaspeed.com."
+    },
+    "width": {
+      "value": 1902,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure, sourced in the article to italiaspeed.com."
+    },
+    "height": {
+      "value": 1308,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure, sourced in the article to italiaspeed.com."
+    },
+    "wheelbase": {
+      "value": 2670,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "Infobox figure, sourced in the article to italiaspeed.com."
+    },
+    "kerbWeight": {
+      "value": 1735,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-ferrari-california",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+      "sourceNote": "The European figure from the infobox (italiaspeed.com). The infobox's US figure of 4,123 lb (1,870 kg) comes from a Car and Driver chart on a different basis and is not stored. The article gives no weight for the California 30."
+    }
+  },
+  "trims": [
+    {
+      "id": "california-2008",
+      "name": "California (2008–2012)",
+      "productionYears": {
+        "start": 2008,
+        "end": 2012
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "7-speed dual-clutch (6-speed manual also offered)",
+      "engine": {
+        "code": "F136 IB",
+        "configuration": "V8",
+        "cylinders": 8,
+        "displacement": {
+          "value": 4297,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ferrari-california",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California"
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 338,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Engine text: 338 kW at 7,750 rpm. The infobox gives 460 PS, which converts to 338.3 kW at 1 PS = 0.73549875 kW; the article's kW figure is stored."
+      },
+      "torque": {
+        "value": 485,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Engine text: 485 Nm at 5,000 rpm."
+      },
+      "zeroToHundredKph": {
+        "value": 4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "The article's text: the original California accelerates from 0–100 km/h in four seconds, sourced there to italiaspeed.com."
+      },
+      "topSpeed": {
+        "value": 310,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "The article's text: the original California's top speed is 310 km/h."
+      },
+      "dragCoefficient": {
+        "value": 0.32,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "The article's aerodynamics section gives Cd 0.32 with the roof up. No figure is given with the roof down."
+      },
+      "prices": []
+    },
+    {
+      "id": "california-30-2012",
+      "name": "California 30 (2012–2014)",
+      "productionYears": {
+        "start": 2012,
+        "end": 2014
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "F136 IH",
+        "configuration": "V8",
+        "cylinders": 8,
+        "aspiration": "naturally-aspirated"
+      },
+      "power": {
+        "value": 360,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Engine text: 360 kW at 7,750 rpm. The infobox gives 490 PS, which converts to 360.3 kW at 1 PS = 0.73549875 kW; the article's kW figure is stored."
+      },
+      "torque": {
+        "value": 505,
+        "unit": "Nm",
+        "status": "conflicting-sources",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "Conflict inside one article. The engine text gives 505 Nm at 5,000 rpm (372 lb-ft), which is stored. The California 30 paragraph says torque rose by 15 Nm from the base car's 485 Nm, which gives 500 Nm. The two differ by 1%."
+      },
+      "zeroToHundredKph": {
+        "value": 3.8,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "The article's California 30 paragraph: a reduced acceleration time of 3.8 seconds for 0–100 km/h."
+      },
+      "topSpeed": {
+        "value": 312,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-ferrari-california",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ferrari_California",
+        "sourceNote": "The article's California 30 paragraph gives a published top speed of 312 km/h (194 mph)."
+      },
+      "prices": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-california-2008/hero.webp",
+    "alt": "Red Ferrari California convertible with its roof down and tan leather seats, photographed three-quarter front in front of a wooded bank",
+    "width": 1600,
+    "height": 1200,
+    "caption": "The first California: a front mid-engined V8 convertible, shown here in a 2013 California 30 HS.",
+    "credit": {
+      "author": "Ed Pensock",
+      "title": "File:2013 California 30 HS.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_California_30_HS.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ferrari-california"
+  ]
+}

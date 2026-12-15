@@ -1,0 +1,198 @@
+{
+  "id": "porsche-carrera-gt-980",
+  "name": "Porsche Carrera GT",
+  "fullName": "Porsche Carrera GT, 2003–2006",
+  "kind": "generation",
+  "parent": "porsche-carrera-gt",
+  "brandRef": "porsche",
+  "generationCode": "980",
+  "productionYears": {
+    "start": 2003,
+    "end": 2006
+  },
+  "bodyStyles": [
+    "targa"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "ultra-luxury",
+  "designer": "Jason Hill (concept); Harm Lagaay (production)",
+  "assembly": [
+    "Leipzig, Germany"
+  ],
+  "spotlight": false,
+  "dimensions": {
+    "length": {
+      "value": 4613,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-carrera-gt",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    "width": {
+      "value": 1921,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-carrera-gt",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    "height": {
+      "value": 1166,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-carrera-gt",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    "wheelbase": {
+      "value": 2730,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-porsche-carrera-gt",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    "kerbWeight": {
+      "value": 1380,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-porsche-carrera-gt",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "sourceNote": "The single 'Mass' figure in the article's technical specifications. It does not give the weighing standard or say whether fluids are included."
+    }
+  },
+  "trims": [
+    {
+      "id": "carrera-gt-v10",
+      "name": "Carrera GT (V10)",
+      "productionYears": {
+        "start": 2003,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "gears": 6,
+      "engine": {
+        "code": "M80/01",
+        "configuration": "V10",
+        "cylinders": 10,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 5733,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-porsche-carrera-gt",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+        }
+      },
+      "power": {
+        "value": 450,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "450 kW at 8,000 rpm, as the article gives it in kW. No conversion was needed."
+      },
+      "torque": {
+        "value": 590,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "590 Nm at 5,750 rpm, as the article gives it in Nm."
+      },
+      "mass": {
+        "value": 1380,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "The article's single mass figure. It does not identify a variant or a weighing standard, so this is the model-level figure rather than a measurement of this trim."
+      },
+      "zeroToHundredKph": {
+        "value": 3.57,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "0–100 km/h time from the article's metric performance list, which sources it to a datasheet and a 2008 magazine report. Car and Driver's June 2004 test gives 3.5 s for 0–60 mph and 6.8 s for 0–100 mph. Those are different quantities and are not converted."
+      },
+      "topSpeed": {
+        "value": 330,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "The official top speed the article gives. It also records 334 km/h from a 2004 Auto, Motor und Sport test; the official figure is stored."
+      },
+      "co2": {
+        "value": 429,
+        "unit": "g/km",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "NEFZ cycle, the pre-WLTP European test, as the article gives it. Not comparable with WLTP or EPA figures."
+      },
+      "dragCoefficient": {
+        "value": 0.39,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "The article's drag coefficient, which it attributes to carsdirect.com. The article gives no date or measurement basis for it."
+      },
+      "seats": 2,
+      "bootVolume": {
+        "value": 76,
+        "unit": "L",
+        "status": "verified",
+        "source": "wikipedia-porsche-carrera-gt",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+        "sourceNote": "The article's 'Cargo volume' figure. It does not say which measurement method it uses (EPA, VDA or other), so it is not comparable with those figures."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-carrera-gt/hero.webp",
+    "alt": "Silver Porsche Carrera GT roadster seen head-on on a pale museum plinth, with its Carrera GT name plate on the front bumper and a wall timeline of 911 models behind it",
+    "width": 1600,
+    "height": 1174,
+    "caption": "A silver Carrera GT on display in a museum, with the 911 model timeline on the wall behind.",
+    "credit": {
+      "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "title": "File:Porsche Carrera GT (39995187763).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_(39995187763).jpg",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/porsche-carrera-gt/gallery-1.webp",
+      "alt": "The Carrera GT's 5.7-litre V10 on a stand, with the intake plenum and throttle body along the top and the exhaust manifolds along the front",
+      "width": 1200,
+      "height": 900,
+      "caption": "The 5.7-litre V10 on display at the Porsche Museum in Stuttgart.",
+      "credit": {
+        "author": "Michael Barera",
+        "title": "File:Stuttgart Jul 2012 35 (Porsche Museum - 2004 Porsche Motor Carrera GT).JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stuttgart_Jul_2012_35_(Porsche_Museum_-_2004_Porsche_Motor_Carrera_GT).JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-porsche-carrera-gt"
+  ]
+}

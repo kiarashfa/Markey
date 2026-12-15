@@ -1,0 +1,321 @@
+{
+  "id": "peugeot-407-2004",
+  "name": "Peugeot 407",
+  "fullName": "Peugeot 407, 2004–2011",
+  "kind": "generation",
+  "parent": "peugeot-407",
+  "brandRef": "peugeot",
+  "productionYears": {
+    "start": 2004,
+    "end": 2011
+  },
+  "bodyStyles": [
+    "saloon",
+    "coupe",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "assembly": [],
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2725,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-407",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+      "sourceNote": "From the article's infobox."
+    },
+    "length": {
+      "value": 4676,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-407",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+      "sourceNote": "The saloon's length from the infobox. The estate is 4,763 to 4,765 mm and the coupé is 4,815 mm; those are not used here, so the saloon is the generation default."
+    },
+    "width": {
+      "value": 1811,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-407",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+      "sourceNote": "The saloon and estate width from the infobox. The coupé is 1,868 mm and is not used here."
+    },
+    "height": {
+      "value": 1447,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-peugeot-407",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+      "sourceNote": "The infobox gives a range of 1,447–1,455 mm for the saloon, and the lowest figure is stored. The estate is 1,485 to 1,486 mm and the coupé 1,395 to 1,400 mm, and neither is used here."
+    },
+    "kerbWeight": {
+      "value": 1475,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-peugeot-407",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+      "sourceNote": "The infobox gives a range of 1,475–1,799 kg across the body styles and engines. The lowest figure is stored, and the range is recorded here. The article does not give the weighing standard."
+    }
+  },
+  "trims": [
+    {
+      "id": "peugeot-407-2-0-ew10",
+      "name": "2.0 EW10 (140 PS, petrol)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EW10 (RFJ)",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-407",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 102.969825,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "140 PS at 6,000 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (140 × 0.73549875 = 102.969825 kW)."
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "200 Nm at 4,000 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 10.3,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 213,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "peugeot-407-2-2-ew12",
+      "name": "2.2 EW12 (163 PS, petrol)",
+      "productionYears": {
+        "start": 2005,
+        "end": 2009
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "EW12 J4 (3FY)",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2230,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-407",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 119.88629625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "163 PS at 5,875 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (163 × 0.73549875 = 119.88629625 kW)."
+      },
+      "torque": {
+        "value": 220,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "220 Nm at 4,150 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 10.1,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 222,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "peugeot-407-2-0-dw10-cted4",
+      "name": "2.0 DW10 CTED4 (163 PS, diesel)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DW10 CTED4 (RHH)",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-407",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 119.88629625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "163 PS at 3,750 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (163 × 0.73549875 = 119.88629625 kW)."
+      },
+      "torque": {
+        "value": 340,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "340 Nm at 2,000–3,000 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 9.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 210,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "peugeot-407-3-0-v6-dt20",
+      "name": "3.0 V6 DT20 C (241 PS, diesel)",
+      "productionYears": {
+        "start": 2009,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "DT20 C",
+        "configuration": "V6",
+        "cylinders": 6,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2993,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-peugeot-407",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+          "sourceNote": "From the article's engine table."
+        }
+      },
+      "power": {
+        "value": 177.25519875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "241 PS at 3,800 rpm, the article's figure, converted at 1 PS = 0.73549875 kW (241 × 0.73549875 = 177.25519875 kW)."
+      },
+      "torque": {
+        "value": 450,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "450 Nm at 1,600 rpm, from the article's engine table."
+      },
+      "zeroToHundredKph": {
+        "value": 7.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in seconds."
+      },
+      "topSpeed": {
+        "value": 245,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-peugeot-407",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peugeot_407",
+        "sourceNote": "From the article's engine table, in km/h."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-407/hero.webp",
+    "alt": "Silver pre-facelift Peugeot 407 saloon seen from the front three-quarter on a street beside a stone wall, with a blank white front number plate and the Peugeot lion on the bonnet",
+    "width": 1600,
+    "height": 900,
+    "caption": "A pre-facelift 407 saloon. The August 2008 facelift withdrew most of the petrol engines in the UK and other European markets.",
+    "credit": {
+      "author": "MoCars",
+      "title": "File:Peugeot 407 Sedan pre-facelift in Bandung, Jawa Barat 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_407_Sedan_pre-facelift_in_Bandung,_Jawa_Barat_01.jpg",
+      "licenseType": "cc0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-peugeot-407"
+  ]
+}

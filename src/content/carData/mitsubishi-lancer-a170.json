@@ -1,0 +1,211 @@
+{
+  "id": "mitsubishi-lancer-a170",
+  "name": "Mitsubishi Lancer",
+  "fullName": "Mitsubishi Lancer (EX/A170), 1979–1987",
+  "kind": "generation",
+  "parent": "mitsubishi-lancer",
+  "brandRef": "mitsubishi",
+  "generationCode": "A170",
+  "productionYears": {
+    "start": 1979,
+    "end": 1987
+  },
+  "bodyStyles": [
+    "saloon"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "spotlight": false,
+  "dimensions": {
+    "wheelbase": {
+      "value": 2440,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "From the second-generation infobox."
+    },
+    "length": {
+      "value": 4225,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The infobox gives a range of 4,225–4,230 mm. The lowest figure is stored, and the range is recorded here."
+    },
+    "width": {
+      "value": 1620,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer"
+    },
+    "height": {
+      "value": 1380,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The infobox gives a range of 1,380–1,390 mm. The lowest figure is stored, and the range is recorded here."
+    },
+    "kerbWeight": {
+      "value": 895,
+      "unit": "kg",
+      "status": "verified",
+      "source": "wikipedia-mitsubishi-lancer",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "sourceNote": "The infobox gives a range of 895–1,070 kg. The lowest figure is stored, and the range is recorded here. The article does not give the weighing standard or the variant."
+    }
+  },
+  "trims": [
+    {
+      "id": "lancer-a170-2-0-turbo-4g63t",
+      "name": "2.0 turbo 4G63T (170 PS, DIN)",
+      "productionYears": {
+        "start": 1979,
+        "end": 1987
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "4G63T",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mitsubishi-lancer",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+          "sourceNote": "From the article's engine list for this generation, which gives the DIN (export) rating for this engine."
+        }
+      },
+      "power": {
+        "value": 125.0347875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "170 PS, the article's DIN (export) rating for the 4G63T, converted at 1 PS = 0.73549875 kW (170 × 0.73549875 = 125.0347875 kW). The article's list also gives JIS (Japanese) ratings for other engines; those are a different standard and are not mixed in here."
+      },
+      "torque": {
+        "value": 245,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "245 Nm, the article's DIN (export) rating for the 4G63T. The article's figure of 25 kgf·m is the same quantity in another unit and is not used."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lancer-a170-1-6-4g32",
+      "name": "1.6 4G32 (75 PS, DIN, low compression)",
+      "productionYears": {
+        "start": 1979,
+        "end": 1987
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "4G32",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1597,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mitsubishi-lancer",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+          "sourceNote": "From the article's engine list for this generation."
+        }
+      },
+      "power": {
+        "value": 55.1624062,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "75 PS, the DIN rating the article gives for the low-compression (8.5:1) 4G32, converted at 1 PS = 0.73549875 kW (75 × 0.73549875 = 55.1624062 kW). The high-compression version is listed at a range of 82 to 84 PS and is not stored."
+      },
+      "torque": {
+        "value": 116,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "116 Nm, the article's DIN rating for the low-compression 4G32."
+      },
+      "prices": [],
+      "marketVariants": []
+    },
+    {
+      "id": "lancer-a170-1-4-4g33",
+      "name": "1.4 4G33 (70 PS, DIN)",
+      "productionYears": {
+        "start": 1979,
+        "end": 1987
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "4G33",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1439,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mitsubishi-lancer",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+          "sourceNote": "From the article's engine list for this generation."
+        }
+      },
+      "power": {
+        "value": 51.4849125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "70 PS, the article's DIN rating for the 4G33, converted at 1 PS = 0.73549875 kW (70 × 0.73549875 = 51.4849125 kW). The article's JIS rating of 88 PS for the same engine is a different standard and is not used."
+      },
+      "torque": {
+        "value": 104,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mitsubishi-lancer",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+        "sourceNote": "104 Nm, the article's DIN rating for the 4G33."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer-a170/hero.webp",
+    "alt": "White Mitsubishi Lancer EX 1800GSR four-door saloon with red and black side stripes, bronze alloy wheels and a Turbo badge on the flank, parked at a show",
+    "width": 1600,
+    "height": 797,
+    "caption": "A Lancer EX 1800GSR, the turbocharged version of the second-generation saloon, at a classic-car show.",
+    "credit": {
+      "author": "TTTNIS",
+      "title": "File:1985 Mitsubishi Lancer EX 1800GSR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Mitsubishi_Lancer_EX_1800GSR.jpg",
+      "licenseType": "cc0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mitsubishi-lancer"
+  ]
+}

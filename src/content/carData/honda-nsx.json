@@ -1,0 +1,17 @@
+{
+  "id": "honda-nsx",
+  "name": "Honda NSX",
+  "fullName": "Honda NSX, 1990–2022",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "honda",
+  "productionYears": {
+    "start": 1990,
+    "end": 2022
+  },
+  "segment": "s-segment",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-honda-nsx"]
+}

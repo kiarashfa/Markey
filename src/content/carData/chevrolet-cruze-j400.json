@@ -1,0 +1,96 @@
+{
+  "id": "chevrolet-cruze-j400",
+  "name": "Chevrolet Cruze",
+  "fullName": "Chevrolet Cruze J400, 2016–2023",
+  "kind": "generation",
+  "parent": "chevrolet-cruze",
+  "brandRef": "chevrolet",
+  "generationCode": "J400",
+  "productionYears": {
+    "start": 2016,
+    "end": 2023
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "designer": "Stuart Cooper",
+  "assembly": [
+    "United States: Lordstown, Ohio",
+    "Mexico: Ramos Arizpe, Coahuila",
+    "Argentina: Alvear, Santa Fe",
+    "South Korea: Gunsan",
+    "China: Shenyang"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4453,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "The hatchback's length, the lowest of the article's two figures. The sedan is 4,666 mm."
+    },
+    "width": {
+      "value": 1795,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+    },
+    "height": {
+      "value": 1458,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "The article labels 1,458 mm as the sedan. It gives a second figure, 1,465 mm, also labelled sedan, which is probably the hatchback but is not stated as such; the lower figure is stored."
+    },
+    "wheelbase": {
+      "value": 2700,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+    },
+    "kerbWeight": {
+      "value": 1302,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-chevrolet-cruze",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+      "sourceNote": "The article gives weight without saying kerb or dry, so the basis is unknown. Stored at the lowest figure, 1,302 kg for the sedan. The published range is 1,302–1,356 kg (sedan) and 1,323–1,351 kg (hatchback)."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/chevrolet-cruze-j400/hero.webp",
+    "alt": "Grey Chevrolet Cruze J400 sedan, before its 2019 facelift, seen from the front three-quarter angle with the bowtie on a black honeycomb grille and alloy wheels",
+    "width": 1600,
+    "height": 923,
+    "caption": "The second-generation Cruze in sedan form, before the 2019 facelift.",
+    "credit": {
+      "author": "Kevauto",
+      "title": "File:2018 Chevrolet Cruze LT 1.4L front 1.22.19.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Cruze_LT_1.4L_front_1.22.19.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-chevrolet-cruze"
+  ]
+}

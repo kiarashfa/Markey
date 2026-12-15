@@ -1,0 +1,18 @@
+{
+  "id": "ford-kuga",
+  "name": "Ford Kuga",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 2008,
+    "end": null
+  },
+  "fullName": "Ford Kuga, 2008–present",
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-kuga"
+  ]
+}

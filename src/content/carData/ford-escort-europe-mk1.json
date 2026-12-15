@@ -25,39 +25,39 @@
   "spotlight": false,
   "dimensions": {
     "length": {
-      "value": 4044.95,
+      "value": 4045,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-ford-escort-europe",
-      "sourceNote": "Published as 159.25 in (saloon); the estate is 160.8 in. Converted at 1 in = 25.4 mm, giving 4044.95 mm for the saloon, the lower of the two."
+      "sourceNote": "Published as 159.25 in (saloon); the estate is 160.8 in. Converted at 1 in = 25.4 mm, giving 4,045 mm for the saloon, the lower of the two. Stored rounded to a whole mm, the precision of the published figure."
     },
     "width": {
-      "value": 1569.72,
+      "value": 1570,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-ford-escort-europe",
-      "sourceNote": "Published as 61.8 in, converted at 1 in = 25.4 mm, giving 1569.72 mm."
+      "sourceNote": "Published as 61.8 in, converted at 1 in = 25.4 mm, giving 1,570 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "height": {
-      "value": 1485.9,
+      "value": 1486,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-ford-escort-europe",
-      "sourceNote": "Published as 58.5 in, converted at 1 in = 25.4 mm, giving 1485.9 mm."
+      "sourceNote": "Published as 58.5 in, converted at 1 in = 25.4 mm, giving 1,486 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "wheelbase": {
-      "value": 2400.3,
+      "value": 2400,
       "unit": "mm",
       "status": "verified",
       "source": "wikipedia-ford-escort-europe",
-      "sourceNote": "Published as 94.5 in, converted at 1 in = 25.4 mm, giving 2400.3 mm."
+      "sourceNote": "Published as 94.5 in, converted at 1 in = 25.4 mm, giving 2,400 mm. Stored rounded to a whole mm, the precision of the published figure."
     },
     "kerbWeight": {
-      "value": 766.57,
+      "value": 767,
       "unit": "kg",
       "status": "verified",
       "source": "wikipedia-ford-escort-europe",
-      "sourceNote": "Published as 1690 lb in the infobox, converted at 1 lb = 0.45359237 kg, giving 766.57 kg. The article does not label it kerb or dry weight."
+      "sourceNote": "Published as 1690 lb in the infobox, converted at 1 lb = 0.45359237 kg, giving 767 kg. The article does not label it kerb or dry weight. Stored rounded to a whole kg, the precision of the published figure."
     }
   },
   "trims": [],

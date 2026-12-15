@@ -1,0 +1,145 @@
+{
+  "id": "ford-model-a-1927",
+  "name": "Ford Model A",
+  "fullName": "Ford Model A, 1927–1932",
+  "kind": "generation",
+  "parent": "ford-model-a",
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 1927,
+    "end": 1932
+  },
+  "bodyStyles": [
+    "saloon",
+    "coupe",
+    "convertible",
+    "roadster",
+    "pickup",
+    "estate",
+    "van"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "designer": "Henry Ford; Edsel Ford",
+  "assembly": [
+    "United States: Dearborn, Michigan",
+    "United States: Chicago, Illinois",
+    "United States: Chester, Pennsylvania",
+    "United States: Long Beach, California",
+    "United States: Louisville, Kentucky",
+    "Canada: Windsor, Ontario",
+    "Argentina: Buenos Aires",
+    "Australia: Geelong, Victoria",
+    "Brazil: São Bernardo do Campo",
+    "France: Asnières-sur-Seine",
+    "Germany: Cologne",
+    "United Kingdom: Trafford Park",
+    "Japan: Yokohama",
+    "Soviet Union: Nizhny Novgorod (GAZ-A)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4191,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-model-a-1927-1932",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+      "sourceNote": "165 in, converted at 1 in = 25.4 mm and rounded to whole mm (4,191.0 mm)."
+    },
+    "width": {
+      "value": 1702,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-model-a-1927-1932",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+      "sourceNote": "67 in, converted at 1 in = 25.4 mm and rounded to whole mm (1,701.8 mm)."
+    },
+    "wheelbase": {
+      "value": 2629,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-model-a-1927-1932",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+      "sourceNote": "103.5 in, converted at 1 in = 25.4 mm and rounded to whole mm (2,628.9 mm)."
+    },
+    "kerbWeight": {
+      "value": 1027,
+      "unit": "kg",
+      "status": "estimated",
+      "source": "wikipedia-ford-model-a-1927-1932",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+      "sourceNote": "The article gives 2,265–2,465 lb without saying kerb or dry, so the basis is unknown. Converted at 0.45359237 kg per lb and stored at the lowest figure, 1,027 kg. The full range is 1,027–1,118 kg."
+    }
+  },
+  "trims": [
+    {
+      "id": "201-cu-in-l-head",
+      "name": "201 cu in L-head four",
+      "productionYears": {
+        "start": 1927,
+        "end": 1932
+      },
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 3294,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-model-a-1927-1932",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+          "sourceNote": "201 cubic inches, converted at 1 cu in = 16.387064 cc and rounded to the whole cubic centimetre (3,293.8 cc). The article gives the displacement as 3.3 L."
+        },
+        "aspiration": "naturally-aspirated"
+      },
+      "transmission": "3-speed sliding-mesh manual",
+      "gears": 3,
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "power": {
+        "value": 29.82799488,
+        "unit": "kW",
+        "status": "estimated",
+        "source": "wikipedia-ford-model-a-1927-1932",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+        "sourceNote": "The article gives 40 hp with no mechanical or metric qualifier. Read as mechanical horsepower, converted at 1 hp = 0.745699872 kW, which gives 29.83 kW. Read as metric PS, the same figure would be 29.42 kW, 1.4% lower."
+      },
+      "topSpeed": {
+        "value": 105,
+        "unit": "km/h",
+        "status": "estimated",
+        "source": "wikipedia-ford-model-a-1927-1932",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931932)",
+        "sourceNote": "The article says the top speed was around 65 mph. Converted at 1 mph = 1.609344 km/h (104.6 km/h) and stored rounded to whole km/h. The source gives an approximate figure, not a test result."
+      },
+      "prices": [],
+      "marketVariants": []
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-model-a-1927/hero.webp",
+    "alt": "Tan and black 1928 Model A phaeton, an open touring car with a folding fabric top and chrome radiator, seen from the front three-quarter angle on a city street",
+    "width": 1600,
+    "height": 1196,
+    "caption": "A 1928 phaeton, an open touring body of the kind the article's infobox illustrates.",
+    "credit": {
+      "author": "MercurySable99",
+      "title": "File:1928 Ford Phaeton, front right, 06-08-2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1928_Ford_Phaeton,_front_right,_06-08-2024.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "spotlight": false,
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-model-a-1927-1932"
+  ]
+}

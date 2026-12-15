@@ -1,0 +1,21 @@
+{
+  "id": "porsche-928",
+  "name": "Porsche 928",
+  "fullName": "Porsche 928, 1977–1995",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "porsche",
+  "productionYears": {
+    "start": 1977,
+    "end": 1995
+  },
+  "segment": "s-segment",
+  "designer": "Wolfgang Möbius, Anatole Lapine",
+  "assembly": [
+    "Zuffenhausen, Germany"
+  ],
+  "trims": [],
+  "lastVerified": "2026-12-15",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-porsche-928"]
+}

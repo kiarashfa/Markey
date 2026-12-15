@@ -94,12 +94,12 @@
         "sourceNote": "US-market figure, published as 315 hp at 5,500 rpm, converted at 1 hp = 0.745699872 kW."
       },
       "torque": {
-        "value": 474.5,
+        "value": 475,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-ford-mustang-seventh-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
-        "sourceNote": "Published as 350 lb-ft at 3,000 rpm, converted at 1 lb-ft = 1.355818 Nm."
+        "sourceNote": "Published as 350 lb-ft at 3,000 rpm, converted at 1 lb-ft = 1.355818 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],
@@ -136,12 +136,12 @@
         "sourceNote": "US-market GT with the active-exhaust option, published as 486 hp at 7,250 rpm, converted at 1 hp = 0.745699872 kW. The Europe-market GT and the US GT without active exhaust are both rated lower (448 hp and 480 hp respectively). The figure recorded here is market- and options-specific, not a universal GT spec."
       },
       "torque": {
-        "value": 566.8,
+        "value": 567,
         "unit": "Nm",
         "status": "verified",
         "source": "wikipedia-ford-mustang-seventh-generation",
         "sourceUrl": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
-        "sourceNote": "Published as 418 lb-ft at 4,900 rpm, converted at 1 lb-ft = 1.355818 Nm."
+        "sourceNote": "Published as 418 lb-ft at 4,900 rpm, converted at 1 lb-ft = 1.355818 Nm. Stored rounded to a whole N·m, the precision of the published figure."
       },
       "seats": 4,
       "prices": [],
