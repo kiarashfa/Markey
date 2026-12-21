@@ -36,6 +36,11 @@ export type CloudParams = Record<string, string | number>;
 export interface Account {
   name: string;
   email: string;
+  /**
+   * The provider's own account id (Dropbox `account_id`). An email is not unique, so this is what
+   * tells two accounts apart. Absent in links made before it was stored (filled in on the next sync).
+   */
+  id?: string;
 }
 
 /** The cloud connection, kept in this browser's localStorage only (never in the save file). */

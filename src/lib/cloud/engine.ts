@@ -11,6 +11,7 @@ import { createLocalState } from './local-state.ts';
 import { createProviders } from './providers.ts';
 import {
   PROVIDERS,
+  type Account,
   type CloudAdapter,
   type CloudConfig,
   type CloudState,
@@ -26,6 +27,17 @@ export interface SyncOptions {
   interactive?: boolean;
   /** How the first cloud file is brought in after link(): 'replace' makes this browser equal. */
   mode?: ImportMode;
+}
+
+/**
+ * True when both accounts are known and are not the same one. Ids decide when both have one; an
+ * older link has only an email, which is then compared (ignoring case).
+ */
+function differentAccount(a: Account | null | undefined, b: Account | null | undefined): boolean {
+  if (!a || !b) return false;
+  if (a.id && b.id) return a.id !== b.id;
+  if (a.email && b.email) return a.email.toLowerCase() !== b.email.toLowerCase();
+  return false;
 }
 
 export function createCloud<S>(config: CloudConfig, adapter: CloudAdapter<S>) {
@@ -97,6 +109,15 @@ export function createCloud<S>(config: CloudConfig, adapter: CloudAdapter<S>) {
       ...base,
     };
     s.account = await api[s.provider].account(s).catch(() => null);
+    // Signing in again must be the account this browser is linked to (an email can be shared by
+    // two accounts, so the id decides). Another account would silently start a second copy there.
+    if (prev?.provider === s.provider && differentAccount(prev.account, s.account)) {
+      await revoke(s);
+      throw new CloudError('wrongAccount', {
+        auth: true,
+        params: { account: prev.account?.email || prev.account?.name || '' },
+      });
+    }
     persist(s);
     if (!link) return { imported: null, account: s.account, context };
     const result = await sync({ interactive: true });
@@ -182,6 +203,12 @@ export function createCloud<S>(config: CloudConfig, adapter: CloudAdapter<S>) {
     announce({ state: 'saving' });
     try {
       s = await cloud.access(s, interactive);
+      // A link made before account ids were stored: the refresh token belongs to the account that
+      // holds the save, so what it answers is the linked account (email may have changed). Once.
+      if (provider === 'dropbox' && s.account && !s.account.id) {
+        const known = await cloud.account(s).catch(() => null);
+        if (known?.id) s = { ...s, account: known };
+      }
       await adapter.flush?.();
       // Asked before the import: an import changes the data too, which is not "new here".
       const wasUnsaved = local.unsaved(s);

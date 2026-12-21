@@ -333,8 +333,16 @@ export function createProviders(config: CloudConfig) {
     async account(s) {
       const res = await dfetch(s, `${DBX_API}/users/get_current_account`);
       if (!res.ok) return null;
-      const r = (await res.json()) as { name?: { display_name?: string }; email?: string };
-      return { name: r.name?.display_name ?? '', email: r.email ?? '' };
+      const r = (await res.json()) as {
+        account_id?: string;
+        name?: { display_name?: string };
+        email?: string;
+      };
+      return {
+        name: r.name?.display_name ?? '',
+        email: r.email ?? '',
+        ...(r.account_id ? { id: r.account_id } : {}),
+      };
     },
     async stat(s, name) {
       const res = await dfetch(s, `${DBX_API}/files/get_metadata`, { json: { path: path(name) } });
