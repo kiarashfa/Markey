@@ -257,18 +257,19 @@ const isCurrent = (url: string) => url !== href() && current.startsWith(url);
   const link = document.querySelector<HTMLElement>('[data-profile-link]');
   const dotEl = link?.querySelector<HTMLElement>('[data-cloud-dot]');
   const avatarEl = link?.querySelector<HTMLElement>('[data-avatar]');
-  const TITLES = {
-    saved: 'saved',
-    pending: 'changes waiting to be saved',
-    auth: 'needs you to sign in again',
-  } as const;
+  const TITLES = (provider: string) =>
+    ({
+      saved: `Saved to ${provider}`,
+      pending: 'Changes waiting to be saved',
+      auth: 'Sign in again to save',
+    }) as const;
   const paintDot = () => {
     if (!link || !dotEl) return;
     const cloud = cloudState();
     const dot = cloudDot(cloud);
     if (cloud && dot) {
       dotEl.dataset['dot'] = dot;
-      link.title = `Your profile: ${PROVIDERS[cloud.provider]}, ${TITLES[dot]}`;
+      link.title = `Your profile · ${TITLES(PROVIDERS[cloud.provider])[dot]}`;
     } else {
       delete dotEl.dataset['dot'];
       link.removeAttribute('title');

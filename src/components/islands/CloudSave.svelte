@@ -44,8 +44,8 @@
   const order = (['google', 'dropbox'] as const).filter((p) => AVAILABLE[p]);
 
   const WHERE: Record<Provider, string> = {
-    google: 'A hidden folder in your Google Drive that only Markey can use',
-    dropbox: "Markey's own folder in your Dropbox (Apps)",
+    google: 'One small save file kept in your own Google Drive.',
+    dropbox: 'One small save file kept in your own Dropbox.',
   };
 
   const read = () => {
@@ -132,7 +132,8 @@
     if (status === 'error' || cloud.problem === 'error')
       return `Could not reach ${where}, will try again`;
     if (dot === 'pending') return `Changes waiting for ${where}`;
-    return cloud.savedAt ? `Saved to ${where} ${ago(cloud.savedAt)}` : `Connected to ${where}`;
+    const last = cloud.syncedAt ?? cloud.savedAt;
+    return last ? `Saved to ${where} ${ago(last)}` : `Connected to ${where}`;
   });
   const failing = $derived(status === 'error' || cloud?.problem === 'error');
   const tone = $derived(dot === 'auth' || failing ? 'bad' : dot === 'pending' ? 'warn' : 'ok');
