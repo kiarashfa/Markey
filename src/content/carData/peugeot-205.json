@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-peugeot-205"]
+  "references": ["wikipedia-peugeot-205"],
+  "hero": {
+    "src": "/images/cars/peugeot-205/hero.webp",
+    "alt": "Red three-door Peugeot 205 hatchback seen from the front left, parked at a kerb among bare trees in low sun.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1991 Peugeot 205 XR 1.1i Plus.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1991 Peugeot 205 XR 1.1i Plus",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51872681087",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

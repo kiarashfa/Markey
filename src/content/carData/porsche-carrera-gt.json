@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-porsche-carrera-gt"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-carrera-gt/overview.webp",
+    "alt": "Silver Porsche Carrera GT seen from the front left with its rear engine cover raised, displayed at an outdoor car gathering.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 2005 Porsche Carrera GT.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Porsche Carrera GT (2005)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52450653896",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-m3"]
+  "references": ["wikipedia-bmw-m3"],
+  "hero": {
+    "src": "/images/cars/bmw-m3/hero.webp",
+    "alt": "Black BMW M3 two door saloon with yellow inner headlights, seen from the front left on grass at a car show.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 1987 BMW M3.",
+    "credit": {
+      "author": "NZ Car Freak",
+      "title": "1987 BMW M3",
+      "sourceUrl": "https://www.flickr.com/photos/64583732@N04/51435772751",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

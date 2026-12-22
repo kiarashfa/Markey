@@ -31,30 +31,31 @@ Barlow and Barlow Semi Condensed are also used to draw the social preview card (
 | Name | Used for | Terms |
 | --- | --- | --- |
 | [Wikimedia Commons](https://commons.wikimedia.org) | photographs and manufacturer logos, credited per file | the license recorded for each file (see Media) |
-| [Wikipedia](https://en.wikipedia.org) | specifications from generation articles, cited at the revision they were read at (196 entries in `src/data/references.json`); text and specifications drawn from Wikipedia are used under CC BY-SA 4.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Wikipedia](https://en.wikipedia.org) | specifications from generation articles, cited at the revision they were read at (307 entries in `src/data/references.json`); text and specifications drawn from Wikipedia are used under CC BY-SA 4.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Openverse](https://openverse.org) and [Flickr](https://www.flickr.com) | photographs found through Openverse and hosted on Flickr, credited per file | the license recorded for each file, confirmed on its Flickr page (see Media) |
 | Wikidata | entity identifiers and image resolution (as stated on the site's attributions page) | CC0 |
 | [US EPA and US Department of Energy, fueleconomy.gov](https://www.fueleconomy.gov) | vehicle data (13 references) | public domain (US Government work), as recorded on each reference |
-| [US National Highway Traffic Safety Administration, vPIC](https://vpic.nhtsa.dot.gov) | vehicle data (16 references) | public domain (US Government work), as recorded on each reference |
+| [US National Highway Traffic Safety Administration, vPIC](https://vpic.nhtsa.dot.gov) | vehicle data (17 references) | public domain (US Government work), as recorded on each reference |
 | [Natural Resources Canada, open.canada.ca](https://open.canada.ca) | vehicle data (1 reference) | Open Government Licence - Canada, as recorded on the reference |
 | [Rijksdienst voor het Wegverkeer (RDW), opendata.rdw.nl](https://opendata.rdw.nl) | vehicle data (4 references) | Dutch open government data: 2 recorded as public domain and 2 as CC0 |
 | Google Analytics (loaded from `www.googletagmanager.com`) | page-view statistics in the published site only, and only after the visitor accepts analytics in the cookie bar; the page address is sent without query string or fragment | Google's terms apply |
 
-The site makes no other runtime call to a third party. Everything else it fetches comes from its own origin. Citations are shown per page as a numbered reference list; the shared bibliography is `src/data/references.json`.
+Apart from that, it calls a third party only for a visitor who uses cloud save: Google Drive or Dropbox, straight from their browser. Everything else it fetches comes from its own origin. Citations are shown per page as a numbered reference list; the shared bibliography is `src/data/references.json`.
 
 ## Media
 
-Photographs and logos are credited where they appear: every image carries an author, source page, license type and license note in its data record, shown in the credit panel opened by the "i" button on the image. The records are in the `credit` field of each image in `src/content/carData/`, `src/content/brandData/` and `src/content/conceptData/`, and the site's `/attributions/` page explains the arrangement. 361 images carry a credit: 328 photographs and 33 manufacturer logos. All of them come from Wikimedia Commons.
+Photographs and logos are credited where they appear: the credits on each image give its author, source page and license, taken from its data record, with a license note on every logo. The records are in the `credit` field of each image in `src/content/carData/`, `src/content/brandData/` and `src/content/conceptData/`, and the site's `/attributions/` page explains the arrangement. 752 images carry a credit: 715 photographs and 37 manufacturer logos. 551 come from Wikimedia Commons and 201 from Flickr (found through Openverse).
 
-**Photographs (328)**, each under the license recorded on the image:
+**Photographs (715)**, each under the license recorded on the image:
 
 | License | Count |
 | --- | --- |
-| CC BY-SA (4.0: 167, 3.0: 60, 2.0: 11, 2.5: 2) | 240 |
-| CC BY (2.0: 21, 4.0: 5, 3.0: 5) | 31 |
-| CC0 | 16 |
-| Public domain | 41 |
+| CC BY-SA (4.0: 253, 3.0: 91, 2.0: 44, 3.0 DE: 3, unversioned: 2, 2.5: 2) | 395 |
+| CC BY (2.0: 173, 4.0: 9, 3.0: 9, unversioned: 5) | 196 |
+| CC0 | 55 |
+| Public domain | 69 |
 
-**Manufacturer logos (33)** (31 SVG and 2 WebP) are the trademarks of their owners and are reproduced to identify the manufacturer (nominative use). The Commons source page of each is recorded together with a license note. Manufacturer names, model names and logos appear only to identify those manufacturers' vehicles, unmodified, and nothing on the site implies any endorsement, partnership or affiliation. The logos are not covered by the KFA Source-Available License.
+**Manufacturer logos (37)** (34 SVG and 3 WebP) are the trademarks of their owners and are reproduced to identify the manufacturer (nominative use). The Commons source page of each is recorded together with a license note. Manufacturer names, model names and logos appear only to identify those manufacturers' vehicles, unmodified, and nothing on the site implies any endorsement, partnership or affiliation. The logos are not covered by the KFA Source-Available License.
 
 The PayPal and Buy Me a Coffee marks (`src/assets/paypal.svg` and `src/assets/buy-me-a-coffee.svg`) appear on the About page to identify the donation links. They are the trademarks of their owners and are not covered by the KFA Source-Available License.
 

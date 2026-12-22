@@ -15,5 +15,20 @@
   "reviewStatus": "spot-checked",
   "references": [
     "wikipedia-toyota-prius"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-prius/hero.webp",
+    "alt": "Yellow Toyota Prius seen from the front right, on display indoors with a model name plate and a charging cable",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2023 Toyota Prius Plug-in Hybrid on show.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2023 Toyota Prius Plug-in Hybrid",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/53210539868",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

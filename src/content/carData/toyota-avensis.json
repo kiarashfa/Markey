@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-avensis"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-avensis/hero.webp",
+    "alt": "Grey Toyota Avensis five-door liftback seen from the front left, parked under bare trees near tiled-roof houses",
+    "width": 1024,
+    "height": 609,
+    "caption": "A Toyota Avensis.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Toyota Avensis",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52908442822",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

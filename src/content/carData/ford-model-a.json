@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ford-model-a-1927-1932"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ford-model-a/hero.webp",
+    "alt": "Green vintage open tourer with black wings and a raised fabric roof, seen from the front, driving down a village street.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 1928 Ford Model A on a street with its roof up.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1928 Ford Model A Roadster 3.3",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51627727262",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

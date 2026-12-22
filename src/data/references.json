@@ -3912,6 +3912,116 @@
       "revision": "1385640632",
       "accessed": "2026-12-15",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-lada-vesta",
+      "type": "wikipedia",
+      "title": "Lada Vesta",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lada_Vesta",
+      "lang": "en",
+      "revision": "1391776095",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-ford-c-max",
+      "type": "wikipedia",
+      "title": "Ford C-Max",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "lang": "en",
+      "revision": "1392148075",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-hyundai-santa-fe",
+      "type": "wikipedia",
+      "title": "Hyundai Santa Fe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "lang": "en",
+      "revision": "1391453495",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-mercedes-benz-b-class",
+      "type": "wikipedia",
+      "title": "Mercedes-Benz B-Class",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "lang": "en",
+      "revision": "1375606435",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-opel-ascona",
+      "type": "wikipedia",
+      "title": "Opel Ascona",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "lang": "en",
+      "revision": "1372876242",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-volkswagen-eos",
+      "type": "wikipedia",
+      "title": "Volkswagen Eos",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+      "lang": "en",
+      "revision": "1372465881",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-suzuki",
+      "type": "wikipedia",
+      "title": "Suzuki",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Suzuki",
+      "lang": "en",
+      "revision": "1391275522",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-suzuki-swift",
+      "type": "wikipedia",
+      "title": "Suzuki Swift",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "lang": "en",
+      "revision": "1392227322",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-kia-carnival",
+      "type": "wikipedia",
+      "title": "Kia Carnival",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "lang": "en",
+      "revision": "1392339353",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "key": "wikipedia-kia-sorento",
+      "type": "wikipedia",
+      "title": "Kia Sorento",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "lang": "en",
+      "revision": "1390529204",
+      "accessed": "2026-12-22",
+      "license": "CC BY-SA 4.0"
     }
   ]
 }

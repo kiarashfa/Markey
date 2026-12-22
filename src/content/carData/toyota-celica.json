@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-celica"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-celica/hero.webp",
+    "alt": "Red Toyota Celica coupe with a rear spoiler seen from the front right, on a street beside a tall hedge",
+    "width": 1024,
+    "height": 724,
+    "caption": "A Toyota Celica 1600 ST.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "Toyota Celica 1600 ST",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51596106208",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

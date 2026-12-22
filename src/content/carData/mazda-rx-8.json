@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mazda-rx-8"]
+  "references": ["wikipedia-mazda-rx-8"],
+  "hero": {
+    "src": "/images/cars/mazda-rx-8/hero.webp",
+    "alt": "Dark red Mazda RX-8 coupe seen from the front left, parked on a city street in front of shop windows.",
+    "width": 1023,
+    "height": 586,
+    "caption": "A Mazda RX-8 parked in a city street.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Mazda RX-8",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52049766844",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

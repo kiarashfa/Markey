@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-honda-cr-v"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/honda-cr-v/hero.webp",
+    "alt": "Dark red compact SUV with roof rails, seen from the front left, parked at a kerb in low sunlight.",
+    "width": 1023,
+    "height": 698,
+    "caption": "A 2000 Honda CR-V.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2000 Honda CR-V",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55537278696",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

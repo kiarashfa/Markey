@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-hyundai-tucson"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-tucson/hero.webp",
+    "alt": "Dark green compact SUV seen from the front, parked on a driveway before a brick house.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Hyundai Tucson outside a house.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Hyundai Tucson 1.6 T-GDI 48V 4WD (2020 - 2022)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52060593664",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

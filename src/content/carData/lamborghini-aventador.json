@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-lamborghini-aventador"]
+  "references": ["wikipedia-lamborghini-aventador"],
+  "hero": {
+    "src": "/images/cars/lamborghini-aventador/overview.webp",
+    "alt": "Blue Lamborghini Aventador coupe seen from the front left on gravel, next to a bull statue and a banner of car pictures.",
+    "width": 1024,
+    "height": 681,
+    "caption": "A Lamborghini Aventador displayed beside a bull statue.",
+    "credit": {
+      "author": "Dave Hamster",
+      "title": "Lamborghini Aventador",
+      "sourceUrl": "https://www.flickr.com/photos/14265068@N00/51352870276",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

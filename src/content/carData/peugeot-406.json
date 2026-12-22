@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-406"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-406/hero.webp",
+    "alt": "Dark green Peugeot 406 saloon seen from the front right, parked on a street in front of brown brick houses.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1996 Peugeot 406 SL saloon.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1996 Peugeot 406 SL 1.8 16V",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51852780612",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

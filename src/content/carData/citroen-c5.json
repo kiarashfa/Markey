@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-c5"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c5/hero.webp",
+    "alt": "White Citroën C5 estate car with roof rails, seen from the front left, parked on a grass field.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A first generation Citroën C5 estate.",
+    "credit": {
+      "author": "Pabo5",
+      "title": "Citro Classica 2025 175",
+      "sourceUrl": "https://www.flickr.com/photos/55001154@N03/54498251357",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

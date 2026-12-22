@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-bmw-m1"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-m1/hero.webp",
+    "alt": "Orange BMW M1 low wedge shaped sports car, seen from the left side on a grey display floor at an indoor show.",
+    "width": 1024,
+    "height": 669,
+    "caption": "A 1981 BMW M1.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "BMW M1 (E26, 1981)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52858944170",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

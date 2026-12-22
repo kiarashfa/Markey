@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-berlingo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-berlingo/hero.webp",
+    "alt": "Dark blue Citroën Berlingo tall passenger van, seen from the front left, parked in front of a red brick building.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A third generation Citroën Berlingo photographed in 2021.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Citroën Berlingo III BlueHDi 130 (2021)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52134017696",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

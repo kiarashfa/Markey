@@ -1,0 +1,288 @@
+{
+  "id": "mercedes-benz-b-class-w245",
+  "name": "Mercedes-Benz B-Class",
+  "fullName": "Mercedes-Benz B-Class (W245), 2005–2011",
+  "kind": "generation",
+  "parent": "mercedes-benz-b-class",
+  "brandRef": "mercedes-benz",
+  "generationCode": "W245",
+  "successor": "mercedes-benz-b-class-w247",
+  "productionYears": {
+    "start": 2005,
+    "end": 2011
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "b-segment",
+  "positioning": "premium",
+  "assembly": [
+    "Rastatt, Germany"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4270,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Specification table, the same figure for every variant."
+    },
+    "width": {
+      "value": 1777,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Specification table, the same figure for every variant."
+    },
+    "height": {
+      "value": 1603,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Specification table. The infobox gives 1,613 mm for 2006 to 2008 cars and 1,603 mm for 2009 to 2011 cars, so the table figure is stored."
+    },
+    "wheelbase": {
+      "value": 2778,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Specification table. The infobox gives 2,786 mm for 2006 to 2008 cars and 2,779 mm for 2009 to 2011 cars, so the table figure is stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "b-200-turbo",
+      "name": "B 200 Turbo",
+      "productionYears": {
+        "start": 2005,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual or CVT",
+      "engine": {
+        "code": "M266.980",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2000,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.0 L, a rounded litre figure. 2,000 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 141.95125875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "The engine table gives 193 PS, converted at 1 PS = 0.73549875 kW. The specification table gives 193 hp, the same number; it is read here as PS because the engine table states that unit."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 280 N-m."
+      },
+      "mass": {
+        "value": 1370,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Kerb weight from the specification table."
+      },
+      "zeroToHundredKph": {
+        "value": 7.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 0–100 km/h column. The article also gives 0–62 mph in brackets in the column heading; that figure is not used."
+      },
+      "topSpeed": {
+        "value": 225,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 225 km/h."
+      }
+    },
+    {
+      "id": "b-200-cdi",
+      "name": "B 200 CDI",
+      "productionYears": {
+        "start": 2005,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "6-speed manual or CVT",
+      "engine": {
+        "code": "OM640",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2000,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.0 L, a rounded litre figure. 2,000 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 102.969825,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "The engine table gives 140 PS, converted at 1 PS = 0.73549875 kW. The specification table gives 140 hp, the same number, read as PS for the same reason."
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 300 N-m."
+      },
+      "mass": {
+        "value": 1435,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Kerb weight from the specification table."
+      },
+      "zeroToHundredKph": {
+        "value": 9.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 0–100 km/h column."
+      },
+      "topSpeed": {
+        "value": 200,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 200 km/h."
+      }
+    },
+    {
+      "id": "b-170-ngt",
+      "name": "B 170 NGT",
+      "productionYears": {
+        "start": 2005,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "cng",
+      "transmission": "5-speed manual",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2000,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.0 L, a rounded litre figure. 2,000 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 85.317855,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "The engine table gives 116 PS, converted at 1 PS = 0.73549875 kW. The NGT variant can run on natural gas or petrol, and the table gives one output for the variant, which is what is recorded here."
+      },
+      "torque": {
+        "value": 165,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 165 N-m."
+      },
+      "mass": {
+        "value": 1445,
+        "unit": "kg",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Kerb weight from the specification table, in the column headed B170 NGT FuelEfficiency."
+      },
+      "zeroToHundredKph": {
+        "value": 12.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 0–100 km/h column."
+      },
+      "topSpeed": {
+        "value": 184,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Engine table, 184 km/h."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-b-class-w245/hero.webp",
+    "alt": "Beige first-generation Mercedes-Benz B-Class photographed from the front three-quarter angle, with the chrome-slatted radiator grille and the star on the bonnet",
+    "width": 1600,
+    "height": 805,
+    "caption": "The pre-facelift car. The W245 was closely related to the A-Class.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:2007 Mercedes-Benz B 180 CDI (W 245 MY07) hatchback (2010-06-17) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_B_180_CDI_(W_245_MY07)_hatchback_(2010-06-17)_01.jpg",
+      "licenseType": "public-domain",
+      "licenseNote": "Released into the public domain by the uploader."
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/mercedes-benz-b-class-w245/gallery-1.webp",
+      "alt": "Silver Mercedes-Benz B 200 hatchback from the front three-quarter angle, parked on a road",
+      "width": 1200,
+      "height": 900,
+      "caption": "A later W245, from the 2010 model year.",
+      "credit": {
+        "author": "OSX",
+        "title": "File:2010 Mercedes-Benz B 200 (W 245 MY11) hatchback (2010-10-16).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_B_200_(W_245_MY11)_hatchback_(2010-10-16).jpg",
+        "licenseType": "public-domain",
+        "licenseNote": "Released into the public domain by the uploader."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mercedes-benz-b-class"
+  ]
+}

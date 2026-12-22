@@ -1,0 +1,194 @@
+{
+  "id": "opel-ascona-a-1970",
+  "name": "Opel Ascona",
+  "fullName": "Opel Ascona A, 1970–1975",
+  "kind": "generation",
+  "parent": "opel-ascona",
+  "brandRef": "opel",
+  "generationCode": "A",
+  "successor": "opel-ascona-c-1981",
+  "productionYears": {
+    "start": 1970,
+    "end": 1975
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol"
+  ],
+  "drivetrains": [
+    "rwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "designer": "Chuck Jordan",
+  "assembly": [
+    "Bochum, Germany"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4178,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "The infobox gives 164.5 in. Converted at 25.4 mm per inch, which is 4,178.3 mm, rounded to 4,178 mm."
+    },
+    "width": {
+      "value": 1635,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "The infobox gives 64.375 in. Converted at 25.4 mm per inch, which is 1,635.1 mm, rounded to 1,635 mm."
+    },
+    "height": {
+      "value": 1384,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "The infobox gives 54.5 in. Converted at 25.4 mm per inch, which is 1,384.3 mm, rounded to 1,384 mm."
+    },
+    "wheelbase": {
+      "value": 2432,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "The infobox gives 95.75 in. Converted at 25.4 mm per inch, which is 2,432.1 mm, rounded to 2,432 mm."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-2-s",
+      "name": "1.2 S",
+      "productionYears": {
+        "start": 1970,
+        "end": 1975
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "12S",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1196,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Infobox engine list, 1,196 cc, overhead-valve engine."
+        }
+      },
+      "power": {
+        "value": 44.129925,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "The engine list gives 60 PS. Converted at 1 PS = 0.73549875 kW."
+      }
+    },
+    {
+      "id": "1-6-s",
+      "name": "1.6 S",
+      "productionYears": {
+        "start": 1970,
+        "end": 1975
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "16S",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1584,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Infobox engine list, 1,584 cc, cam-in-head engine."
+        }
+      },
+      "power": {
+        "value": 55.16240625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "The engine list gives a range of 75–80 PS for this engine, and the lower figure is stored. Converted at 1 PS = 0.73549875 kW, so 75 PS is 55.16 kW; the full range is 55.16 kW to 58.84 kW."
+      }
+    },
+    {
+      "id": "1-9-s",
+      "name": "1.9 S",
+      "productionYears": {
+        "start": 1970,
+        "end": 1975
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "19S",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1897,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Infobox engine list, 1,897 cc, cam-in-head engine."
+        }
+      },
+      "power": {
+        "value": 64.72389,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "The engine list gives a range of 88–90 PS for this engine, and the lower figure is stored. Converted at 1 PS = 0.73549875 kW, so 88 PS is 64.72 kW; the full range is 64.72 kW to 66.19 kW."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-ascona-a-1970/hero.webp",
+    "alt": "Yellow two-door Opel Ascona A photographed from the front three-quarter angle beside a grassy bank, with the auxiliary lamps on the bumper and alloy wheels",
+    "width": 1600,
+    "height": 1200,
+    "caption": "A two-door Ascona A with fog and driving lamps fitted in front of the grille.",
+    "credit": {
+      "author": "nakhon100",
+      "title": "File:Opel Ascona A (13915058953).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Ascona_A_(13915058953).jpg",
+      "licenseType": "cc-by"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/opel-ascona-a-1970/gallery-1.webp",
+      "alt": "Yellow Opel Ascona A seen head-on, with a horizontal grille, the Opel badge and a German registration plate",
+      "width": 1200,
+      "height": 900,
+      "caption": "The front of the Ascona A, with its grille, bumper and headlamps.",
+      "credit": {
+        "author": "KarleHorn",
+        "title": "File:Opel Ascona A 16 Front.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opel_Ascona_A_16_Front.JPG",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-ascona"
+  ]
+}

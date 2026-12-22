@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-urus"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-urus/overview.webp",
+    "alt": "Olive green Lamborghini Urus SUV with black wheels seen from the front left, parked in front of a hedge and city buildings.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2024 Lamborghini Urus S.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2024 Lamborghini Urus S 4.0 V8",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54149841602",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

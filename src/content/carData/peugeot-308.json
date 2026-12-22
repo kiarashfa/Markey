@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-peugeot-308"]
+  "references": ["wikipedia-peugeot-308"],
+  "hero": {
+    "src": "/images/cars/peugeot-308/hero.webp",
+    "alt": "Grey five-door Peugeot 308 hatchback seen from the front left, parked on a street beside a pale building.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2018 Peugeot 308.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Peugeot 308 Feline 2018",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/52283839416",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

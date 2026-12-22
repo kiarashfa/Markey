@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-bmw-m5"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-m5/hero.webp",
+    "alt": "Blue BMW M5 saloon, seen from the front right, parked in sunshine beside trees and flowering plants.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2002 BMW M5.",
+    "credit": {
+      "author": "NZ Car Freak",
+      "title": "2002 BMW M5",
+      "sourceUrl": "https://www.flickr.com/photos/64583732@N04/51434880553",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

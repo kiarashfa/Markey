@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-honda-civic"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/honda-civic/hero.webp",
+    "alt": "Small blue five-door car from the 1970s, seen from the front right, parked at the roadside beside a white metal wall.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 1976 Honda Civic.",
+    "credit": {
+      "author": "NZ Car Freak",
+      "title": "1976 Honda Civic",
+      "sourceUrl": "https://www.flickr.com/photos/64583732@N04/51435811456",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

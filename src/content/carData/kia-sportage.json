@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-kia-sportage"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/kia-sportage/hero.webp",
+    "alt": "Grey Kia compact SUV seen from the front right, parked on a paved kerb beside open sandy ground under a hazy sky.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Kia Sportage parked beside a road.",
+    "credit": {
+      "author": "Abdulla Al Muhairi",
+      "title": "Kia Sportage",
+      "sourceUrl": "https://www.flickr.com/photos/57866029@N00/54963961632",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

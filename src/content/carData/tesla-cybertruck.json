@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-tesla-cybertruck"]
+  "references": ["wikipedia-tesla-cybertruck"],
+  "hero": {
+    "src": "/images/cars/tesla-cybertruck/overview.webp",
+    "alt": "Silver angular Tesla Cybertruck pickup seen from the front right, parked in a car park with palm trees behind",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Tesla Cybertruck.",
+    "credit": {
+      "author": "Phillip Pessar",
+      "title": "Tesla Cybertruck",
+      "sourceUrl": "https://www.flickr.com/photos/25955895@N03/54256948138",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

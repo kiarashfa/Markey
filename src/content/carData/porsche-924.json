@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-porsche-924"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-924/overview.webp",
+    "alt": "Gold-grey Porsche 924 coupe seen from the front left, parked on grass under large trees among other classic cars.",
+    "width": 1024,
+    "height": 680,
+    "caption": "A 1982 Porsche 924 2.0.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1982 Porsche 924 2.0",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52142016062",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

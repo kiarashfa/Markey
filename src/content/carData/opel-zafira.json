@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-zafira"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-zafira/hero.webp",
+    "alt": "Dark grey Opel Zafira people carrier seen side on, parked on a sandy clifftop with a blue sea behind.",
+    "width": 1024,
+    "height": 768,
+    "caption": "An Opel Zafira beside the coast.",
+    "credit": {
+      "author": "wwarby",
+      "title": "Opel Zafira",
+      "sourceUrl": "https://www.flickr.com/photos/26782864@N00/19607591706",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

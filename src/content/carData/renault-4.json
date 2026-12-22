@@ -16,5 +16,20 @@
   "references": [
     "wikipedia-renault-4",
     "wikipedia-renault-4-e-tech"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-4/hero.webp",
+    "alt": "Red five-door Renault 4 seen from the front left, parked on a brick-paved street beside brick buildings.",
+    "width": 1024,
+    "height": 688,
+    "caption": "A 1986 Renault 4 GTL.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1986 Renault 4 GTL 1.1",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51791556756",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

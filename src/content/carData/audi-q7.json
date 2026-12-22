@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-q7"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-q7/hero.webp",
+    "alt": "Silver Audi Q7 large SUV with white wedding ribbons on the bonnet, seen from the front left in a tree lined car park.",
+    "width": 1024,
+    "height": 768,
+    "caption": "An Audi Q7 dressed as a wedding car.",
+    "credit": {
+      "author": "Simon_sees",
+      "title": "Audi Q7 wedding car",
+      "sourceUrl": "https://www.flickr.com/photos/39551170@N02/51915821365",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-murcielago"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-murcielago/overview.webp",
+    "alt": "Dark blue Lamborghini Murciélago coupe seen from the front left on wet tarmac, with red buses and visitors behind.",
+    "width": 1024,
+    "height": 681,
+    "caption": "A Lamborghini Murciélago at an outdoor show.",
+    "credit": {
+      "author": "Dave Hamster",
+      "title": "Lamborghini Murciélago",
+      "sourceUrl": "https://www.flickr.com/photos/14265068@N00/51353102538",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

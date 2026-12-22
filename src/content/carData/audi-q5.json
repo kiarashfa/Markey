@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-q5"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-q5/hero.webp",
+    "alt": "Dark grey Audi Q5 SUV, seen from the front right, parked by large trees and red roofed houses.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2014 Audi Q5 2.0 TFSI quattro.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2014 Audi Q5 2.0 TFSI quattro USDM",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54384512408",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

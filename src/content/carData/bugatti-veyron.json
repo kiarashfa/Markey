@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bugatti-veyron"]
+  "references": ["wikipedia-bugatti-veyron"],
+  "hero": {
+    "src": "/images/cars/bugatti-veyron/overview.webp",
+    "alt": "Cream and pale blue supercar with a horseshoe grille, seen from the front right at an outdoor event with marquees behind.",
+    "width": 1024,
+    "height": 703,
+    "caption": "A two tone Bugatti Veyron.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Bugatti Veyron US-Spec",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/55664401368",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

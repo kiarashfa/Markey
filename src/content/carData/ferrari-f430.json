@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-f430"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-f430/overview.webp",
+    "alt": "Yellow two-seater with a black soft top and black wheels, seen from the front right inside a large hall.",
+    "width": 1024,
+    "height": 603,
+    "caption": "A 2006 Ferrari F430 Spider.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari F430 Spider (2006)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52560788336",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

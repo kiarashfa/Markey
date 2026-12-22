@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-trabant"]
+  "references": ["wikipedia-trabant"],
+  "hero": {
+    "src": "/images/cars/trabant/hero.webp",
+    "alt": "Pale blue-grey two-door Trabant saloon seen from the front left, parked on gravel beside a weathered building",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Trabant 601.",
+    "credit": {
+      "author": "hugh llewelyn",
+      "title": "Trabant 601",
+      "sourceUrl": "https://www.flickr.com/photos/58433307@N08/51670773290",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

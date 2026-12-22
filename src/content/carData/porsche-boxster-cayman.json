@@ -14,5 +14,20 @@
     "wikipedia-porsche-boxster-986",
     "wikipedia-porsche-boxster-and-cayman-987",
     "wikipedia-porsche-boxster-and-cayman-981"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-boxster-cayman/hero.webp",
+    "alt": "Pale grey Porsche 718 Boxster with a black soft top seen from the front left, parked in the rain before a stone building.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Porsche 718 Boxster.",
+    "credit": {
+      "author": "Clemens Vasters",
+      "title": "Porsche Boxster 718 (982)",
+      "sourceUrl": "https://www.flickr.com/photos/7489441@N06/52576374804",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

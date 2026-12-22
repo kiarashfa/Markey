@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-type-2"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-transporter/hero.webp",
+    "alt": "Blue and white split-windscreen Volkswagen minibus with roof windows seen from the front left in a car park",
+    "width": 1024,
+    "height": 768,
+    "caption": "A first-generation Volkswagen Transporter minibus.",
+    "credit": {
+      "author": "MSVG",
+      "title": "Volkswagen Transporter",
+      "sourceUrl": "https://www.flickr.com/photos/13907834@N00/4841188561",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

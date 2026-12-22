@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-land-cruiser"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-land-cruiser/hero.webp",
+    "alt": "Mustard orange two-door Toyota Land Cruiser with a white roof seen from the front left, parked on a suburban street",
+    "width": 1024,
+    "height": 768,
+    "caption": "An older Toyota Land Cruiser with a hard top.",
+    "credit": {
+      "author": "dave_7",
+      "title": "Toyota Land Cruiser",
+      "sourceUrl": "https://www.flickr.com/photos/21612624@N00/30727415528",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-enzo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-enzo/overview.webp",
+    "alt": "Red low supercar with a pointed nose, seen from the front left, on display on a concrete floor behind a rope.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2004 Ferrari Enzo on display indoors.",
+    "credit": {
+      "author": "nan palmero",
+      "title": "2004 Ferrari Enzo",
+      "sourceUrl": "https://www.flickr.com/photos/97402086@N00/51491623792",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

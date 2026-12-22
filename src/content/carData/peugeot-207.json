@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-207"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-207/overview.webp",
+    "alt": "Red three-door Peugeot 207 hatchback seen from the front right, parked at a kerb beside stone walls and iron railings.",
+    "width": 1024,
+    "height": 686,
+    "caption": "A three-door Peugeot 207 hatchback.",
+    "credit": {
+      "author": "Cardinator25",
+      "title": "Peugeot 207",
+      "sourceUrl": "https://www.flickr.com/photos/188077531@N05/54402637610",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

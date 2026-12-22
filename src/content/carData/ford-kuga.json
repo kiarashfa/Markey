@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ford-kuga"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ford-kuga/hero.webp",
+    "alt": "White compact SUV seen from the front right, parked outside a car dealership.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 2022 Ford Kuga at a dealership.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ford Kuga 1.5 EcoBoost (2022)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52060391373",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

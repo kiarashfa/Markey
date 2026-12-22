@@ -16,5 +16,20 @@
   "reviewStatus": "spot-checked",
   "references": [
     "wikipedia-citroen-2cv"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-2cv/hero.webp",
+    "alt": "Dark red and black Citroën 2CV with a fabric roof, seen from the front right at a gathering of older cars.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Citroën 2CV6 Charleston.",
+    "credit": {
+      "author": "Txemai Argazki",
+      "title": "Citroën 2CV.6 Charleston.",
+      "sourceUrl": "https://www.flickr.com/photos/59170444@N05/52465473789",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

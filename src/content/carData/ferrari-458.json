@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-458"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-458/overview.webp",
+    "alt": "Dark blue mid-engined coupe with its rear engine cover raised, seen from the front left at an outdoor car gathering.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Ferrari 458 Italia at a car gathering.",
+    "credit": {
+      "author": "Jacob Frey 4A",
+      "title": "Ferrari 458 Italia",
+      "sourceUrl": "https://www.flickr.com/photos/72637915@N03/19050595189",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

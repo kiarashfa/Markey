@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ferrari-ff"]
+  "references": ["wikipedia-ferrari-ff"],
+  "hero": {
+    "src": "/images/cars/ferrari-ff/hero.webp",
+    "alt": "Silver grey two-door with a long roofline, seen from the front left, parked on grass among other cars below a wooded hill.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 2015 Ferrari FF at an outdoor car show.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari FF (2015)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52228578615",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

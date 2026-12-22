@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-lamborghini-reventon"]
+  "references": ["wikipedia-lamborghini-reventon"],
+  "hero": {
+    "src": "/images/cars/lamborghini-reventon/hero.webp",
+    "alt": "Matte grey Lamborghini Reventón seen from the front left in a white museum room beside a design sketch.",
+    "width": 1023,
+    "height": 677,
+    "caption": "A Lamborghini Reventón on display in a museum.",
+    "credit": {
+      "author": "guyoniii",
+      "title": "Lamborghini Reventón",
+      "sourceUrl": "https://www.flickr.com/photos/67113920@N06/54260624184",
+      "licenseType": "cc-by",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
 }

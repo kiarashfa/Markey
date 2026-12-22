@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-skoda-fabia"]
+  "references": ["wikipedia-skoda-fabia"],
+  "hero": {
+    "src": "/images/cars/skoda-fabia/hero.webp",
+    "alt": "Blue five-door Škoda Fabia hatchback with a black roof and wheels, seen from the front left at a kerb.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2019 third-generation Škoda Fabia.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Škoda Fabia III 1.0 MPI (2019)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52186296724",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

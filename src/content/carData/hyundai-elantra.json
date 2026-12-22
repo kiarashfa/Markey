@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-hyundai-elantra"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-elantra/hero.webp",
+    "alt": "Grey four-door saloon with black wheels, seen from the front left on a road with painted crossing lines.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Hyundai Elantra saloon on a city street.",
+    "credit": {
+      "author": "JLaw45",
+      "title": "Hyundai Elantra",
+      "sourceUrl": "https://www.flickr.com/photos/27665395@N05/53865559387",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

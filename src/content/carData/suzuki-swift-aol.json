@@ -1,0 +1,229 @@
+{
+  "id": "suzuki-swift-aol",
+  "name": "Suzuki Swift",
+  "fullName": "Suzuki Swift (AOL), 2023–present",
+  "kind": "generation",
+  "parent": "suzuki-swift",
+  "brandRef": "suzuki",
+  "generationCode": "AOL",
+  "predecessor": "suzuki-swift-rs",
+  "productionYears": {
+    "start": 2023,
+    "end": null
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "mild-hybrid",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Makinohara, Japan (Sagara Assembly Plant)",
+    "Manesar, India (Maruti Suzuki)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3860,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "width": {
+      "value": 1695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure for the Japanese car. The infobox gives 1,735 mm for the other version and does not name the market."
+    },
+    "height": {
+      "value": 1485,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "The infobox gives a range of 1,485–1,520 mm for the front-wheel-drive car, and the lower figure is stored. The all-wheel-drive car is 1,510–1,525 mm."
+    },
+    "wheelbase": {
+      "value": 2450,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "kerbWeight": {
+      "value": 910,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives 910–1,032 kg for the front-wheel-drive car and 990–1,070 kg for the all-wheel-drive car, without saying whether either is kerb or dry weight. The lower front-wheel-drive bound is stored, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "z12e",
+      "name": "1.2 Z12E",
+      "productionYears": {
+        "start": 2023,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, 5-speed AMT or CVT",
+      "engine": {
+        "code": "Z12E",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Powertrain table, 1,197 cc."
+        }
+      },
+      "power": {
+        "value": 60.3108975,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Powertrain table gives a range of 82–83 PS at 5,700 rpm, and the lower figure is stored. Converted at 1 PS = 0.73549875 kW; 83 PS would be 61.05 kW."
+      },
+      "torque": {
+        "value": 108,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Powertrain table gives a range of 108–112 N-m at 4,500 rpm, and the lower figure is stored."
+      }
+    },
+    {
+      "id": "z12e-mild-hybrid",
+      "name": "1.2 Z12E mild hybrid",
+      "productionYears": {
+        "start": 2023,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "mild-hybrid",
+      "transmission": "5-speed manual or CVT",
+      "engine": {
+        "code": "Z12E",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Powertrain table, 1,197 cc."
+        }
+      },
+      "power": {
+        "value": 60.3108975,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine figure only: the powertrain table gives 82–83 PS for the Z12E and a further 3.1 PS for the integrated starter-generator at 1,100 rpm, and the two are not added. The lower engine figure is stored, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 108,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine figure only: the table gives 108–112 N-m for the Z12E and 60 N-m for the starter-generator at 100 rpm, and the two are not added. The lower engine figure is stored."
+      }
+    },
+    {
+      "id": "z12e-cng",
+      "name": "1.2 Z12E CNG",
+      "productionYears": {
+        "start": 2024,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "cng",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "Z12E",
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "displacement": {
+          "value": 1197,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Powertrain table, 1,197 cc."
+        }
+      },
+      "power": {
+        "value": 51.4849125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Powertrain table gives 70 PS at 5,700 rpm for the CNG engine. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 102,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Powertrain table, 102 N-m at 2,900 rpm for the CNG engine."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/suzuki-swift-aol/hero.webp",
+    "alt": "Orange-red fourth-generation Suzuki Swift hatchback photographed from the front three-quarter angle, showing the black honeycomb grille and the LED headlamps",
+    "width": 1600,
+    "height": 974,
+    "caption": "The fourth-generation hatchback in its mild-hybrid form.",
+    "credit": {
+      "author": "Cutlass",
+      "title": "File:2025 Suzuki Swift hybrid in Flame Orange Metallic, front left, 06-06-2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_front_left,_06-06-2025.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/suzuki-swift-aol/gallery-1.webp",
+      "alt": "Orange-red fourth-generation Suzuki Swift hatchback seen from the rear three-quarter angle, with the tail lamps and five-spoke alloy wheels",
+      "width": 1200,
+      "height": 753,
+      "caption": "The rear of the hybrid, with its tail lamps and five-spoke alloy wheels.",
+      "credit": {
+        "author": "Cutlass",
+        "title": "File:2025 Suzuki Swift hybrid in Flame Orange Metallic, rear left, 06-06-2025.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_rear_left,_06-06-2025.jpg",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-suzuki-swift"
+  ]
+}

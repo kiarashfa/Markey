@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-599"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-599/hero.webp",
+    "alt": "Black front-engined coupe with silver wheels, seen from the front left on paving beside a wooden fence.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 2007 Ferrari 599 GTB Fiorano.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2007 Ferrari 599 GTB Fiorano 6.0 V12",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52939062707",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

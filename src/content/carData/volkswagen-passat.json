@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-passat"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-passat/hero.webp",
+    "alt": "Red Volkswagen Passat estate with black wheel arch trim seen from the front right, parked in a car park under a cloudy sky",
+    "width": 1024,
+    "height": 717,
+    "caption": "A 2012 Volkswagen Passat Alltrack.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2012 Volkswagen Passat Alltrack 2.0 TSI 4Motion",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/14381164307",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -1,0 +1,35 @@
+{
+  "id": "mercedes-benz-b-class",
+  "name": "Mercedes-Benz B-Class",
+  "fullName": "Mercedes-Benz B-Class, 2005–2026",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "mercedes-benz",
+  "productionYears": {
+    "start": 2005,
+    "end": 2026
+  },
+  "segment": "b-segment",
+  "positioning": "premium",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mercedes-benz-b-class"
+  ],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-b-class/hero.webp",
+    "alt": "White Mercedes-Benz tall hatchback seen from the front left, parked in a marked bay beside a wire fence and trees.",
+    "width": 1024,
+    "height": 734,
+    "caption": "A 2015 Mercedes-Benz B-Class.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2015 Mercedes-Benz B-Class",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55539415254",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
+}

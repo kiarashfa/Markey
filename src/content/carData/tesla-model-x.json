@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-tesla-model-x"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/tesla-model-x/hero.webp",
+    "alt": "White Tesla Model X seen from the front left, parked at a kerb with trees behind",
+    "width": 1024,
+    "height": 647,
+    "caption": "A 2017 Tesla Model X.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2017 Tesla Model X",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55603910872",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

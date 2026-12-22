@@ -1,0 +1,20 @@
+{
+  "id": "lada-vesta",
+  "name": "Lada Vesta",
+  "fullName": "Lada Vesta, 2015–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "lada",
+  "productionYears": {
+    "start": 2015,
+    "end": null
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lada-vesta"
+  ]
+}

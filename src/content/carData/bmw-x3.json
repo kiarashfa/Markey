@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-bmw-x3"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-x3/hero.webp",
+    "alt": "Black BMW X3 SUV, seen from the front, parked in an open car park with houses behind.",
+    "width": 1024,
+    "height": 653,
+    "caption": "A BMW X3 in a car park.",
+    "credit": {
+      "author": "crash71100",
+      "title": "BMW X3 Russian plates",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52936025055",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

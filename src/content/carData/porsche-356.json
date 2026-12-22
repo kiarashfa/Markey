@@ -60,5 +60,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-356"]
+  "references": ["wikipedia-porsche-356"],
+  "hero": {
+    "src": "/images/cars/porsche-356/hero.webp",
+    "alt": "Black Porsche 356 coupe seen from the front, driving along a park lane under spring trees.",
+    "width": 1024,
+    "height": 681,
+    "caption": "A 1961 Porsche 356 Super 90.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1961 Porsche 356 Super 90 1600",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52150933718",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

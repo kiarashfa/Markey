@@ -10,5 +10,20 @@
   "trims": [],
   "lastVerified": "2026-08-17",
   "reviewStatus": "spot-checked",
-  "references": ["wikipedia-toyota-86"]
+  "references": ["wikipedia-toyota-86"],
+  "hero": {
+    "src": "/images/cars/toyota-86/hero.webp",
+    "alt": "Orange Toyota 86 coupe seen from the front left, parked on an open stretch of asphalt under a clear sky",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2017 Toyota 86 in Solar Orange.",
+    "credit": {
+      "author": "zombieite",
+      "title": "2017 Solar Orange Toyota 86",
+      "sourceUrl": "https://www.flickr.com/photos/78593866@N00/51523536108",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

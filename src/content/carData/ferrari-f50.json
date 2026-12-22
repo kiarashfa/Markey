@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-f50"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-f50/hero.webp",
+    "alt": "Red open-top supercar with a full-width rear wing, seen from the front left on grass with people standing behind.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1996 Ferrari F50 with its roof removed.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari F50 (1996)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52454954498",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

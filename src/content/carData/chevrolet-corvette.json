@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-chevrolet-corvette-c1", "wikipedia-chevrolet-corvette-c8"]
+  "references": ["wikipedia-chevrolet-corvette-c1", "wikipedia-chevrolet-corvette-c8"],
+  "hero": {
+    "src": "/images/cars/chevrolet-corvette/hero.webp",
+    "alt": "Dark red Chevrolet Corvette open top sports car, seen from the front left on a street beside other classic cars.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1970 Chevrolet Corvette Stingray Convertible.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1970 Chevrolet Corvette Stingray Convertible V8",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52602331525",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

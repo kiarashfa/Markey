@@ -18,5 +18,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-944"]
+  "references": ["wikipedia-porsche-944"],
+  "hero": {
+    "src": "/images/cars/porsche-944/hero.webp",
+    "alt": "Red Porsche 944 coupe seen from the front left, parked among other cars with autumn trees behind.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1987 Porsche 944 2.5.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1987 Porsche 944 2.5",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51752131485",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

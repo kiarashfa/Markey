@@ -1,0 +1,358 @@
+{
+  "id": "suzuki-swift-rs",
+  "name": "Suzuki Swift",
+  "fullName": "Suzuki Swift (RS), 2004–2010",
+  "kind": "generation",
+  "parent": "suzuki-swift",
+  "brandRef": "suzuki",
+  "generationCode": "RS",
+  "productionYears": {
+    "start": 2004,
+    "end": 2010
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "designer": "Yasukazu Yuki and Hirohito Matsumoto",
+  "assembly": [
+    "Kosai, Japan",
+    "Chongqing, China (Changan Suzuki)",
+    "Cairo, Egypt (AAV)",
+    "Esztergom, Hungary (Magyar Suzuki)",
+    "Manesar, India (Maruti Suzuki)",
+    "Bekasi, Indonesia (Suzuki Indomobil Motor)",
+    "Pekan, Malaysia (DRB-HICOM)",
+    "Karachi, Pakistan (Pak Suzuki)",
+    "New Taipei City, Taiwan (Prince Motors)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 3695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure for the pre-facelift car. The facelift is 3,755 mm and the Swift Sport 3,765 mm."
+    },
+    "width": {
+      "value": 1690,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1510,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure for the front-wheel-drive car. The all-wheel-drive car is 1,535 mm."
+    },
+    "wheelbase": {
+      "value": 2390,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-suzuki-swift",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "sourceNote": "Infobox figure, given once for the generation."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-3",
+      "name": "1.3",
+      "productionYears": {
+        "start": 2004,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual or 5-speed automatic",
+      "engine": {
+        "code": "M13A",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1328,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Engine table, 1,328 cc."
+        }
+      },
+      "power": {
+        "value": 67.665885,
+        "unit": "kW",
+        "status": "conflicting-sources",
+        "sourceNote": "The engine table gives 92 PS at 5,800 rpm, and this is the figure stored. The article's prose gives 91 PS for the 1.3, a difference of about 1%. Converted at 1 PS = 0.73549875 kW; 91 PS would be 66.93 kW."
+      },
+      "torque": {
+        "value": 116,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 116 N-m at 4,200 rpm."
+      },
+      "mass": {
+        "value": 1045,
+        "unit": "kg",
+        "status": "estimated",
+        "sourceNote": "The engine table gives a range of 1,045–1,135 kg for this engine and does not say whether it is kerb or dry weight. The lower bound is stored, and it is marked estimated because the basis is unstated."
+      },
+      "zeroToHundredKph": {
+        "value": 11,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives a range of 11.0–12.5 s for 0–100 km/h. The lower figure is stored."
+      },
+      "topSpeed": {
+        "value": 167,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives a range of 167–175 km/h. The lower figure is stored."
+      }
+    },
+    {
+      "id": "1-5",
+      "name": "1.5",
+      "productionYears": {
+        "start": 2004,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual or 4-speed automatic",
+      "engine": {
+        "code": "M15A",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1490,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Engine table, 1,490 cc."
+        }
+      },
+      "power": {
+        "value": 75.0208725,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives 102 PS at 5,900 rpm. The article's prose gives 102–110 PS for this engine, and the table figure is the lower end of that range. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 133,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 133 N-m at 4,100 rpm."
+      },
+      "mass": {
+        "value": 1095,
+        "unit": "kg",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 1,095 kg for this engine without saying whether it is kerb or dry weight. Marked estimated because the basis is unstated."
+      },
+      "zeroToHundredKph": {
+        "value": 10,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives a range of 10.0–11.7 s for 0–100 km/h. The lower figure is stored."
+      },
+      "topSpeed": {
+        "value": 180,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives a range of 180–185 km/h. The lower figure is stored."
+      }
+    },
+    {
+      "id": "1-6-sport",
+      "name": "1.6 Sport",
+      "productionYears": {
+        "start": 2005,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "M16A",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "naturally-aspirated",
+        "displacement": {
+          "value": 1586,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Engine table, 1,586 cc."
+        }
+      },
+      "power": {
+        "value": 91.93734375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives 125 PS at 6,800 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 148,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 148 N-m at 4,800 rpm."
+      },
+      "mass": {
+        "value": 1105,
+        "unit": "kg",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 1,105 kg for this engine without saying whether it is kerb or dry weight. Marked estimated because the basis is unstated."
+      },
+      "zeroToHundredKph": {
+        "value": 8.9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 8.9 s for 0–100 km/h."
+      },
+      "topSpeed": {
+        "value": 200,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 200 km/h."
+      }
+    },
+    {
+      "id": "1-3-ddis",
+      "name": "1.3 DDiS",
+      "productionYears": {
+        "start": 2004,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "5-speed manual",
+      "engine": {
+        "code": "D13A",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1248,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-suzuki-swift",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+          "sourceNote": "Engine table, 1,248 cc. The engine is named 1.3 in the table and infobox, and its capacity is the table's figure."
+        }
+      },
+      "power": {
+        "value": 50.74941375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table gives 69 PS at 4,000 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 190,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 190 N-m between 1,750 and 2,250 rpm."
+      },
+      "mass": {
+        "value": 1140,
+        "unit": "kg",
+        "status": "estimated",
+        "sourceNote": "The engine table gives 1,140 kg for this engine without saying whether it is kerb or dry weight. Marked estimated because the basis is unstated."
+      },
+      "zeroToHundredKph": {
+        "value": 13.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 13.7 s for 0–100 km/h."
+      },
+      "topSpeed": {
+        "value": 165,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-suzuki-swift",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+        "sourceNote": "Engine table, 165 km/h."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/suzuki-swift-rs/hero.webp",
+    "alt": "Silver first-generation Suzuki Swift Sport three-door photographed from the front three-quarter angle beside a brick wall, with the honeycomb grille and the Swift lettering on the flank",
+    "width": 1600,
+    "height": 997,
+    "caption": "The 1.6 Sport, the three-door version of the first-generation car.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2007 Suzuki Swift Sport 1.6 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Suzuki_Swift_Sport_1.6_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/suzuki-swift-rs/gallery-1.webp",
+      "alt": "Red first-generation Suzuki Swift five-door hatchback seen from the front three-quarter angle, with the Suzuki badge on the grille",
+      "width": 1200,
+      "height": 802,
+      "caption": "A five-door car in a special edition. In most markets only the five-door body was sold.",
+      "credit": {
+        "author": "OSX",
+        "title": "File:2008 Suzuki Swift (RS415) RE.3 5-door hatchback (2015-06-25) 01.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_Suzuki_Swift_(RS415)_RE.3_5-door_hatchback_(2015-06-25)_01.jpg",
+        "licenseType": "public-domain",
+        "licenseNote": "Released into the public domain by the uploader."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-suzuki-swift"
+  ]
+}

@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-106"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-106/hero.webp",
+    "alt": "Red three-door Peugeot 106 hatchback seen from the front right on a brick street, with tiled-roof houses behind.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1994 Peugeot 106 XS 1.4.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1994 Peugeot 106 XS 1.4",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51701144699",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

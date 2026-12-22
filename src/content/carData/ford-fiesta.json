@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ford-fiesta"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ford-fiesta/hero.webp",
+    "alt": "Silver three-door hatchback with a red side stripe, seen from the front right in a gravel car park.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1981 Ford Fiesta L.",
+    "credit": {
+      "author": "Txemai Argazki",
+      "title": "Ford Fiesta/L (1981).",
+      "sourceUrl": "https://www.flickr.com/photos/59170444@N05/52494606661",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

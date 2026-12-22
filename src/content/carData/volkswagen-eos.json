@@ -1,0 +1,35 @@
+{
+  "id": "volkswagen-eos",
+  "name": "Volkswagen Eos",
+  "fullName": "Volkswagen Eos, 2006–2016",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 2006,
+    "end": 2016
+  },
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-eos"
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-eos/hero.webp",
+    "alt": "Light blue Volkswagen Eos coupe-convertible with its roof up, seen from the front right on a city street",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Volkswagen Eos with its folding hard top raised.",
+    "credit": {
+      "author": "Abdulla Al Muhairi",
+      "title": "Volkswagen Eos",
+      "sourceUrl": "https://www.flickr.com/photos/57866029@N00/53463464033",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}

@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-508"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-508/hero.webp",
+    "alt": "Grey Peugeot 508 saloon seen low from the front right, parked on dry earth among trees.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2013 Peugeot 508 saloon.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Peugeot 508 1.6 e-HDi Confort 2013",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/40790661472",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

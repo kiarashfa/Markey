@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a1"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a1/hero.webp",
+    "alt": "Pale grey Audi A1 five door hatchback with a black roof, seen from the front left beside a red wall.",
+    "width": 1023,
+    "height": 667,
+    "caption": "An Audi A1 photographed in 2019.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2019 Audi A1",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55678596347",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

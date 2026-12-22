@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-tesla-roadster-first-generation"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/tesla-roadster/hero.webp",
+    "alt": "White Tesla Roadster two-seat sports car with a black roof and company lettering, seen from the front right on green carpet in an exhibition hall",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Tesla Roadster on show.",
+    "credit": {
+      "author": "Triple-green",
+      "title": "Tesla Roadster",
+      "sourceUrl": "https://www.flickr.com/photos/66451944@N03/53440533362",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

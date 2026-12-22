@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a5"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a5/hero.webp",
+    "alt": "Grey Audi A5 two door coupe, seen from the rear right, parked on a road in front of a stone wall.",
+    "width": 1024,
+    "height": 677,
+    "caption": "A 2014 Audi A5 Coupe 3.0 TDI.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Audi A5 Coupé 3.0 TDI (2014)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52179921798",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

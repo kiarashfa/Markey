@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-renault-25"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-25/overview.webp",
+    "alt": "Dusty grey Renault 25 seen from the front left, parked on a gravel patch beside a block wall and weeds.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 1990 Renault 25 V6 Turbo.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1990 Renault 25 V6 Turbo 2.5",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52396956927",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

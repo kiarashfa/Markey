@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-panamera"]
+  "references": ["wikipedia-porsche-panamera"],
+  "hero": {
+    "src": "/images/cars/porsche-panamera/hero.webp",
+    "alt": "Silver Porsche Panamera five-door seen from the front left in a wet town car park.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2016 Porsche Panamera 4S.",
+    "credit": {
+      "author": "hugh llewelyn",
+      "title": "2016 Porsche Panamera 4S",
+      "sourceUrl": "https://www.flickr.com/photos/58433307@N08/51916371599",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

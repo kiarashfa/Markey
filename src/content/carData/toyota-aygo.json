@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-aygo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-aygo/hero.webp",
+    "alt": "Silver three-door Toyota Aygo seen from the rear right, parked at the side of a street",
+    "width": 1024,
+    "height": 686,
+    "caption": "A Toyota Aygo.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Toyota Aygo",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52938527435",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

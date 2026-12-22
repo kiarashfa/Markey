@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-diablo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-diablo/overview.webp",
+    "alt": "Silver Lamborghini Diablo seen from the front right, parked on grass at an outdoor car show next to a red sports car.",
+    "width": 1023,
+    "height": 769,
+    "caption": "A 1998 Lamborghini Diablo SV.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Lamborghini Diablo SV (1998)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52452185406",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

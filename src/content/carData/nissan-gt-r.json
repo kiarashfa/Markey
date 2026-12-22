@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-nissan-gt-r"]
+  "references": ["wikipedia-nissan-gt-r"],
+  "hero": {
+    "src": "/images/cars/nissan-gt-r/hero.webp",
+    "alt": "Dark blue Nissan GT-R coupe with black wheels seen from the front left, parked on a street in front of shopfronts.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2017 Nissan GT-R.",
+    "credit": {
+      "author": "hugh llewelyn",
+      "title": "2017 Nissan GT-R",
+      "sourceUrl": "https://www.flickr.com/photos/58433307@N08/49464718521",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

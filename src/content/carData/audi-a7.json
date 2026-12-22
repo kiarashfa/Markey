@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a7"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a7/hero.webp",
+    "alt": "White Audi A7 five door with a sloping roofline, seen from the front left side in front of dense green trees.",
+    "width": 1024,
+    "height": 768,
+    "caption": "An Audi A7 parked at the roadside.",
+    "credit": {
+      "author": "JLaw45",
+      "title": "Audi A7",
+      "sourceUrl": "https://www.flickr.com/photos/27665395@N05/15567870809",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

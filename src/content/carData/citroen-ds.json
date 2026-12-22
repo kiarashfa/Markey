@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-ds"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-ds/overview.webp",
+    "alt": "Brown streamlined saloon with a long low nose, seen from the front right among fallen leaves beside a red car.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1973 Citroën DS 20 Pallas.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1973 Citroën DS 20 Pallas",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51743785397",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

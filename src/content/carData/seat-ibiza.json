@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-seat-ibiza"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/seat-ibiza/hero.webp",
+    "alt": "Yellow five-door SEAT Ibiza hatchback seen from the front left, parked on a brick street beside a hedge and brick house.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1999 SEAT Ibiza 1.4i SE.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1999 Seat Ibiza 1.4i SE",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51524503071",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-360"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-360/hero.webp",
+    "alt": "Red open-top two-seater seen from the front left, parked on a street beside a black car with trees behind.",
+    "width": 1024,
+    "height": 759,
+    "caption": "A Ferrari 360 Spider.",
+    "credit": {
+      "author": "paulius.malinovskis",
+      "title": "Ferrari 360 show off",
+      "sourceUrl": "https://www.flickr.com/photos/134741223@N04/21727716585",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

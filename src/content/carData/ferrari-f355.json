@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ferrari-f355"]
+  "references": ["wikipedia-ferrari-f355"],
+  "hero": {
+    "src": "/images/cars/ferrari-f355/hero.webp",
+    "alt": "Dark red mid-engined coupe seen from the front left, driving over road markings in front of a guard rail.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1996 Ferrari F355 Berlinetta.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari F355 Berlinetta (1996)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52127836022",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

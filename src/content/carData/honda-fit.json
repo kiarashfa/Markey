@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-honda-fit"]
+  "references": ["wikipedia-honda-fit"],
+  "hero": {
+    "src": "/images/cars/honda-fit/hero.webp",
+    "alt": "Bright blue five-door hatchback seen from the front right, parked on a brick surface beside a white picket fence.",
+    "width": 1023,
+    "height": 678,
+    "caption": "A 2014 Honda Fit.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2014 Honda Fit",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55570789872",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

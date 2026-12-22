@@ -16,6 +16,7 @@
  * absent, the same discipline the spec tables follow.
  */
 import BrandBadge from './BrandBadge.astro';
+import CreditPopover from './CreditPopover.astro';
 import ImageFigure from './ImageFigure.astro';
 import type { ImageRef } from '../../schemas/primitives.ts';
 
@@ -30,7 +31,6 @@ interface Props {
   subtitle?: string;
   accentColor: string;
   brandName?: string;
-  brandUrl?: string;
   brandLogo?: ImageRef;
   hero?: ImageRef;
   stats?: Stat[];
@@ -42,11 +42,12 @@ const {
   subtitle,
   accentColor,
   brandName,
-  brandUrl,
   brandLogo,
   hero,
   stats = [],
 } = Astro.props;
+
+const logoCreditId = brandLogo && `credit-${brandLogo.src.replace(/[^a-z0-9]+/gi, '-')}`;
 ---
 
 <div class="relative overflow-hidden" style={`--brand-accent: ${accentColor};`}>
@@ -77,15 +78,24 @@ const {
     >
       <div class="min-w-0">
         <div class="flex items-center gap-3">
-          {brandLogo && brandName && (
+          {brandLogo && brandName && logoCreditId && (
             <>
-              {brandUrl ? (
-                <a href={brandUrl} class="pressable" aria-label={brandName}>
-                  <BrandBadge logo={brandLogo} brandName={brandName} size="md" onColor />
-                </a>
-              ) : (
-                <BrandBadge logo={brandLogo} brandName={brandName} size="md" onColor />
-              )}
+              {/* The mark is the button for its own credit, so nothing is drawn over it. */}
+              <button
+                type="button"
+                popovertarget={logoCreditId}
+                class="pressable flex cursor-pointer rounded-lg"
+                aria-label={`${brandName} logo credit and licence`}
+              >
+                <BrandBadge
+                  logo={brandLogo}
+                  brandName={brandName}
+                  title="Logo credit"
+                  size="md"
+                  onColor
+                />
+              </button>
+              <CreditPopover image={brandLogo} id={logoCreditId} />
             </>
           )}
           {eyebrow && (

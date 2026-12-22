@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mercedes-benz-a-class"]
+  "references": ["wikipedia-mercedes-benz-a-class"],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-a-class/hero.webp",
+    "alt": "Silver Mercedes-Benz five-door compact hatchback seen from the front left inside a tiled showroom.",
+    "width": 1023,
+    "height": 663,
+    "caption": "A 2008 Mercedes-Benz A 180 CDI.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Mercedes Benz A 180 CDi Classic 2008",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/49729086086",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

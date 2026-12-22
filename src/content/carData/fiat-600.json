@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-fiat-600"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-600/hero.webp",
+    "alt": "Small rounded blue two-door car with extra front lamps, seen from the front right on a street beside a brick building.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1969 Fiat 600 D parked on a street.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1969 Fiat 600 D",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51940488921",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

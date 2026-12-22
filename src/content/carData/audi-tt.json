@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-tt"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-tt/hero.webp",
+    "alt": "Red Audi TT coupe, seen from the front right, driving in city traffic beneath trees.",
+    "width": 1024,
+    "height": 768,
+    "caption": "An Audi TT coupe in city traffic.",
+    "credit": {
+      "author": "JLaw45",
+      "title": "Audi TT",
+      "sourceUrl": "https://www.flickr.com/photos/27665395@N05/54042040765",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-vectra"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-vectra/hero.webp",
+    "alt": "Dark red Opel Vectra saloon seen from the front left, parked on a wet road scattered with leaves, with trees behind.",
+    "width": 1023,
+    "height": 681,
+    "caption": "A 1992 Opel Vectra 1.8i GL.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1992 Opel Vectra 1.8i GL Automatic",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51704922518",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

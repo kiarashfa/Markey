@@ -16,5 +16,20 @@
   "references": [
     "wikipedia-renault-twingo",
     "wikipedia-renault-twingo-e-tech"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-twingo/hero.webp",
+    "alt": "Teal first-generation Renault Twingo with a folding roof seen from the front left, parked on grass near trees.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 1996 Renault Twingo 1.2 Easy.",
+    "credit": {
+      "author": "kieranwhite599",
+      "title": "1996 Renault Twingo 1.2 Easy",
+      "sourceUrl": "https://www.flickr.com/photos/117096107@N03/51385671275",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

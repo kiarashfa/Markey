@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-c1"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c1/hero.webp",
+    "alt": "Blue Citroën C1 five door city car, seen from the left front, parked on a paved square scattered with autumn leaves.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Citroën C1 on a town square.",
+    "credit": {
+      "author": "randomduck",
+      "title": "Citroën C1",
+      "sourceUrl": "https://www.flickr.com/photos/96463101@N00/3041152759",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

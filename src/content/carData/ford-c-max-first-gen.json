@@ -1,0 +1,203 @@
+{
+  "id": "ford-c-max-first-gen",
+  "name": "Ford C-Max",
+  "fullName": "Ford C-Max (first generation), 2003–2010",
+  "kind": "generation",
+  "parent": "ford-c-max",
+  "brandRef": "ford",
+  "generationCode": "C214",
+  "successor": "ford-c-max-second-gen",
+  "productionYears": {
+    "start": 2003,
+    "end": 2010
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "designer": "Daniel Paulin",
+  "assembly": [
+    "Saarlouis, Germany (Saarlouis Body & Assembly)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4371,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the first generation. The article gives one set of dimensions for the whole generation."
+    },
+    "width": {
+      "value": 1825,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the first generation. The article gives one set of dimensions for the whole generation."
+    },
+    "height": {
+      "value": 1588,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the first generation. The article gives one set of dimensions for the whole generation."
+    },
+    "wheelbase": {
+      "value": 2640,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max"
+    },
+    "kerbWeight": {
+      "value": 1372,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1372–1527 kg across the generation's engines and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "duratec-1-6",
+      "name": "1.6 Duratec",
+      "productionYears": {
+        "start": 2003,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1596,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 1,596 cc."
+        }
+      },
+      "power": {
+        "value": 74.5699872,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article's table gives 100 hp without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 73.55 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 146,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 146 N-m at 4,000 rpm."
+      },
+      "seats": 5
+    },
+    {
+      "id": "duratec-he-2-0",
+      "name": "2.0 Duratec HE",
+      "productionYears": {
+        "start": 2003,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1999,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 1,999 cc."
+        }
+      },
+      "power": {
+        "value": 108.1264814,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article's table gives 145 hp without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 106.65 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 185,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 185 N-m at 4,500 rpm."
+      },
+      "seats": 5
+    },
+    {
+      "id": "duratorq-2-0-tdci",
+      "name": "2.0 Duratorq TDCi",
+      "productionYears": {
+        "start": 2003,
+        "end": 2010
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 1,997 cc."
+        }
+      },
+      "power": {
+        "value": 101.4151826,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article's table gives 136 hp without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 100.03 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 320 N-m at 2,000 rpm. The same row gives 340 N-m with overboost. The lower, standard figure is stored."
+      },
+      "seats": 5
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-c-max-first-gen/hero.webp",
+    "alt": "Red first-generation Ford C-Max, pre-facelift, photographed from the front three-quarter angle with the chrome-framed grille and the Ford oval on show",
+    "width": 1600,
+    "height": 923,
+    "caption": "The pre-facelift car. For its first years in Europe it was sold as the Ford Focus C-Max.",
+    "credit": {
+      "author": "Makizox",
+      "title": "File:2006 Ford Focus C-Max Ghia Automatic 2.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Ford_Focus_C-Max_Ghia_Automatic_2.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-c-max"
+  ]
+}

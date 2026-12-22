@@ -1,0 +1,243 @@
+{
+  "id": "volkswagen-eos-2006",
+  "name": "Volkswagen Eos",
+  "fullName": "Volkswagen Eos, 2006–2016",
+  "kind": "generation",
+  "parent": "volkswagen-eos",
+  "brandRef": "volkswagen",
+  "productionYears": {
+    "start": 2006,
+    "end": 2016
+  },
+  "bodyStyles": [
+    "convertible"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "s-segment",
+  "positioning": "mainstream",
+  "designer": "Robert Lešnik, under the direction of Peter Schreyer",
+  "assembly": [
+    "Palmela, Portugal (Autoeuropa)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4407,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-eos",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+      "sourceNote": "Infobox figure for 2007 to 2009 cars, given in mm. The infobox gives 4,409 mm for 2010 to 2011 cars (173.6 in at 25.4 mm per inch, rounded) and 4,422 mm for 2012 to 2016 cars (174.1 in, rounded from 4,422.14 mm)."
+    },
+    "width": {
+      "value": 1791,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-eos",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1443,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-eos",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "wheelbase": {
+      "value": 2578,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-volkswagen-eos",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "kerbWeight": {
+      "value": 1456,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "Not in the article. Netherlands RDW registrations of individual cars list 1,456 kg kerb (massa ledig voertuig) for two cars and 1,532 kg for a third. These describe individual registered cars, not a manufacturer specification. The lower, repeated figure is stored."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-4-tsi-122",
+      "name": "1.4 TSI 122 PS",
+      "productionYears": {
+        "start": 2007,
+        "end": 2016
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed manual",
+      "engine": {
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1390,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-eos",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+          "sourceNote": "Drivetrain table, 1,390 cc."
+        }
+      },
+      "power": {
+        "value": 89.7308475,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table gives 122 PS at 5,500 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table, 200 N-m between 1,500 and 4,000 rpm."
+      },
+      "seats": 4
+    },
+    {
+      "id": "2-0-tdi-140",
+      "name": "2.0 TDI 140 PS",
+      "productionYears": {
+        "start": 2008,
+        "end": 2014
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "6-speed manual or 6-speed DSG (optional)",
+      "engine": {
+        "code": "CBAB",
+        "configuration": "inline-4, common-rail turbo diesel",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1968,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-eos",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+          "sourceNote": "Drivetrain table, 1,968 cc, for the 2008 to 2014 engine."
+        }
+      },
+      "power": {
+        "value": 102.969825,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table gives 140 PS at 4,200 rpm for the 2008 to 2014 engine. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table, 320 N-m between 1,750 and 2,500 rpm."
+      },
+      "seats": 4
+    },
+    {
+      "id": "3-6-vr6",
+      "name": "3.6 VR6",
+      "productionYears": {
+        "start": 2009,
+        "end": 2011
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "6-speed DSG",
+      "engine": {
+        "configuration": "V6 (VR6)",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3597,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-volkswagen-eos",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+          "sourceNote": "Drivetrain table, 3,597 cc."
+        }
+      },
+      "power": {
+        "value": 191.229675,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table gives 260 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-volkswagen-eos",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+        "sourceNote": "Drivetrain table, 350 N-m between 2,400 and 4,000 rpm."
+      },
+      "seats": 4
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-eos-2006/hero.webp",
+    "alt": "Dark blue Volkswagen Eos with the hardtop closed, photographed from the front three-quarter angle beside a brick building, with the VW badge on the grille",
+    "width": 1600,
+    "height": 762,
+    "caption": "The Eos with its hardtop closed. The roof is a five-section folding hardtop with a sunroof panel.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2006 Volkswagen EOS Sport TDi 2.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Volkswagen_EOS_Sport_TDi_2.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/volkswagen-eos-2006/gallery-1.webp",
+      "alt": "Black Volkswagen Eos with the hardtop closed, seen from the rear three-quarter angle, with red tail lamps and alloy wheels",
+      "width": 1200,
+      "height": 698,
+      "caption": "A facelifted car from the rear. The facelift came in October 2010 and went on sale as a 2012 model outside Europe.",
+      "credit": {
+        "author": "Elise240SX",
+        "title": "File:2013 Volkswagen Eos Comfortline in Deep Black Pearl, rear right, 2025-06-21.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Eos_Comfortline_in_Deep_Black_Pearl,_rear_right,_2025-06-21.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "src": "/images/cars/volkswagen-eos-2006/gallery-2.webp",
+      "alt": "Dashboard and steering wheel of a Volkswagen Eos, with the Volkswagen badge on the wheel and a six-speed manual gear lever in the centre",
+      "width": 1200,
+      "height": 876,
+      "caption": "The interior of a facelifted car with the six-speed manual gearbox.",
+      "credit": {
+        "author": "Thomas doerfer",
+        "title": "File:VW Eos Facelift 1.4 TSI Deep Black Interieur.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_Eos_Facelift_1.4_TSI_Deep_Black_Interieur.JPG",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-volkswagen-eos"
+  ]
+}

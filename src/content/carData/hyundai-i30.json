@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-hyundai-i30"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-i30/hero.webp",
+    "alt": "White five-door hatchback with a roof box and dark wheels, seen from the front left in a car park beside a white van.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2018 Hyundai i30 N with a roof box.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2018 Hyundai i30 N 2.0 Turbo",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54399778262",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

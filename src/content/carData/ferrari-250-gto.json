@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ferrari-250-gto"]
+  "references": ["wikipedia-ferrari-250-gto"],
+  "hero": {
+    "src": "/images/cars/ferrari-250-gto/hero.webp",
+    "alt": "Silver coupe with a blue centre stripe and long bonnet, seen from the front right on grass beside a white barrier.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1962 Ferrari 250 GTO on display beside a track.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari 250 GTO (1962)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52340074068",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

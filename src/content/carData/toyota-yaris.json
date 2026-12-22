@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-yaris"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-yaris/hero.webp",
+    "alt": "Dark grey Toyota Yaris five-door hatchback seen from the front left, stopped on a tree-lined street between other cars",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2021 Toyota Yaris Sport.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Toyota Yaris Sport 1.5 S 2021",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/52053617545",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

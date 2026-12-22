@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-audi-a4"]
+  "references": ["wikipedia-audi-a4"],
+  "hero": {
+    "src": "/images/cars/audi-a4/hero.webp",
+    "alt": "Red Audi A4 saloon with its boot open, seen from the front right on grass at an outdoor car gathering.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 1997 Audi A4 1.9 TDI saloon.",
+    "credit": {
+      "author": "kieranwhite599",
+      "title": "1997 Audi A4 1.9 TDi Auto",
+      "sourceUrl": "https://www.flickr.com/photos/117096107@N03/51546208435",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-corolla"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-corolla/hero.webp",
+    "alt": "Red Toyota Corolla saloon seen from the front right, parked on a residential street in front of brick houses",
+    "width": 1024,
+    "height": 670,
+    "caption": "A 1997 Toyota Corolla 1.3 GXi saloon.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1997 Toyota Corolla sedan 1.3 GXi",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51376064586",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

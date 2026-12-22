@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-208"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-208/hero.webp",
+    "alt": "Black Peugeot 208 hatchback seen from the front, parked in a car park among other cars.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2021 second-generation Peugeot 208.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Peugeot 208 II 1.2 PureTech 100 (2021)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52013673671",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-nissan-micra"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-micra/hero.webp",
+    "alt": "Silver three-door Nissan Micra with rounded headlights seen from the front left, parked on a driveway near brick houses.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Nissan Micra 1.2 S.",
+    "credit": {
+      "author": "eric.rayner@btinternet.com",
+      "title": "Nissan Micra 1.2 S",
+      "sourceUrl": "https://www.flickr.com/photos/26850250@N06/15959483737",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

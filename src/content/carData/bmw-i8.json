@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-i8"]
+  "references": ["wikipedia-bmw-i8"],
+  "hero": {
+    "src": "/images/cars/bmw-i8/overview.webp",
+    "alt": "Blue low two-door sports car with a black bonnet panel, seen from the front right on grass before white tents.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2015 BMW i8 at an outdoor event.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "BMW i8 (I12, 2015)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52223026203",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

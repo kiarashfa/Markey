@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-gallardo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-gallardo/overview.webp",
+    "alt": "Orange Lamborghini Gallardo coupe seen from the front right, parked among other cars at an autumn car show.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 2004 Lamborghini Gallardo.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Lamborghini Gallardo (2004)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52455936814",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

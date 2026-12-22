@@ -1,0 +1,282 @@
+{
+  "id": "ford-c-max-second-gen",
+  "name": "Ford C-Max",
+  "fullName": "Ford C-Max (second generation), 2010–2019",
+  "kind": "generation",
+  "parent": "ford-c-max",
+  "brandRef": "ford",
+  "generationCode": "C344",
+  "predecessor": "ford-c-max-first-gen",
+  "productionYears": {
+    "start": 2010,
+    "end": 2019
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "hybrid"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Valencia, Spain (Ford Valencia Plant)",
+    "Saarlouis, Germany (Saarlouis Body & Assembly)",
+    "Wayne, Michigan, USA (hybrid)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4380,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the five-seat C-Max. The Grand C-Max, a separate longer version, is not covered by this entry."
+    },
+    "width": {
+      "value": 1828,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1626,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the five-seat C-Max. The Grand C-Max is 1,684 mm and is not covered by this entry."
+    },
+    "wheelbase": {
+      "value": 2648,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-ford-c-max",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+      "sourceNote": "Infobox figure for the five-seat C-Max. The Grand C-Max is 2,788 mm and is not covered by this entry."
+    },
+    "kerbWeight": {
+      "value": 1374,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1374–1550 kg for the five-seat C-Max and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "ecoboost-1-0-125ps",
+      "name": "1.0 EcoBoost 125 PS",
+      "productionYears": {
+        "start": 2012,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "inline-3",
+        "cylinders": 3,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 999,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 999 cc."
+        }
+      },
+      "power": {
+        "value": 91.93734375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The engine table gives 125 PS at 6,000 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 170,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 170 N-m between 1,500 and 4,500 rpm. The table shares this torque figure across its 100 PS and 125 PS rows, so it is the same for both outputs."
+      },
+      "dragCoefficient": {
+        "value": 0.3,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The article gives 0.30 for the five-seat C-Max, not per engine; it cites the figure to a Ford fan site. The Grand C-Max is 0.32."
+      },
+      "seats": 5
+    },
+    {
+      "id": "tdci-1-5-120ps",
+      "name": "1.5 TDCi 120 PS",
+      "productionYears": {
+        "start": 2015,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1499,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 1,499 cc."
+        }
+      },
+      "power": {
+        "value": 88.25985,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The engine table gives 120 PS at 3,600 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 270,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 270 N-m between 1,750 and 2,500 rpm. The same row gives 300 N-m with the PowerShift double-clutch transmission. The lower figure is stored."
+      },
+      "dragCoefficient": {
+        "value": 0.3,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The article gives 0.30 for the five-seat C-Max, not per engine; it cites the figure to a Ford fan site. The Grand C-Max is 0.32."
+      },
+      "seats": 5
+    },
+    {
+      "id": "tdci-2-0-150ps",
+      "name": "2.0 TDCi 150 PS",
+      "productionYears": {
+        "start": 2015,
+        "end": 2019
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1997,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-ford-c-max",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+          "sourceNote": "Engine table, which gives the capacity as 1,997 cc."
+        }
+      },
+      "power": {
+        "value": 110.3248125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The engine table gives 150 PS at 3,500 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 370,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "Engine table, 370 N-m at 2,000 rpm."
+      },
+      "dragCoefficient": {
+        "value": 0.3,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The article gives 0.30 for the five-seat C-Max, not per engine; it cites the figure to a Ford fan site. The Grand C-Max is 0.32."
+      },
+      "seats": 5
+    },
+    {
+      "id": "c-max-hybrid",
+      "name": "C-Max Hybrid",
+      "productionYears": {
+        "start": 2012,
+        "end": 2018
+      },
+      "drivetrain": "fwd",
+      "powertrain": "hybrid",
+      "engine": {
+        "configuration": "inline-4, Atkinson cycle",
+        "cylinders": 4
+      },
+      "power": {
+        "value": 140.1915759,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives a total system output of 188 hp without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 138.27 kW, about 1.4% lower. The article's figure is for the whole hybrid system, not the petrol engine alone."
+      },
+      "dragCoefficient": {
+        "value": 0.3,
+        "unit": "",
+        "status": "verified",
+        "source": "wikipedia-ford-c-max",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ford_C-Max",
+        "sourceNote": "The article gives 0.30 for the five-seat C-Max, not per engine; it cites the figure to a Ford fan site. The Grand C-Max is 0.32. The hybrid is a five-seat car."
+      },
+      "seats": 5
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/ford-c-max-second-gen/hero.webp",
+    "alt": "Silver second-generation Ford C-Max photographed from the front three-quarter angle on a street, with the dark mesh grille and the Ford oval",
+    "width": 1600,
+    "height": 918,
+    "caption": "The 2010 car, before the 2015 facelift.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2010 Ford C-Max Zetec TD 115 1.8 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Ford_C-Max_Zetec_TD_115_1.8_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/ford-c-max-second-gen/gallery-1.webp",
+      "alt": "White facelifted Ford C-Max in a car park, front three-quarter view, with a dark mesh grille and a sticker in the side window",
+      "width": 1200,
+      "height": 710,
+      "caption": "The car after the 2015 facelift, when the 1.6 EcoBoost gave way to a three-cylinder 1.0 EcoBoost.",
+      "credit": {
+        "author": "Vauxford",
+        "title": "File:2018 Ford C-Max facelift Front.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_C-Max_facelift_Front.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-c-max"
+  ]
+}

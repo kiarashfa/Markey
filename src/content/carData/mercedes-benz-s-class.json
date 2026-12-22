@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mercedes-benz-s-class"]
+  "references": ["wikipedia-mercedes-benz-s-class"],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-s-class/hero.webp",
+    "alt": "Dark blue Mercedes-Benz saloon seen from the front left on a road, with onlookers behind it.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Mercedes-Benz S-Class on the road.",
+    "credit": {
+      "author": "DuckieWackie",
+      "title": "Mercedes-Benz S-Class",
+      "sourceUrl": "https://www.flickr.com/photos/195030826@N02/53063139966",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

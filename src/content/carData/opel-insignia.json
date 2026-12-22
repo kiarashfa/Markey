@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-insignia"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-insignia/hero.webp",
+    "alt": "White Opel Insignia four-door seen from the front left, parked beside a lawn and a metal fence under trees.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2013 Opel Insignia 2.0T Cosmo.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Opel Insignia 2.0T Cosmo 2013",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/51978653514",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

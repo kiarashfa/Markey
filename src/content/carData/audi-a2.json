@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a2"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a2/hero.webp",
+    "alt": "Dark Audi A2 small hatchback, seen from the front right, parked outside a red building with climbing ivy.",
+    "width": 1024,
+    "height": 599,
+    "caption": "An Audi A2 parked outside a building.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Audi A2",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52112245215",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

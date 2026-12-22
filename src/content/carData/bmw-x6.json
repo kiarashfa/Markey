@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-x6"]
+  "references": ["wikipedia-bmw-x6"],
+  "hero": {
+    "src": "/images/cars/bmw-x6/hero.webp",
+    "alt": "White BMW X6 SUV with a sloping roofline, seen from the front right, parked at a kerb beside a fence.",
+    "width": 1023,
+    "height": 576,
+    "caption": "A 2024 BMW X6 M Sport.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "BMW X6 M Sport 2024",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/54570561339",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

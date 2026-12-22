@@ -1,0 +1,260 @@
+{
+  "id": "kia-carnival-ka4",
+  "name": "Kia Carnival",
+  "fullName": "Kia Carnival (KA4), 2020–present",
+  "kind": "generation",
+  "parent": "kia-carnival",
+  "brandRef": "kia",
+  "generationCode": "KA4",
+  "productionYears": {
+    "start": 2020,
+    "end": null
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "mpv",
+  "positioning": "mainstream",
+  "designer": "Kenneth Chang",
+  "assembly": [
+    "Gwangmyeong, South Korea (Sohari Plant)",
+    "Yancheng, China (Yueda Kia)",
+    "Kaliningrad, Russia (Avtotor, 2021 to 2022)",
+    "Chu Lai, Vietnam (THACO Kia)",
+    "Kulim, Malaysia (Inokom)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 5155,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "width": {
+      "value": 1995,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1740,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "The infobox gives a range of 1,740–1,775 mm for the generation, and the lower figure is stored."
+    },
+    "wheelbase": {
+      "value": 3090,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "kerbWeight": {
+      "value": 1985,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives 1,985–2,144 kg for the pre-facelift car and 2,080–2,165 kg for the South Korean facelift with the standard roof, without saying whether either is kerb or dry weight. The lower pre-facelift bound is stored, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "mpi-3-5-v6",
+      "name": "3.5 V6 MPi",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "8-speed automatic",
+      "gears": 8,
+      "engine": {
+        "code": "G6DU",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 3.5 L, a rounded litre figure. 3,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 200.05566,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table gives 272 PS at 6,400 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 331,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table gives 33.8 kgf·m at 5,000 rpm. Converted at 1 kgf·m = 9.80665 N·m, which gives 331.46 N·m, rounded to 331 N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 8.5,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table, official 0–100 km/h figure."
+      },
+      "topSpeed": {
+        "value": 190,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table, 190 km/h."
+      }
+    },
+    {
+      "id": "crdi-2-2",
+      "name": "2.2 CRDi",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "8-speed automatic",
+      "gears": 8,
+      "engine": {
+        "code": "D4HE",
+        "configuration": "inline-4, variable-geometry turbocharger",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2200,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.2 L, a rounded litre figure. 2,200 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 148.5707475,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table gives 202 PS at 3,800 rpm. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 441,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table gives 45.0 kgf·m between 1,750 and 2,750 rpm. Converted at 1 kgf·m = 9.80665 N·m, which gives 441.30 N·m, rounded to 441 N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 10.7,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table, official 0–100 km/h figure."
+      },
+      "topSpeed": {
+        "value": 190,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "Specification table, 190 km/h."
+      }
+    },
+    {
+      "id": "t-gdi-hybrid-1-6",
+      "name": "1.6 T-GDi Hybrid",
+      "productionYears": {
+        "start": 2023,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "hybrid",
+      "transmission": "6-speed automatic",
+      "gears": 6,
+      "engine": {
+        "code": "G4FT",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1600,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 1.6 L, a rounded litre figure. 1,600 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 180.19719375,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The specification table gives 245 PS for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 PS = 0.73549875 kW. The basis is unstated, so the figure is marked estimated."
+      },
+      "torque": {
+        "value": 367,
+        "unit": "Nm",
+        "status": "estimated",
+        "sourceNote": "The specification table gives 37.4 kgf·m for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 kgf·m = 9.80665 N·m, which gives 366.77 N·m, rounded to 367 N·m. The basis is unstated, so the figure is marked estimated."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/kia-carnival-ka4/hero.webp",
+    "alt": "Silver fourth-generation Kia Carnival minivan photographed from the front three-quarter angle beside a brick house, with the tall black grille",
+    "width": 1600,
+    "height": 975,
+    "caption": "The fourth-generation Carnival in LX trim, before the 2023 facelift.",
+    "credit": {
+      "author": "Mr.choppers",
+      "title": "File:2022 Kia Carnival LX in Silky Silver, front left.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX_in_Silky_Silver,_front_left.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/kia-carnival-ka4/gallery-1.webp",
+      "alt": "Silver fourth-generation Kia Carnival seen from the rear three-quarter angle, showing the full-width rear light bar and the long side glass",
+      "width": 1200,
+      "height": 739,
+      "caption": "The long side glass and tall roof of the minivan body, seen from the rear.",
+      "credit": {
+        "author": "Mr.choppers",
+        "title": "File:2022 Kia Carnival LX in Silky Silver, rear left.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX_in_Silky_Silver,_rear_left.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-carnival"
+  ]
+}

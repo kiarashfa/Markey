@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-touareg"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-touareg/hero.webp",
+    "alt": "Blue Volkswagen Touareg seen from the front right, parked at a kerb beside a pale corrugated fence",
+    "width": 1024,
+    "height": 623,
+    "caption": "A 2007 Volkswagen Touareg R50.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2007 Volkswagen Touareg R50",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55642180744",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

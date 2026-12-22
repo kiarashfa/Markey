@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-laferrari"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/laferrari/overview.webp",
+    "alt": "Red LaFerrari seen from the front right on a low display platform in a dark exhibition hall, with visitors behind it.",
+    "width": 1023,
+    "height": 613,
+    "caption": "A LaFerrari on show at the Ferrari museum in Maranello.",
+    "credit": {
+      "author": "guyoniii",
+      "title": "Ferrari LaFerrari at Museum Ferrari Maranello",
+      "sourceUrl": "https://www.flickr.com/photos/67113920@N06/54333804762",
+      "licenseType": "cc-by",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
 }

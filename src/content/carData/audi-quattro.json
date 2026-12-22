@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-quattro"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-quattro/hero.webp",
+    "alt": "White Audi Quattro two door coupe, seen from the front left, parked on wet tarmac beside a race circuit.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 1984 Audi Quattro coupe.",
+    "credit": {
+      "author": "Andrew Bone (Weymouth)",
+      "title": "Audi Quattro (1984)",
+      "sourceUrl": "https://www.flickr.com/photos/65344061@N06/51814910214",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

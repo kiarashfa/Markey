@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-subaru-impreza"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/subaru-impreza/hero.webp",
+    "alt": "Dark blue Subaru Impreza five-door hatchback seen from the front left, parked beside a white panelled wall",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1999 Subaru Impreza 1.6 GL with all-wheel drive.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1999 Subaru Impreza Plus 1.6 GL AWD",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51896826112",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

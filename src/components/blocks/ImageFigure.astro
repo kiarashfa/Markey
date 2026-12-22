@@ -22,7 +22,8 @@
  */
 import { imageSrc } from '../../lib/content/href.ts';
 import { srcsetFor } from '../../lib/content/srcset.ts';
-import { ATTRIBUTION_REQUIRED, type ImageRef } from '../../schemas/primitives.ts';
+import type { ImageRef } from '../../schemas/primitives.ts';
+import CreditPopover from './CreditPopover.astro';
 
 interface Props {
   image: ImageRef;
@@ -45,25 +46,7 @@ const {
   sizes = '(min-width: 64rem) 36rem, 100vw',
 } = Astro.props;
 
-const LICENSE_LABELS: Record<string, string> = {
-  cc0: 'CC0 1.0, public domain dedication',
-  'public-domain': 'Public domain',
-  'cc-by': 'CC BY',
-  'cc-by-sa': 'CC BY-SA',
-  'cc-by-nc': 'CC BY-NC',
-  'cc-by-nd': 'CC BY-ND',
-  gfdl: 'GFDL',
-  'manufacturer-press-grant': 'Manufacturer press grant',
-  'fair-use-editorial': 'Editorial fair use',
-  'trademark-nominative-use': 'Trademark, nominative use',
-};
-
 const { credit } = image;
-const licenseLabel = credit.licenseVersion
-  ? `${LICENSE_LABELS[credit.licenseType] ?? credit.licenseType} ${credit.licenseVersion}`
-  : (LICENSE_LABELS[credit.licenseType] ?? credit.licenseType);
-
-const needsAuthor = ATTRIBUTION_REQUIRED.has(credit.licenseType);
 
 /** Stable per-image id — the popover needs one and the src is already unique. */
 const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '')}`;
@@ -92,71 +75,7 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
     <span aria-hidden="true">i</span>
   </button>
 
-  <div id={popoverId} popover class="credit-popover">
-    <p class="type-heading text-sm">Image credit</p>
-
-    <dl class="mt-3 flex flex-col gap-2 text-sm">
-      {credit.title && (
-        <div>
-          <dt class="text-xs text-ink-muted">File</dt>
-          <dd class="break-words">{credit.title}</dd>
-        </div>
-      )}
-      {credit.author && (
-        <div>
-          <dt class="text-xs text-ink-muted">
-            {needsAuthor ? 'Author (attribution required)' : 'Author'}
-          </dt>
-          <dd class="break-words">{credit.author}</dd>
-        </div>
-      )}
-      <div>
-        <dt class="text-xs text-ink-muted">Licence</dt>
-        <dd class="break-words">
-          {credit.licenseUrl ? (
-            <a
-              class="underline decoration-line underline-offset-2"
-              href={credit.licenseUrl}
-              rel="nofollow noopener"
-              target="_blank"
-            >
-              {licenseLabel}
-            </a>
-          ) : (
-            licenseLabel
-          )}
-        </dd>
-      </div>
-      <div>
-        <dt class="text-xs text-ink-muted">Source</dt>
-        <dd class="break-words">
-          <a
-            class="underline decoration-line underline-offset-2"
-            href={credit.sourceUrl}
-            rel="nofollow noopener"
-            target="_blank"
-          >
-            {credit.sourceUrl.replace(/^https?:\/\//, '')}
-          </a>
-        </dd>
-      </div>
-    </dl>
-
-    {credit.licenseNote && (
-      <p class="mt-3 border-t border-line pt-3 text-xs leading-relaxed text-ink-secondary">
-        {credit.licenseNote}
-      </p>
-    )}
-
-    <button
-      type="button"
-      popovertarget={popoverId}
-      popovertargetaction="hide"
-      class="pressable mt-4 w-full rounded-md border border-line bg-surface-2 px-3 py-2 text-sm font-medium"
-    >
-      Close
-    </button>
-  </div>
+  <CreditPopover image={image} id={popoverId} />
 
   {showCaption && image.caption && (
     <figcaption class="mt-1.5 text-xs leading-relaxed text-ink-muted">{image.caption}</figcaption>
@@ -164,73 +83,6 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
 </figure>
 
 <style>
-  /*
-   * A native popover lands in the top layer, so it is centred by the UA rather
-   * than positioned against the trigger. That is the right call here: CSS
-   * anchor positioning is still uneven across browsers, and a small centred
-   * card is a pattern the design guidance explicitly exempts from origin-anchoring
-   * ("modals appear centred in the viewport"). It also behaves better on a
-   * phone than a tooltip pinned to the corner of a photograph.
-   */
-  .credit-popover {
-    /*
-     * `margin: auto` is what centres a popover in the top layer, and it comes
-     * from the UA stylesheet — which Tailwind's preflight then resets to 0,
-     * dropping the card into the top-left corner. Restating it here is the fix.
-     */
-    inset: 0;
-    margin: auto;
-    width: min(24rem, calc(100vw - 2rem));
-    height: fit-content;
-    padding: 1rem;
-    border: 1px solid var(--color-line);
-    border-radius: 0.75rem;
-    background-color: var(--color-surface-1);
-    color: var(--color-ink);
-    box-shadow: 0 24px 48px -12px rgb(0 0 0 / 0.45);
-
-    /* Never scale from 0 — nothing in the real world appears from nothing. */
-    opacity: 0;
-    transform: scale(0.96);
-    transition:
-      opacity 160ms var(--ease-out-strong),
-      transform 160ms var(--ease-out-strong),
-      overlay 160ms allow-discrete,
-      display 160ms allow-discrete;
-  }
-
-  .credit-popover:popover-open {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  /* Entry needs a starting style, or the popover jumps straight to its end state. */
-  @starting-style {
-    .credit-popover:popover-open {
-      opacity: 0;
-      transform: scale(0.96);
-    }
-  }
-
-  .credit-popover::backdrop {
-    background-color: rgb(0 0 0 / 0.4);
-    opacity: 0;
-    transition:
-      opacity 160ms var(--ease-out-strong),
-      overlay 160ms allow-discrete,
-      display 160ms allow-discrete;
-  }
-
-  .credit-popover:popover-open::backdrop {
-    opacity: 1;
-  }
-
-  @starting-style {
-    .credit-popover:popover-open::backdrop {
-      opacity: 0;
-    }
-  }
-
   /* Hover motion only where hovering is real — a tap fires a false hover. */
   @media (hover: hover) and (pointer: fine) {
     .credit-trigger:hover {
@@ -242,12 +94,8 @@ const popoverId = `credit-${image.src.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|
     transform: scale(0.94);
   }
 
-  /* Reduced motion keeps the fade, drops the scale. */
+  /* Reduced motion drops the scale. */
   @media (prefers-reduced-motion: reduce) {
-    .credit-popover,
-    .credit-popover:popover-open {
-      transform: none;
-    }
     .credit-trigger:hover,
     .credit-trigger:active {
       transform: none;

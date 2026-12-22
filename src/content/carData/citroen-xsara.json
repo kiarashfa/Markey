@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-xsara"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-xsara/overview.webp",
+    "alt": "Silver estate car seen from the front left, parked on a wet street beside a hedge and brick houses.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2004 Citroën Xsara estate.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2004 Citroën Xsara Break 1.6i 16V Différence",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54295960015",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
     "wikipedia-opel-kadett",
     "wikipedia-opel-kadett-c",
     "wikipedia-opel-kadett-e"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-kadett/hero.webp",
+    "alt": "Weathered orange two-door Opel Kadett saloon seen from the front left, parked on a street before brick apartment buildings.",
+    "width": 1024,
+    "height": 712,
+    "caption": "A two-door Opel Kadett saloon.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Opel Kadett",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/51391249880",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

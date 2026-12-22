@@ -16,5 +16,20 @@
   "reviewStatus": "spot-checked",
   "references": [
     "wikipedia-tesla-model-3"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/tesla-model-3/hero.webp",
+    "alt": "White Tesla Model 3 saloon seen from the right side, stopped at the edge of a country road beside dense trees",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Tesla Model 3.",
+    "credit": {
+      "author": "Jules & Jenny",
+      "title": "Tesla Model 3",
+      "sourceUrl": "https://www.flickr.com/photos/78914786@N06/52392923853",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

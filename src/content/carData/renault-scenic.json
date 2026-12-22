@@ -15,5 +15,20 @@
   "references": [
     "wikipedia-renault-scenic",
     "wikipedia-renault-scenic-e-tech"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-scenic/hero.webp",
+    "alt": "Orange-red Renault Scénic with roof bars seen from the front right, parked on a street outside brick buildings.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 1998 Renault Megane Scenic.",
+    "credit": {
+      "author": "kieranwhite599",
+      "title": "1998 Renault Megane RT 1.6E Scenic",
+      "sourceUrl": "https://www.flickr.com/photos/117096107@N03/42636287211",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

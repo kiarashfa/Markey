@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a3"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a3/hero.webp",
+    "alt": "Red Audi A3 five door hatchback, seen from the front left, parked on a street with yellow bay lines.",
+    "width": 1024,
+    "height": 576,
+    "caption": "An Audi A3 2.0 TDI five door hatchback.",
+    "credit": {
+      "author": "Michel Curi",
+      "title": "Audi A3 2.0 TDI",
+      "sourceUrl": "https://www.flickr.com/photos/119886413@N05/19053943909",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

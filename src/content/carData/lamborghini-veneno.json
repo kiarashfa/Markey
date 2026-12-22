@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-veneno"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-veneno/hero.webp",
+    "alt": "Silver-grey Lamborghini Veneno with red edging and a large rear wing seen from the front left in a white museum room.",
+    "width": 1024,
+    "height": 640,
+    "caption": "A Lamborghini Veneno on display in a museum.",
+    "credit": {
+      "author": "guyoniii",
+      "title": "Lamborghini Veneno",
+      "sourceUrl": "https://www.flickr.com/photos/67113920@N06/54259499222",
+      "licenseType": "cc-by",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
 }

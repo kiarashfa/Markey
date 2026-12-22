@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-dacia-logan"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/dacia-logan/hero.webp",
+    "alt": "Blue Dacia Logan four door saloon, seen from the front left, parked beside a pink wall with graffiti.",
+    "width": 1023,
+    "height": 614,
+    "caption": "A 2007 Dacia Logan 1.6 saloon.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Dacia Logan 1.6 2007",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/52776442473",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

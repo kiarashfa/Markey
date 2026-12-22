@@ -1,0 +1,300 @@
+{
+  "id": "opel-ascona-c-1981",
+  "name": "Opel Ascona",
+  "fullName": "Opel Ascona C, 1981–1988",
+  "kind": "generation",
+  "parent": "opel-ascona",
+  "brandRef": "opel",
+  "generationCode": "C",
+  "predecessor": "opel-ascona-a-1970",
+  "productionYears": {
+    "start": 1981,
+    "end": 1988
+  },
+  "bodyStyles": [
+    "saloon",
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Antwerp, Belgium",
+    "Rüsselsheim, Germany",
+    "Kikinda, Yugoslavia (IDA-Opel)",
+    "Luton, United Kingdom",
+    "São Caetano do Sul, Brazil",
+    "Valencia, Venezuela",
+    "Bogotá, Colombia",
+    "Port Elizabeth, South Africa (General Motors South Africa)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4366,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "Saloon figure from the infobox. The five-door hatchback is 4,264 mm long."
+    },
+    "width": {
+      "value": 1668,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1395,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "Saloon figure from the infobox. The five-door hatchback is 1,385 mm high."
+    },
+    "wheelbase": {
+      "value": 2574,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-opel-ascona",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "kerbWeight": {
+      "value": 920,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 920–1,090 kg and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "1-3-n",
+      "name": "1.3 N",
+      "productionYears": {
+        "start": 1981,
+        "end": 1986
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed manual",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1297,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Model table, 1,297 cc. The article says its model table is for the German market."
+        }
+      },
+      "power": {
+        "value": 44.129925,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table gives 60 PS at 5,800 rpm, German market. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 94,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 94 N-m at 3,400–3,800 rpm, German market."
+      },
+      "topSpeed": {
+        "value": 150,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 150 km/h, German market."
+      }
+    },
+    {
+      "id": "1-6-s",
+      "name": "1.6 S",
+      "productionYears": {
+        "start": 1981,
+        "end": 1986
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "4- or 5-speed manual, or 3-speed automatic",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Model table, 1,598 cc. The article says its model table is for the German market."
+        }
+      },
+      "power": {
+        "value": 66.1948875,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table gives 90 PS at 5,800 rpm, German market. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 126,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 126 N-m at 3,800–4,200 rpm, German market."
+      },
+      "topSpeed": {
+        "value": 170,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 170 km/h, German market."
+      }
+    },
+    {
+      "id": "1-8-e",
+      "name": "1.8 E",
+      "productionYears": {
+        "start": 1982,
+        "end": 1986
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual or 3-speed automatic",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1796,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Model table, 1,796 cc. The article says its model table is for the German market."
+        }
+      },
+      "power": {
+        "value": 84.58235625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table gives 115 PS at 5,800 rpm, German market. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 151,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 151 N-m at 4,800 rpm, German market."
+      },
+      "topSpeed": {
+        "value": 187,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 187 km/h, German market."
+      }
+    },
+    {
+      "id": "1-6-d",
+      "name": "1.6 D",
+      "productionYears": {
+        "start": 1982,
+        "end": 1986
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "4- or 5-speed manual, or 3-speed automatic",
+      "engine": {
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1598,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-opel-ascona",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+          "sourceNote": "Model table, 1,598 cc. The article says its model table is for the German market."
+        }
+      },
+      "power": {
+        "value": 39.7169325,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table gives 54 PS at 4,600 rpm, German market. Converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 96,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 96 N-m at 2,400 rpm, German market."
+      },
+      "topSpeed": {
+        "value": 143,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-opel-ascona",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Opel_Ascona",
+        "sourceNote": "Model table, 143 km/h, German market."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/opel-ascona-c-1981/hero.webp",
+    "alt": "Blue-grey 1981 Opel Ascona C four-door saloon seen from the rear three-quarter angle, with ASCONA lettering on the boot lid and a Dutch registration plate",
+    "width": 1600,
+    "height": 1100,
+    "caption": "A 1981 car in the first Ascona C form, before the 1984 facelift.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "File:1981 Opel Ascona 1.6S.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1981_Opel_Ascona_1.6S.jpg",
+      "licenseType": "cc-by"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/opel-ascona-c-1981/gallery-1.webp",
+      "alt": "White Opel Ascona C four-door saloon seen from the side, parked beside a hedge of pink-flowered shrubs",
+      "width": 1200,
+      "height": 750,
+      "caption": "A 1985 car in 1.3 S trim, the 75 PS engine in the article's table.",
+      "credit": {
+        "author": "Rutger van der Maar",
+        "title": "File:1985 Opel Ascona 1.3 S front.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Opel_Ascona_1.3_S_front.jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-ascona"
+  ]
+}

@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mazda-rx-7"]
+  "references": ["wikipedia-mazda-rx-7"],
+  "hero": {
+    "src": "/images/cars/mazda-rx-7/hero.webp",
+    "alt": "Red first-generation Mazda RX-7 coupe seen from the front left, parked on grass among classic cars.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A first-generation Mazda RX-7 at a classic car gathering.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "Mazda RX-7",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52327887105",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

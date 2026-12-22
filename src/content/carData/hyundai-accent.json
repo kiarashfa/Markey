@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-hyundai-accent"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-accent/hero.webp",
+    "alt": "Beige five-door hatchback seen from the front right, parked on a brick street in front of old houses.",
+    "width": 1024,
+    "height": 694,
+    "caption": "A 2012 Hyundai Accent hatchback.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2012 Hyundai Accent hatchback 1.4 from Ukraine",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51975747908",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

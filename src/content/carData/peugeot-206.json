@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-peugeot-206"]
+  "references": ["wikipedia-peugeot-206"],
+  "hero": {
+    "src": "/images/cars/peugeot-206/hero.webp",
+    "alt": "Silver five-door Peugeot 206 hatchback seen from the front right, parked in dappled light before houses and palm plants.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2008 Peugeot 206 1.4 HDi X-Line.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Peugeot 206 1.4 HDi X-Line 2008",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/12844279945",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

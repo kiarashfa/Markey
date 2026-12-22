@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-hilux"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-hilux/hero.webp",
+    "alt": "Pale yellow-green single cab Toyota Hilux pickup seen from the front left, parked on a paved drive outside a brick house",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1977 Toyota Hilux 2200.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1977 Toyota Hilux 2200",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51948381817",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

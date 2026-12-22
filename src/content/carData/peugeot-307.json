@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-307"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-307/overview.webp",
+    "alt": "Grey-blue five-door Peugeot 307 hatchback seen from the front right, parked between two cars below a stone wall.",
+    "width": 1024,
+    "height": 655,
+    "caption": "A five-door Peugeot 307 hatchback.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Peugeot 307 ZA 71",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51854270901",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

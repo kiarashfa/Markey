@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-mercedes-benz-sls-amg"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-sls-amg/hero.webp",
+    "alt": "Grey Mercedes-Benz SLS AMG with a red soft top seen from the front left in a car park.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2011 Mercedes-Benz SLS AMG Roadster.",
+    "credit": {
+      "author": "Andrew Bone (Weymouth)",
+      "title": "Mercedes-Benz SLS AMG Roadster (2011)",
+      "sourceUrl": "https://www.flickr.com/photos/65344061@N06/51429403276",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

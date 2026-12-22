@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-tiguan"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-tiguan/hero.webp",
+    "alt": "Red Volkswagen Tiguan seen from the left side, parked beside bare trees and an apartment block",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Volkswagen Tiguan 2.0 TSI 4Motion.",
+    "credit": {
+      "author": "Petr Magera",
+      "title": "Volkswagen Tiguan 2.0 TSI 4Motion AT",
+      "sourceUrl": "https://www.flickr.com/photos/74862889@N06/8665921682",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -13,5 +13,20 @@
   "references": [
     "wikipedia-fiat-500",
     "wikipedia-fiat-500-2007"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-500/hero.webp",
+    "alt": "Small rounded teal car with a black fabric roof, seen from the front right beside a sign at an outdoor event.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1969 Fiat 500F.",
+    "credit": {
+      "author": "grobertson4",
+      "title": "1969 Fiat 500F",
+      "sourceUrl": "https://www.flickr.com/photos/8782469@N05/21196245035",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

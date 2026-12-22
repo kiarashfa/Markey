@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-fiat-126"]
+  "references": ["wikipedia-fiat-126"],
+  "hero": {
+    "src": "/images/cars/fiat-126/overview.webp",
+    "alt": "Small red two-door car with a square body, seen from the front right on a cobbled square.",
+    "width": 1023,
+    "height": 681,
+    "caption": "A Fiat 126 parked on cobblestones.",
+    "credit": {
+      "author": "xiao109",
+      "title": "Fiat 126",
+      "sourceUrl": "https://www.flickr.com/photos/194188884@N06/51643115815",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

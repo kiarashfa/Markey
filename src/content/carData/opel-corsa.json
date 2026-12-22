@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-corsa"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-corsa/hero.webp",
+    "alt": "Grey three-door Opel Corsa hatchback seen from the front right, parked on a wet street in front of brick houses.",
+    "width": 1024,
+    "height": 762,
+    "caption": "An Opel Corsa 1.4i Swing three-door hatchback.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Opel Corsa 1.4i Swing",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/51410139541",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

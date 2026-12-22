@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-cayenne"]
+  "references": ["wikipedia-porsche-cayenne"],
+  "hero": {
+    "src": "/images/cars/porsche-cayenne/hero.webp",
+    "alt": "Dark grey Porsche Cayenne SUV seen from the front right in a shop car park between a silver sports car and a green hatchback.",
+    "width": 1024,
+    "height": 616,
+    "caption": "A first-generation Porsche Cayenne.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Porsche Cayenne US-Spec",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51935201046",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

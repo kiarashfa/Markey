@@ -1,0 +1,198 @@
+{
+  "id": "hyundai-santa-fe-sm",
+  "name": "Hyundai Santa Fe",
+  "fullName": "Hyundai Santa Fe (SM), 2000–2006",
+  "kind": "generation",
+  "parent": "hyundai-santa-fe",
+  "brandRef": "hyundai",
+  "generationCode": "SM",
+  "productionYears": {
+    "start": 2000,
+    "end": 2006
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel",
+    "lpg"
+  ],
+  "drivetrains": [
+    "fwd",
+    "4wd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "designer": "K.S. Kim",
+  "assembly": [
+    "Ulsan, South Korea",
+    "Rongcheng, Shandong, China (Hawtai)",
+    "Taganrog, Russia (TagAZ)",
+    "Cairo, Egypt (Ghabbour Group)"
+  ],
+  "dimensions": {
+    "wheelbase": {
+      "value": 2620,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "length": {
+      "value": 4500,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the first generation."
+    },
+    "width": {
+      "value": 1820,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "The infobox gives a range of 1820–1845 mm across the generation. The lower figure is stored, as the source states it."
+    },
+    "height": {
+      "value": 1675,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the non-Chinese car. The Chinese-built Hawtai version is given as 1,730 mm."
+    },
+    "kerbWeight": {
+      "value": 1585,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1585–1820 kg for the generation and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "sirius-2-4",
+      "name": "2.4 Sirius",
+      "productionYears": {
+        "start": 2000,
+        "end": 2006
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual or 4-speed automatic (North America, 2001)",
+      "engine": {
+        "code": "G4JS",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2400,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.4 L, a rounded litre figure. 2,400 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": null,
+        "unit": "kW",
+        "status": "placeholder",
+        "sourceNote": "The article names this engine and its displacement but gives no power output for it."
+      }
+    },
+    {
+      "id": "delta-v6-2-7",
+      "name": "2.7 Delta V6",
+      "productionYears": {
+        "start": 2000,
+        "end": 2006
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed automatic (North America, 2001)",
+      "engine": {
+        "code": "G6BA",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2656,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-hyundai-santa-fe",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+          "sourceNote": "The article gives the Delta V6 as 2656 cc in its 2001 section."
+        }
+      },
+      "power": {
+        "value": null,
+        "unit": "kW",
+        "status": "placeholder",
+        "sourceNote": "The article describes this engine as offering more power than the four-cylinder but gives no output figure."
+      }
+    },
+    {
+      "id": "crdi-2-0",
+      "name": "2.0 CRDi diesel",
+      "productionYears": {
+        "start": 2000,
+        "end": 2006
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "code": "D4EA",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2000,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.0 L, a rounded litre figure. 2,000 cc is that figure in cubic centimetres, not a published exact displacement. The article says this diesel was offered outside the United States."
+        }
+      },
+      "power": {
+        "value": null,
+        "unit": "kW",
+        "status": "placeholder",
+        "sourceNote": "The article names this engine and its displacement but gives no power output for it."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-santa-fe-sm/hero.webp",
+    "alt": "Silver 2001 Hyundai Santa Fe photographed from the front three-quarter angle, with a dark grey lower bumper and the Hyundai badge on the grille",
+    "width": 1600,
+    "height": 848,
+    "caption": "The first Santa Fe, as sold in its opening model year. It was Hyundai's first SUV.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2001 Hyundai Santa Fe TD 2.0 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Hyundai_Santa_Fe_TD_2.0_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/hyundai-santa-fe-sm/gallery-1.webp",
+      "alt": "Silver Hyundai Santa Fe from the final facelift, front three-quarter view with a roof rack and a grey lower bumper, beside a yellow car",
+      "width": 1200,
+      "height": 737,
+      "caption": "The final facelift, for 2005: a new grille, tail lamps and rear bumper.",
+      "credit": {
+        "author": "IFCAR",
+        "title": "File:2005-2006 Hyundai Santa Fe -- 08-16-2010.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005-2006_Hyundai_Santa_Fe_--_08-16-2010.jpg",
+        "licenseType": "public-domain",
+        "licenseNote": "Commons records the file as public domain."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-santa-fe"
+  ]
+}

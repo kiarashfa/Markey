@@ -1,0 +1,35 @@
+{
+  "id": "ford-c-max",
+  "name": "Ford C-Max",
+  "fullName": "Ford C-Max, 2003–2019",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "ford",
+  "productionYears": {
+    "start": 2003,
+    "end": 2019
+  },
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-ford-c-max"
+  ],
+  "hero": {
+    "src": "/images/cars/ford-c-max/hero.webp",
+    "alt": "Light blue compact people carrier seen from the front right, parked on grass among other cars.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2004 Ford Focus C-Max.",
+    "credit": {
+      "author": "kieranwhite599",
+      "title": "2004 Ford Focus C-Max Ultima 2.0 TD Euro 4",
+      "sourceUrl": "https://www.flickr.com/photos/117096107@N03/37659261331",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
+}

@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-chevrolet-impala"]
+  "references": ["wikipedia-chevrolet-impala"],
+  "hero": {
+    "src": "/images/cars/chevrolet-impala/hero.webp",
+    "alt": "Red Chevrolet Impala two door hardtop with chrome trim and whitewall tyres, seen from the front right on grass.",
+    "width": 1024,
+    "height": 681,
+    "caption": "A 1958 Chevrolet Impala.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1958 Chevrolet Impala V8",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52112139366",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

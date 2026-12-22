@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mercedes-benz-e-class", "wikipedia-mercedes-benz-w124"]
+  "references": ["wikipedia-mercedes-benz-e-class", "wikipedia-mercedes-benz-w124"],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-e-class/hero.webp",
+    "alt": "White Mercedes-Benz two-door coupe seen from the front left, parked on wet paving in front of white columns.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Mercedes-Benz E-Class Coupe.",
+    "credit": {
+      "author": "-=.J.W.=-",
+      "title": "Mercedes Benz E-Class Coupe",
+      "sourceUrl": "https://www.flickr.com/photos/69592725@N00/27419108384",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

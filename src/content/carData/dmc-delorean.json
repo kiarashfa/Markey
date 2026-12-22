@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-dmc-delorean"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/dmc-delorean/hero.webp",
+    "alt": "Silver DeLorean DMC-12 low two door sports car with a black side stripe, seen from the front left outside a white porch.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A DeLorean DMC-12 parked outside a building.",
+    "credit": {
+      "author": "zoso8203",
+      "title": "Delorean DMC-12 - Cranbury, NJ",
+      "sourceUrl": "https://www.flickr.com/photos/192355779@N02/51936506598",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

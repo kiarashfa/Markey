@@ -1,0 +1,25 @@
+{
+  "id": "suzuki",
+  "name": "Suzuki",
+  "legalName": "Suzuki Motor Corporation",
+  "countryOfOrigin": "Japan",
+  "founded": 1909,
+  "logo": {
+    "src": "/images/brands/suzuki.svg",
+    "alt": "The Suzuki badge: a red stylised S mark above the blue SUZUKI wordmark in capitals",
+    "caption": "The current Suzuki badge, in its vertical form.",
+    "credit": {
+      "author": "Suzuki Motor Corporation",
+      "title": "File:Suzuki logo 2025 (vertical).svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_logo_2025_(vertical).svg",
+      "licenseType": "trademark-nominative-use",
+      "licenseNote": "Displayed unmodified to identify this manufacturer's own vehicles, editorially and without any suggestion of endorsement or affiliation. Commons records the file as public domain for copyright purposes; the basis for display here is trademark nominative use, not a copyright licence."
+    }
+  },
+  "accentColor": "#de0039",
+  "accentColorDark": "#00368f",
+  "accentColorNote": "Sampled from the badge's own SVG source (Commons file Suzuki logo 2025 (vertical).svg), which has two fills: the red #DE0039 of the S-shaped mark, the principal shape of the badge, and the blue #00368F of the SUZUKI wordmark. The red is the accent and the blue is the darker pairing. No public brand-colour specification was consulted.",
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": ["wikipedia-suzuki"]
+}

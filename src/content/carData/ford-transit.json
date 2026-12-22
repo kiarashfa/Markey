@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ford-transit"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ford-transit/hero.webp",
+    "alt": "Blue panel van seen from the front right, parked between two cars near the sea.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1989 Ford Transit 100 panel van.",
+    "credit": {
+      "author": "charles cars",
+      "title": "1989 Ford Transit 100",
+      "sourceUrl": "https://www.flickr.com/photos/92622665@N08/15191474225",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

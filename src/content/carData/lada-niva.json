@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-lada-niva"]
+  "references": ["wikipedia-lada-niva"],
+  "hero": {
+    "src": "/images/cars/lada-niva/hero.webp",
+    "alt": "Maroon three-door Lada 4x4 seen from the front right, parked beside a pale stone building.",
+    "width": 1024,
+    "height": 623,
+    "caption": "A three-door Lada Niva parked on a village street.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Lada Niva",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51976961294",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

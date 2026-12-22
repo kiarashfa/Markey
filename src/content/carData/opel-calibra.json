@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-calibra"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-calibra/hero.webp",
+    "alt": "Silver Opel Calibra coupe seen from the front left, wet with rain, on a cobbled street beside apartment buildings.",
+    "width": 1024,
+    "height": 768,
+    "caption": "The Opel Calibra coupe.",
+    "credit": {
+      "author": "LineAndSinker06",
+      "title": "Opel Calibra",
+      "sourceUrl": "https://www.flickr.com/photos/202735026@N08/55309093037",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

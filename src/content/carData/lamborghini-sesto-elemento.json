@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-lamborghini-sesto-elemento"]
+  "references": ["wikipedia-lamborghini-sesto-elemento"],
+  "hero": {
+    "src": "/images/cars/lamborghini-sesto-elemento/hero.webp",
+    "alt": "Matte dark grey Lamborghini Sesto Elemento seen from the rear right on a white museum floor with other sports cars around.",
+    "width": 1024,
+    "height": 640,
+    "caption": "A Lamborghini Sesto Elemento on display.",
+    "credit": {
+      "author": "guyoniii",
+      "title": "Lamborghini Sesto Elemento",
+      "sourceUrl": "https://www.flickr.com/photos/67113920@N06/54260391421",
+      "licenseType": "cc-by",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
 }

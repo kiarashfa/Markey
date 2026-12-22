@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-honda-accord"]
+  "references": ["wikipedia-honda-accord"],
+  "hero": {
+    "src": "/images/cars/honda-accord/hero.webp",
+    "alt": "Dark grey four-door saloon seen from the front left, parked by the kerb with trees and hedges behind.",
+    "width": 1024,
+    "height": 690,
+    "caption": "A Honda Accord saloon.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Honda Accord",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/51330682914",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

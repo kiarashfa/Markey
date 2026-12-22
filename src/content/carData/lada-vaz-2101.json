@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-vaz-2101"]
+  "references": ["wikipedia-vaz-2101"],
+  "hero": {
+    "src": "/images/cars/lada-vaz-2101/overview.webp",
+    "alt": "Cream Lada four-door sedan with round headlights seen from the front right, parked beside a brick building.",
+    "width": 1024,
+    "height": 678,
+    "caption": "A Lada 2101 four-door sedan.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Lada 2101",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/52066915974",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

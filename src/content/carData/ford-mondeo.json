@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ford-mondeo-first-generation"]
+  "references": ["wikipedia-ford-mondeo-first-generation"],
+  "hero": {
+    "src": "/images/cars/ford-mondeo/hero.webp",
+    "alt": "Silver family car seen from the front left, parked on a street beside a house and a fence with climbing plants.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 1994 Ford Mondeo parked on a street.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1994 Ford Mondeo 1.8i 16V",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52395906140",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

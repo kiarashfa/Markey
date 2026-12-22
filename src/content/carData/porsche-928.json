@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-928"]
+  "references": ["wikipedia-porsche-928"],
+  "hero": {
+    "src": "/images/cars/porsche-928/hero.webp",
+    "alt": "Black Porsche 928 coupe seen from the front left on grass at an outdoor car gathering.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1989 Porsche 928 S4.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Porsche 928 S4 (1989)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52456981791",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

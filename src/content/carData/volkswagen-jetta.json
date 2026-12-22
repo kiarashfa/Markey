@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-jetta"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-jetta/hero.webp",
+    "alt": "Silver-green older Volkswagen Jetta four-door saloon seen from the front left, parked on a street in front of a wall with graffiti",
+    "width": 1024,
+    "height": 724,
+    "caption": "A Volkswagen Jetta CL.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "Volkswagen Jetta CL",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/53514526463",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

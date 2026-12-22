@@ -15,5 +15,20 @@
   "reviewStatus": "spot-checked",
   "references": [
     "wikipedia-volkswagen-golf"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-golf/hero.webp",
+    "alt": "Dark blue five-door Volkswagen Golf seen from the front right, parked on gravel beside a dark fence and trees",
+    "width": 1024,
+    "height": 768,
+    "caption": "A fourth-generation Volkswagen Golf.",
+    "credit": {
+      "author": "Vasconium",
+      "title": "Volkswagen Golf, Washinomiya, Saitama Prefecture, Japan.",
+      "sourceUrl": "https://www.flickr.com/photos/97147533@N02/28886335718",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

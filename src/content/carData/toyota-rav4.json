@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-toyota-rav4"]
+  "references": ["wikipedia-toyota-rav4"],
+  "hero": {
+    "src": "/images/cars/toyota-rav4/hero.webp",
+    "alt": "Silver five-door Toyota RAV4 seen from the front right, parked on a brick street beside terraced houses",
+    "width": 1024,
+    "height": 681,
+    "caption": "A 2003 Toyota RAV4.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2003 Toyota RAV4 2.4 USDM",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51859674323",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

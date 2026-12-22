@@ -1,0 +1,34 @@
+{
+  "id": "kia-sorento",
+  "name": "Kia Sorento",
+  "fullName": "Kia Sorento, 2002–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "kia",
+  "productionYears": {
+    "start": 2002,
+    "end": null
+  },
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sorento"
+  ],
+  "hero": {
+    "src": "/images/cars/kia-sorento/hero.webp",
+    "alt": "Black Kia SUV seen from the front left, parked in a marked bay on a tree-lined street.",
+    "width": 1023,
+    "height": 632,
+    "caption": "A Kia Sorento parked on the street.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Kia Sorento",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51945348483",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}

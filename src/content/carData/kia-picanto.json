@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-kia-picanto"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/kia-picanto/hero.webp",
+    "alt": "Small white Kia five-door hatchback seen from the front right, parked at a kerb with other cars and a black railing behind.",
+    "width": 1023,
+    "height": 724,
+    "caption": "A 2024 Kia Picanto.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2024 Kia Picanto 1.0",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/53938577915",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

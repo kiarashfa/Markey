@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-porsche-918-spyder"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/porsche-918-spyder/hero.webp",
+    "alt": "Grey Porsche 918 Spyder seen from the front right in a paddock car park, with a fence and a truck behind.",
+    "width": 1023,
+    "height": 584,
+    "caption": "The Porsche 918 Spyder.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Porsche 918 Spyder",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51889371743",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

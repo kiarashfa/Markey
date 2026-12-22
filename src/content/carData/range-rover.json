@@ -15,5 +15,20 @@
   "reviewStatus": "spot-checked",
   "references": [
     "wikipedia-range-rover"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/range-rover/hero.webp",
+    "alt": "Blue two-door Range Rover seen from the front right, displayed on a paved square beside a vintage open car.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A classic two-door Range Rover.",
+    "credit": {
+      "author": "Phil_Parker",
+      "title": "Range Rover",
+      "sourceUrl": "https://www.flickr.com/photos/45131642@N00/51381078610",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

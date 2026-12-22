@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-tata-nano"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/tata-nano/overview.webp",
+    "alt": "Yellow Tata Nano five-door hatchback seen from the right side and rear, parked on a street in front of a pink building",
+    "width": 1023,
+    "height": 567,
+    "caption": "A Tata Nano.",
+    "credit": {
+      "author": "Debarshi Ray",
+      "title": "Tata Nano",
+      "sourceUrl": "https://www.flickr.com/photos/39423133@N04/6471842381",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

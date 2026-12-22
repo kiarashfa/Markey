@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-bugatti-chiron"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/bugatti-chiron/hero.webp",
+    "alt": "Orange and black Bugatti Chiron sports car with the number 16 on its grille, seen from the front left on a street with palms.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Bugatti Chiron parked at the roadside.",
+    "credit": {
+      "author": "JLaw45",
+      "title": "Bugatti Chiron",
+      "sourceUrl": "https://www.flickr.com/photos/27665395@N05/54351173874",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

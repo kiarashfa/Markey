@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-audi-a6"]
+  "references": ["wikipedia-audi-a6"],
+  "hero": {
+    "src": "/images/cars/audi-a6/hero.webp",
+    "alt": "Grey Audi A6 saloon, seen from the front left, parked on a narrow street beside a weathered pale wall.",
+    "width": 1023,
+    "height": 608,
+    "caption": "An Audi A6 saloon parked on a street.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Audi A6",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51687884886",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

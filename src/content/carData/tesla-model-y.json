@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-tesla-model-y"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/tesla-model-y/hero.webp",
+    "alt": "Grey Tesla Model Y seen from the front right, parked outside a row of shops under a blue sky",
+    "width": 1024,
+    "height": 643,
+    "caption": "A 2025 Tesla Model Y.",
+    "credit": {
+      "author": "Peugeot206fanboy",
+      "title": "2025 Tesla Model Y",
+      "sourceUrl": "https://www.flickr.com/photos/204745411@N06/55523386623",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

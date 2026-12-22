@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-08-19",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ford-model-t"]
+  "references": ["wikipedia-ford-model-t"],
+  "hero": {
+    "src": "/images/cars/ford-model-t/hero.webp",
+    "alt": "Black vintage enclosed coupe with thin spoked wheels, seen from the front right on gravel before a blue and white building.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 1923 Ford Model T.",
+    "credit": {
+      "author": "dave_7",
+      "title": "1923 Ford Model T",
+      "sourceUrl": "https://www.flickr.com/photos/21612624@N00/51286234610",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

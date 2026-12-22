@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-dacia-sandero"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/dacia-sandero/hero.webp",
+    "alt": "Orange Dacia Sandero hatchback with roof rails and black wheel arch trim, seen from the front right on a wet shopping street.",
+    "width": 1024,
+    "height": 790,
+    "caption": "A Dacia Sandero Stepway photographed in 2021.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Dacia Sandero Stepway TCe 90 (2021)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52577968379",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-fiat-uno"]
+  "references": ["wikipedia-fiat-uno"],
+  "hero": {
+    "src": "/images/cars/fiat-uno/hero.webp",
+    "alt": "Teal three-door hatchback seen from the front right in a paved parking bay with yellow flowers behind.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Fiat Uno 1.1 in a parking bay.",
+    "credit": {
+      "author": "louisznl",
+      "title": "Fiat Uno 1.1, FR-DP-59",
+      "sourceUrl": "https://www.flickr.com/photos/156938560@N05/51301682902",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -23,12 +23,20 @@ import type { ImageRef } from '../../schemas/primitives.ts';
 interface Props {
   logo: ImageRef;
   brandName: string;
+  /** Hover text, where the mark does something when clicked. */
+  title?: string;
   size?: 'sm' | 'md' | 'lg';
   /** Sits on a photo or accent wash — the plate goes opaque for legibility. */
   onColor?: boolean;
 }
 
-const { logo, brandName, size = 'md', onColor = false } = Astro.props as Props;
+const {
+  logo,
+  brandName,
+  title = `${brandName} logo`,
+  size = 'md',
+  onColor = false,
+} = Astro.props as Props;
 
 /**
  * The plate stays white in both themes — brand marks are drawn for a light
@@ -54,7 +62,7 @@ const box = {
     onColor ? 'shadow-sm' : '',
   ]}
   style={plateBorder}
-  title={`${brandName} logo`}
+  title={title}
 >
   <img
     src={imageSrc(logo.src)}

@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-polo"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-polo/hero.webp",
+    "alt": "Blue five-door Volkswagen Polo seen from the left side, parked in front of a building entrance",
+    "width": 1024,
+    "height": 765,
+    "caption": "A Volkswagen Polo five-door hatchback.",
+    "credit": {
+      "author": "Metaphox",
+      "title": "VW Polo 5 Test Drive",
+      "sourceUrl": "https://www.flickr.com/photos/33562248@N00/5377367227",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

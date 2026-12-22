@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-renault-clio"]
+  "references": ["wikipedia-renault-clio"],
+  "hero": {
+    "src": "/images/cars/renault-clio/hero.webp",
+    "alt": "Silver three-door Renault Clio hatchback seen from the front left, parked in a town square beside a blue hatchback.",
+    "width": 1024,
+    "height": 631,
+    "caption": "A first-generation Renault Clio three-door.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Renault Clio",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51946743885",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

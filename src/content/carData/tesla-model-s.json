@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-tesla-model-s"]
+  "references": ["wikipedia-tesla-model-s"],
+  "hero": {
+    "src": "/images/cars/tesla-model-s/hero.webp",
+    "alt": "Red Tesla Model S seen from the rear left, parked on a paved town square in front of gabled buildings",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Tesla Model S.",
+    "credit": {
+      "author": "JayUny",
+      "title": "eRUDA 2016",
+      "sourceUrl": "https://www.flickr.com/photos/70014683@N06/29831520641",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

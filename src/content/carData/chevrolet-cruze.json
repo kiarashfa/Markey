@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-chevrolet-cruze"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/chevrolet-cruze/hero.webp",
+    "alt": "Blue Chevrolet Cruze five door hatchback, seen from the front right, parked on a brick paved space.",
+    "width": 1024,
+    "height": 703,
+    "caption": "A 2018 Chevrolet Cruze 1.4 Turbo RS hatchback.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2018 Chevrolet Cruze 1.4 Turbo RS from Ukraine",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52534675010",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

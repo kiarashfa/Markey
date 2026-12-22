@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-skoda-superb"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/skoda-superb/hero.webp",
+    "alt": "Black Škoda Superb liftback seen from the front right, parked in a brick-paved car park under trees",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2024 Škoda Superb.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2024 Škoda Superb",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54124151950",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

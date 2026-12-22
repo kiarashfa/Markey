@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-opel-astra"]
+  "references": ["wikipedia-opel-astra"],
+  "hero": {
+    "src": "/images/cars/opel-astra/hero.webp",
+    "alt": "Blue three-door Opel Astra hatchback seen from the front left in a car park, with red-brick houses behind.",
+    "width": 1024,
+    "height": 738,
+    "caption": "A 1994 Opel Astra 1.6i three-door hatchback.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1994 Opel Astra 1.6i",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51294897473",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

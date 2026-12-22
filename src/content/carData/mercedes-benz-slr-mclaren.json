@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mercedes-benz-slr-mclaren"]
+  "references": ["wikipedia-mercedes-benz-slr-mclaren"],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-slr-mclaren/hero.webp",
+    "alt": "Silver Mercedes-Benz SLR McLaren with its roof down seen from the front left at an outdoor show beside sponsor banners.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 2008 Mercedes-Benz SLR McLaren Roadster.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Mercedes-Benz SLR McLaren Roadster (R199, 2008)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52451565000",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

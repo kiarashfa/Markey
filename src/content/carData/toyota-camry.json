@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-camry"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-camry/hero.webp",
+    "alt": "Grey-brown Toyota Camry saloon seen from the front right, standing in a full car park with autumn trees behind",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 2002 Toyota Camry.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2002 Toyota Camry 2.4 16v VVT-i",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51722538124",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

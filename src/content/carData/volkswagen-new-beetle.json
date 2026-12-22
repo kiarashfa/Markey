@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-new-beetle"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-new-beetle/hero.webp",
+    "alt": "Yellow Volkswagen New Beetle with a rounded roof seen from the front left, parked beside brick and whitewashed buildings",
+    "width": 1023,
+    "height": 752,
+    "caption": "A Volkswagen New Beetle.",
+    "credit": {
+      "author": "Txemai Argazki",
+      "title": "Volkswagen New Beetle 1ª serie.",
+      "sourceUrl": "https://www.flickr.com/photos/59170444@N05/52167988989",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

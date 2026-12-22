@@ -17,5 +17,20 @@
   "references": [
     "wikipedia-mitsubishi-lancer",
     "wikipedia-mitsubishi-lancer-a70"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer/hero.webp",
+    "alt": "Grey Mitsubishi Lancer five-door hatchback seen from the front left, parked among other cars on red brick paving.",
+    "width": 1023,
+    "height": 576,
+    "caption": "A 2015 Mitsubishi Lancer GSR.",
+    "credit": {
+      "author": "TuRbO_J",
+      "title": "2015 Mitsubishi Lancer GSR",
+      "sourceUrl": "https://www.flickr.com/photos/30474136@N07/17191795949",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

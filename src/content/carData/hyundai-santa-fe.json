@@ -1,0 +1,34 @@
+{
+  "id": "hyundai-santa-fe",
+  "name": "Hyundai Santa Fe",
+  "fullName": "Hyundai Santa Fe, 2000–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "hyundai",
+  "productionYears": {
+    "start": 2000,
+    "end": null
+  },
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-santa-fe"
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-santa-fe/hero.webp",
+    "alt": "Orange red SUV with a large patterned grille, seen from the front left in a car park.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Hyundai Santa Fe.",
+    "credit": {
+      "author": "formulanone",
+      "title": "Red Hyundai Santa Fe Rental Car",
+      "sourceUrl": "https://www.flickr.com/photos/30552029@N00/54425320114",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
+}

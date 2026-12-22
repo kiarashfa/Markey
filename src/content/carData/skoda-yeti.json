@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-skoda-yeti"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/skoda-yeti/overview.webp",
+    "alt": "Dark blue Škoda Yeti seen from the front left, driving over a cobbled city junction beside stone buildings",
+    "width": 1024,
+    "height": 803,
+    "caption": "A 2015 Škoda Yeti 2.0 TDI.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Škoda Yeti 2.0 TDI (2015)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52180404430",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

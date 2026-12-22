@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-skoda-octavia"]
+  "references": ["wikipedia-skoda-octavia"],
+  "hero": {
+    "src": "/images/cars/skoda-octavia/hero.webp",
+    "alt": "White Škoda Octavia estate seen from the front right on a leaf-strewn cobbled road in an autumn wood",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Škoda Octavia iV plug-in hybrid estate.",
+    "credit": {
+      "author": "blumenbiene",
+      "title": "Škoda Octavia iV Plug-in-Hybrid",
+      "sourceUrl": "https://www.flickr.com/photos/47439717@N05/52075772204",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

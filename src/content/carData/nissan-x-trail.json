@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-nissan-x-trail"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-x-trail/hero.webp",
+    "alt": "Dark red Nissan X-Trail SUV seen from the front left inside a showroom with other cars behind it.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Nissan X-Trail in a showroom.",
+    "credit": {
+      "author": "mah_japan",
+      "title": "Nissan X-TRAIL (T33型) [カーディナルレッド(CPM)]",
+      "sourceUrl": "https://www.flickr.com/photos/40644994@N00/52284963495",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

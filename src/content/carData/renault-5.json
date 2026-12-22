@@ -16,5 +16,20 @@
   "references": [
     "wikipedia-renault-5",
     "wikipedia-renault-5-e-tech"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-5/hero.webp",
+    "alt": "Beige three-door Renault 5 hatchback seen from the front right, parked near a retail warehouse in low sun.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1985 Renault 5 TL.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1985 Renault 5 TL 1.1",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51863635568",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

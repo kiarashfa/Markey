@@ -1,0 +1,35 @@
+{
+  "id": "suzuki-swift",
+  "name": "Suzuki Swift",
+  "fullName": "Suzuki Swift, 2004–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "suzuki",
+  "productionYears": {
+    "start": 2004,
+    "end": null
+  },
+  "segment": "b-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-suzuki-swift"
+  ],
+  "hero": {
+    "src": "/images/cars/suzuki-swift/hero.webp",
+    "alt": "Yellow Suzuki Swift five-door hatchback seen from the front right, parked by a house next to bicycles",
+    "width": 1024,
+    "height": 604,
+    "caption": "A Suzuki Swift Sport.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Suzuki Swift Sport",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52056208403",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}

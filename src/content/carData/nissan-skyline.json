@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-nissan-skyline"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/nissan-skyline/hero.webp",
+    "alt": "White two-door Nissan Skyline coupe with dark wheels seen from the left side on a museum floor with an information sign.",
+    "width": 1024,
+    "height": 697,
+    "caption": "A 1975 Nissan Skyline 2000GT.",
+    "credit": {
+      "author": "Hugo-90",
+      "title": "1975 Nissan Skyline 2000GT, Kenmeri",
+      "sourceUrl": "https://www.flickr.com/photos/32109282@N00/53948077059",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

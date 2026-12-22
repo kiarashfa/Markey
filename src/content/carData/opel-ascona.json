@@ -1,0 +1,35 @@
+{
+  "id": "opel-ascona",
+  "name": "Opel Ascona",
+  "fullName": "Opel Ascona, 1970–1988",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "opel",
+  "productionYears": {
+    "start": 1970,
+    "end": 1988
+  },
+  "segment": "d-segment",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-opel-ascona"
+  ],
+  "hero": {
+    "src": "/images/cars/opel-ascona/hero.webp",
+    "alt": "Blue four-door Opel Ascona saloon seen from the front left, parked in front of bushes and pale town buildings.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 1978 Opel Ascona 1.2 saloon.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1978 Opel Ascona 1.2",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52411791088",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
+}

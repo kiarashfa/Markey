@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-audi-a8"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/audi-a8/hero.webp",
+    "alt": "Dark blue Audi A8 large saloon, seen from the front right, parked beside a cobbled pavement and brick buildings.",
+    "width": 1023,
+    "height": 628,
+    "caption": "An Audi A8 saloon parked on a residential street.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Audi A8",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/50397256071",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mercedes-benz-c-class"]
+  "references": ["wikipedia-mercedes-benz-c-class"],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-c-class/hero.webp",
+    "alt": "White Mercedes-Benz estate with a black roof seen from the front left, parked outside restaurant awnings on a wet day.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2022 Mercedes-Benz C-Class estate.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Mercedes-Benz C 220 d T-Modell (S206, 2022)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52577697101",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

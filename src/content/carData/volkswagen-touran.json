@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-touran"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-touran/hero.webp",
+    "alt": "Grey-brown Volkswagen Touran seen from the front right, parked on a street of brick terraced houses",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Volkswagen Touran.",
+    "credit": {
+      "author": "jepoirrier",
+      "title": "The secure shell car",
+      "sourceUrl": "https://www.flickr.com/photos/57519914@N00/5995177191",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

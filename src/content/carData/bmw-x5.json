@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-x5-e53", "wikipedia-bmw-x5-g05"]
+  "references": ["wikipedia-bmw-x5-e53", "wikipedia-bmw-x5-g05"],
+  "hero": {
+    "src": "/images/cars/bmw-x5/hero.webp",
+    "alt": "Black BMW X5 SUV, seen from the front right, driving past roadworks with mountains in the distance.",
+    "width": 1024,
+    "height": 597,
+    "caption": "A BMW X5 on the road.",
+    "credit": {
+      "author": "crash71100",
+      "title": "BMW X5 Switzerland Diplomatic plate",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51309804683",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

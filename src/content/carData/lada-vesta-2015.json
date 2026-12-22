@@ -1,0 +1,162 @@
+{
+  "id": "lada-vesta-2015",
+  "name": "Lada Vesta",
+  "fullName": "Lada Vesta, 2015–present",
+  "kind": "generation",
+  "parent": "lada-vesta",
+  "brandRef": "lada",
+  "productionYears": {
+    "start": 2015,
+    "end": null
+  },
+  "bodyStyles": [
+    "saloon",
+    "estate"
+  ],
+  "powertrains": [
+    "petrol",
+    "cng"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "c-segment",
+  "positioning": "mainstream",
+  "assembly": [
+    "Izhevsk, Russia (Lada Izhevsk)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4410,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lada-vesta",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta",
+      "sourceNote": "Infobox figure. The article does not say whether it describes the saloon or the estate."
+    },
+    "width": {
+      "value": 1764,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lada-vesta",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta",
+      "sourceNote": "Infobox figure. The article does not say whether it describes the saloon or the estate."
+    },
+    "height": {
+      "value": 1497,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lada-vesta",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta",
+      "sourceNote": "Infobox figure. The article does not say whether it describes the saloon or the estate."
+    },
+    "wheelbase": {
+      "value": 2635,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-lada-vesta",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta"
+    },
+    "kerbWeight": {
+      "value": 1230,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1230–1270 kg and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated. Netherlands RDW registrations of individual EU-market cars list 1170–1210 kg kerb; those describe registered cars, not a manufacturer specification."
+    }
+  },
+  "trims": [
+    {
+      "id": "vaz-21129",
+      "name": "1.6 VAZ 21129",
+      "productionYears": {
+        "start": 2015,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "VAZ 21129",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1600,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 1.6 L, a rounded litre figure. 1,600 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 77.9628675,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lada-vesta",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta",
+        "sourceNote": "The article states 106 hp-metric (PS) for the 1.6 engine. Converted at 1 PS = 0.73549875 kW, which gives 77.96 kW. The unit is stated as metric, so this is not a US horsepower figure."
+      }
+    },
+    {
+      "id": "vaz-21179",
+      "name": "1.8 VAZ 21179",
+      "productionYears": {
+        "start": 2015,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "engine": {
+        "code": "VAZ 21179",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "displacement": {
+          "value": 1800,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 1.8 L, a rounded litre figure. 1,800 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 89.7308475,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-lada-vesta",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Lada_Vesta",
+        "sourceNote": "The article states 122 hp-metric (PS) for the 1.8 engine. Converted at 1 PS = 0.73549875 kW, which gives 89.73 kW. The article does not date this engine, so its production years are the generation's span."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/lada-vesta/hero.webp",
+    "alt": "White Lada Vesta sedan photographed from the front three-quarter angle on snow, showing the chrome-trimmed grille with the Lada badge and the headlamps",
+    "width": 1600,
+    "height": 978,
+    "caption": "The sedan in its later, facelifted form, shown in winter.",
+    "credit": {
+      "author": "Throwawayacc222",
+      "title": "File:2024 Lada Vesta sedan white front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Lada_Vesta_sedan_white_front.jpg",
+      "licenseType": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/lada-vesta/gallery-1.webp",
+      "alt": "Rear three-quarter view of a white Lada Vesta sedan, with the LADA name in capitals across the boot lid and the VESTA badge below it",
+      "width": 1200,
+      "height": 765,
+      "caption": "The boot lid carries the LADA name in full.",
+      "credit": {
+        "author": "Throwawayacc222",
+        "title": "File:2023 Lada Vesta sedan white rear.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lada_Vesta_sedan_white_rear.jpg",
+        "licenseType": "cc0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-lada-vesta"
+  ]
+}

@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-supra"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-supra/hero.webp",
+    "alt": "Red Toyota Supra coupe seen from the front right, parked beside a pavement in front of brick houses",
+    "width": 1024,
+    "height": 733,
+    "caption": "A Toyota GR Supra, the fifth generation of the Supra.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Toyota Supra",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/52089854657",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

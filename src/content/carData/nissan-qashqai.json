@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-nissan-qashqai"]
+  "references": ["wikipedia-nissan-qashqai"],
+  "hero": {
+    "src": "/images/cars/nissan-qashqai/hero.webp",
+    "alt": "Red Nissan Qashqai compact SUV seen from the front left, driving on a road beside a metal railing and hedge.",
+    "width": 1024,
+    "height": 637,
+    "caption": "A Nissan Qashqai on the road.",
+    "credit": {
+      "author": "Cardinator25",
+      "title": "Nissan Qashqai MHEV",
+      "sourceUrl": "https://www.flickr.com/photos/188077531@N05/54455779188",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

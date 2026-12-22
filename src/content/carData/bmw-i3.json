@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-i3-hatchback"]
+  "references": ["wikipedia-bmw-i3-hatchback"],
+  "hero": {
+    "src": "/images/cars/bmw-i3/hero.webp",
+    "alt": "Bronze grey BMW i3 small electric hatchback with a black bonnet, seen from the front right, parked at a kerb.",
+    "width": 1023,
+    "height": 694,
+    "caption": "A BMW i3 photographed in 2017.",
+    "credit": {
+      "author": "Txemai Argazki",
+      "title": "BMW i3. (2017).",
+      "sourceUrl": "https://www.flickr.com/photos/59170444@N05/53384409504",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

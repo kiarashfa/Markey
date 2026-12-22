@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-renault-espace"]
+  "references": ["wikipedia-renault-espace"],
+  "hero": {
+    "src": "/images/cars/renault-espace/hero.webp",
+    "alt": "Green first-generation Renault Espace people carrier seen from the front right, with a tree-lined road behind.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1986 Renault Espace 2000 TSE.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1986 Renault Espace 2000 TSE",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52048146713",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

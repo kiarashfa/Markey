@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-fiat-panda"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-panda/hero.webp",
+    "alt": "White boxy three-door hatchback with dark bumpers, seen from the front right in a gravel car park with tall trees behind.",
+    "width": 1024,
+    "height": 617,
+    "caption": "A Fiat Panda in a car park.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Fiat Panda",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51342403920",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

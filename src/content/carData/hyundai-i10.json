@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-hyundai-i10"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/hyundai-i10/hero.webp",
+    "alt": "Small white five-door hatchback seen from the front, parked on paving beside an empty sandy plot.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Hyundai i10 parked at the roadside.",
+    "credit": {
+      "author": "Abdulla Al Muhairi",
+      "title": "Hyundai i10",
+      "sourceUrl": "https://www.flickr.com/photos/57866029@N00/55017885094",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ford-focus-first-generation"]
+  "references": ["wikipedia-ford-focus-first-generation"],
+  "hero": {
+    "src": "/images/cars/ford-focus/hero.webp",
+    "alt": "Grey five-door hatchback seen from the front left, parked beside a black car with dense trees behind.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2012 Ford Focus hatchback.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2012 Ford Focus 2.0 USDM from Ukraine",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52242212626",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

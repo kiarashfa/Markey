@@ -149,5 +149,20 @@
   ],
   "lastVerified": "2026-08-17",
   "reviewStatus": "spot-checked",
-  "references": ["wikipedia-toyota-86", "wikipedia-drag-coefficients"]
+  "references": ["wikipedia-toyota-86", "wikipedia-drag-coefficients"],
+  "hero": {
+    "src": "/images/cars/toyota-86-zn6/hero.webp",
+    "alt": "Blue Toyota GT86 coupe seen from the front right, parked in a block-paved car park beside recycling bins",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2013 Toyota GT86, the European name for the 86.",
+    "credit": {
+      "author": "hugh llewelyn",
+      "title": "2013 Toyota GT86",
+      "sourceUrl": "https://www.flickr.com/photos/58433307@N08/52049930721",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

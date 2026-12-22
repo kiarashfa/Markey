@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-porsche-911-classic", "wikipedia-porsche-911-992"]
+  "references": ["wikipedia-porsche-911-classic", "wikipedia-porsche-911-992"],
+  "hero": {
+    "src": "/images/cars/porsche-911/hero.webp",
+    "alt": "Red classic Porsche 911 coupe seen from the front right, parked on a village road beside a low stone wall and autumn trees.",
+    "width": 1023,
+    "height": 586,
+    "caption": "A classic Porsche 911 coupe.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Porsche 911",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/52117664225",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-08",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-bmw-5-series-e12"]
+  "references": ["wikipedia-bmw-5-series-e12"],
+  "hero": {
+    "src": "/images/cars/bmw-5-series/hero.webp",
+    "alt": "White BMW 5 Series saloon, seen from the front left, parked by a brick wall and red tiled roofs.",
+    "width": 1024,
+    "height": 698,
+    "caption": "An E34 generation BMW 5 Series saloon.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "BMW 5-series",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/51412797951",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

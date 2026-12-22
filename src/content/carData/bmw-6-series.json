@@ -15,5 +15,20 @@
   "reviewStatus": "draft",
   "references": [
     "wikipedia-bmw-6-series"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/bmw-6-series/hero.webp",
+    "alt": "Red BMW 6 Series two door coupe, seen from the front left, on grass among other cars with autumn trees behind.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1984 BMW 633 CSi, part of the first 6 Series.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "BMW 633 CSi (E24, 1984)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52457318073",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

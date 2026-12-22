@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-dacia-duster"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/dacia-duster/hero.webp",
+    "alt": "Dark blue Dacia Duster compact SUV, seen from the front, parked at a kerb beside a green fence and trees.",
+    "width": 1024,
+    "height": 731,
+    "caption": "A first generation Dacia Duster.",
+    "credit": {
+      "author": "Mic V.",
+      "title": "Capbreton, Landes - France",
+      "sourceUrl": "https://www.flickr.com/photos/33756577@N08/5671923543",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

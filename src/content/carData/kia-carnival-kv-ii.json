@@ -1,0 +1,185 @@
+{
+  "id": "kia-carnival-kv-ii",
+  "name": "Kia Carnival",
+  "fullName": "Kia Carnival (KV-II), 1998–2005",
+  "kind": "generation",
+  "parent": "kia-carnival",
+  "brandRef": "kia",
+  "generationCode": "KV-II",
+  "productionYears": {
+    "start": 1998,
+    "end": 2005
+  },
+  "bodyStyles": [
+    "mpv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd"
+  ],
+  "segment": "mpv",
+  "positioning": "mainstream",
+  "assembly": [
+    "Gwangmyeong, South Korea (Sohari Plant)",
+    "Yancheng, China (Yueda Kia)",
+    "Gurun and Pekan, Malaysia (Naza and AMM)",
+    "Kaliningrad, Russia (Avtotor)",
+    "Lat Krabang, Thailand (YMC)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4930,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure for 2000 to 2005 cars, the longer of the two lengths. The 1998 to 2000 car is 4,890 mm."
+    },
+    "width": {
+      "value": 1895,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1770,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure for 2001 to 2005 cars, the later of the two heights. The 1998 to 2001 car is 1,730 mm."
+    },
+    "wheelbase": {
+      "value": 2910,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-carnival",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+      "sourceNote": "Infobox figure, given once for the generation."
+    }
+  },
+  "trims": [
+    {
+      "id": "kv6-2-5",
+      "name": "2.5 V6 (KV6)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, or 4-speed automatic as an option (Australia)",
+      "engine": {
+        "code": "KV6",
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 2500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.5 L, a rounded litre figure. 2,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 132,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-kia-carnival",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Carnival",
+        "sourceNote": "The Australian section gives 132 kW for the 2.5 L V6, stated in kW."
+      }
+    },
+    {
+      "id": "sigma-3-5",
+      "name": "3.5 V6 (Sigma)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "4-speed or 5-speed automatic (North America)",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 3.5 L, a rounded litre figure. 3,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 145.41147504,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The North American section gives 195 hp without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 143.42 kW, about 1.4% lower."
+      }
+    },
+    {
+      "id": "crdi-2-9",
+      "name": "2.9 CRDi (J-Line)",
+      "productionYears": {
+        "start": 1998,
+        "end": 2005
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "engine": {
+        "configuration": "inline-4, common-rail",
+        "cylinders": 4,
+        "displacement": {
+          "value": 2900,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.9 L, a rounded litre figure. 2,900 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": null,
+        "unit": "kW",
+        "status": "placeholder",
+        "sourceNote": "The article names this J-Line diesel but gives no power output for it."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/kia-carnival-kv-ii/hero.webp",
+    "alt": "Dark blue and beige first-generation Kia Carnival minivan photographed from the rear three-quarter angle, with the Kia badge on the tailgate",
+    "width": 1600,
+    "height": 1070,
+    "caption": "The first-generation Carnival in its two-tone paint, shown from behind.",
+    "credit": {
+      "author": "OSX",
+      "title": "File:2001 Kia Carnival (KV II) Classic van (2015-07-03).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Kia_Carnival_(KV_II)_Classic_van_(2015-07-03).jpg",
+      "licenseType": "public-domain",
+      "licenseNote": "Released into the public domain by the uploader."
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/kia-carnival-kv-ii/gallery-1.webp",
+      "alt": "Silver 2004 Kia Carnival minivan seen from the rear three-quarter angle, with the Dutch registration plate and the Carnival lettering on the tailgate",
+      "width": 1200,
+      "height": 616,
+      "caption": "A 2004 Carnival LX van. The Commons file is labelled as the 2.9 diesel.",
+      "credit": {
+        "author": "Rutger van der Maar",
+        "title": "File:2004 Kia Carnival Van 2.9 HPDi LX (rear).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Kia_Carnival_Van_2.9_HPDi_LX_(rear).jpg",
+        "licenseType": "cc-by"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-carnival"
+  ]
+}

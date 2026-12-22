@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-honda-nsx"]
+  "references": ["wikipedia-honda-nsx"],
+  "hero": {
+    "src": "/images/cars/honda-nsx/hero.webp",
+    "alt": "Red low two-seat sports car with a black roof, seen from the front left outside a grey concrete building.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A first generation Honda NSX.",
+    "credit": {
+      "author": "ahisgett",
+      "title": "Honda NSX",
+      "sourceUrl": "https://www.flickr.com/photos/37804979@N00/31375768380",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

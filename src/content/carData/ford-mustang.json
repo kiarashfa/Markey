@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ford-mustang"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ford-mustang/hero.webp",
+    "alt": "White two-door coupe with chrome bumper and a galloping horse badge in the grille, seen from the front on cobbles.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1965 Ford Mustang.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1965 Ford Mustang 3.3",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52634955973",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

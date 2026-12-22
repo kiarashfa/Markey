@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-toyota-auris"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/toyota-auris/hero.webp",
+    "alt": "Silver Toyota Auris five-door hatchback seen from the front right, standing outside a Toyota showroom",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2014 Toyota Auris.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Toyota Auris 1.6 LEi 2014",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/10768291805",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-c3"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c3/hero.webp",
+    "alt": "Light blue Citroën C3 with a white roof, seen from the front right, parked in front of a restaurant.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2024 Citroën C3.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2024 Citroën C3 1.2 Turbo Max",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/53994875548",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -1,0 +1,319 @@
+{
+  "id": "mercedes-benz-b-class-w247",
+  "name": "Mercedes-Benz B-Class",
+  "fullName": "Mercedes-Benz B-Class (W247), 2018–2026",
+  "kind": "generation",
+  "parent": "mercedes-benz-b-class",
+  "brandRef": "mercedes-benz",
+  "generationCode": "W247",
+  "predecessor": "mercedes-benz-b-class-w245",
+  "productionYears": {
+    "start": 2018,
+    "end": 2026
+  },
+  "bodyStyles": [
+    "hatchback"
+  ],
+  "powertrains": [
+    "petrol",
+    "mild-hybrid",
+    "diesel",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "b-segment",
+  "positioning": "premium",
+  "designer": "Slavche Tanevski",
+  "assembly": [
+    "Rastatt, Germany",
+    "Kecskemét, Hungary"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4419,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Infobox figure for the generation."
+    },
+    "width": {
+      "value": 1796,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Infobox figure for the generation."
+    },
+    "height": {
+      "value": 1562,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Infobox figure for the generation."
+    },
+    "wheelbase": {
+      "value": 2729,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-mercedes-benz-b-class",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+      "sourceNote": "Infobox figure for the generation."
+    },
+    "kerbWeight": {
+      "value": 1385,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1385–1725 kg for the generation and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "b-180",
+      "name": "B 180",
+      "productionYears": {
+        "start": 2023,
+        "end": 2026
+      },
+      "drivetrain": "fwd",
+      "powertrain": "mild-hybrid",
+      "transmission": "7-speed dual-clutch",
+      "gears": 7,
+      "engine": {
+        "code": "M282",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1332,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-b-class",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+          "sourceNote": "Facelift engine table, 1,332 cc."
+        }
+      },
+      "power": {
+        "value": 100.02783,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table gives 136 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 200,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 200 N-m."
+      },
+      "topSpeed": {
+        "value": 212,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 212 km/h."
+      }
+    },
+    {
+      "id": "b-200-d",
+      "name": "B 200 d",
+      "productionYears": {
+        "start": 2023,
+        "end": 2026
+      },
+      "drivetrain": "fwd",
+      "powertrain": "diesel",
+      "transmission": "8-speed dual-clutch",
+      "gears": 8,
+      "engine": {
+        "code": "OM654",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1991,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-b-class",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+          "sourceNote": "Facelift engine table, 1,991 cc for the diesel engines."
+        }
+      },
+      "power": {
+        "value": 110.3248125,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table gives 150 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 320 N-m."
+      },
+      "topSpeed": {
+        "value": 219,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 219 km/h."
+      }
+    },
+    {
+      "id": "b-220",
+      "name": "B 220",
+      "productionYears": {
+        "start": 2023,
+        "end": 2026
+      },
+      "drivetrain": "awd",
+      "powertrain": "mild-hybrid",
+      "transmission": "8-speed dual-clutch",
+      "gears": 8,
+      "engine": {
+        "code": "M260",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1991,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-b-class",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+          "sourceNote": "Facelift engine table, 1,991 cc."
+        }
+      },
+      "power": {
+        "value": 139.7447625,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table gives 190 PS, converted at 1 PS = 0.73549875 kW."
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 300 N-m."
+      },
+      "topSpeed": {
+        "value": 234,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 234 km/h."
+      }
+    },
+    {
+      "id": "b-250-e",
+      "name": "B 250 e",
+      "productionYears": {
+        "start": 2023,
+        "end": 2026
+      },
+      "drivetrain": "fwd",
+      "powertrain": "phev",
+      "transmission": "8-speed dual-clutch",
+      "gears": 8,
+      "engine": {
+        "code": "M282",
+        "configuration": "inline-4",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1332,
+          "unit": "cc",
+          "status": "verified",
+          "source": "wikipedia-mercedes-benz-b-class",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+          "sourceNote": "Facelift engine table, 1,332 cc."
+        }
+      },
+      "power": {
+        "value": 160.3387275,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The facelift engine table gives 218 PS for the B 250 e without saying whether that is the engine alone or the combined system. The electric motor is listed separately at 109 PS and is not added to it. Converted at 1 PS = 0.73549875 kW."
+      },
+      "topSpeed": {
+        "value": 223,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Facelift engine table, 223 km/h."
+      },
+      "batteryCapacity": {
+        "value": 15.6,
+        "unit": "kWh",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "Electric details table and infobox, 15.6 kWh lithium-ion."
+      },
+      "electricRange": {
+        "value": 67,
+        "unit": "km",
+        "status": "verified",
+        "source": "wikipedia-mercedes-benz-b-class",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_B-Class",
+        "sourceNote": "WLTP all-electric range. The article gives 67–77 km, and the lower figure is stored. The NEDC column is N/A for this car, so no other cycle is recorded."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/mercedes-benz-b-class-w247/hero.webp",
+    "alt": "Grey Mercedes-Benz B-Class (W247) in AMG Line trim, photographed from the front three-quarter angle, with the diamond grille and the star on the bonnet",
+    "width": 1600,
+    "height": 958,
+    "caption": "The facelifted car, shown in AMG Line trim.",
+    "credit": {
+      "author": "Alexander-93",
+      "title": "File:Mercedes-Benz W247 (2022) 1X7A6958.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W247_(2022)_1X7A6958.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/mercedes-benz-b-class-w247/gallery-1.webp",
+      "alt": "Black Mercedes-Benz B-Class (W247) photographed from the front three-quarter angle on cobbles, with the chrome-framed grille and the star badge",
+      "width": 1200,
+      "height": 668,
+      "caption": "A W247 in dark paint, shown from the front with its chrome-framed grille.",
+      "credit": {
+        "author": "Alexander Migl",
+        "title": "File:Mercedes-Benz W247 IMG 0380.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W247_IMG_0380.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-mercedes-benz-b-class"
+  ]
+}

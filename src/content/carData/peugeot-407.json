@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-peugeot-407"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/peugeot-407/overview.webp",
+    "alt": "Dark red Peugeot 407 coupe seen from the front left, parked on a road below a grassy embankment.",
+    "width": 1024,
+    "height": 681,
+    "caption": "The Peugeot 407 Coupé.",
+    "credit": {
+      "author": "storem",
+      "title": "Peugeot 407 Coupé",
+      "sourceUrl": "https://www.flickr.com/photos/12949199@N00/174086691",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

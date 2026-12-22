@@ -16,5 +16,20 @@
   "references": [
     "wikipedia-renault-megane",
     "wikipedia-renault-megane-e-tech-electric"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/renault-megane/hero.webp",
+    "alt": "White five-door Renault Mégane hatchback seen from the front right, parked beside bare winter woodland.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A third-generation Renault Mégane hatchback.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "Renault Mégane from Romania",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51931460771",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

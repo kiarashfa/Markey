@@ -14,5 +14,20 @@
     "wikipedia-fiat-124",
     "wikipedia-fiat-124-sport-spider",
     "wikipedia-fiat-124-spider-2016"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/fiat-124/hero.webp",
+    "alt": "Cream open sports car with a black soft top raised, seen from the front left on a brick driveway.",
+    "width": 1024,
+    "height": 747,
+    "caption": "A 1975 Fiat 124 Sport Spider.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1975 Fiat 124 Sport Spider",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/53035984044",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

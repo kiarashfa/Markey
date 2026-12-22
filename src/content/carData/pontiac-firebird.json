@@ -10,5 +10,20 @@
   },
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-pontiac-firebird"]
+  "references": ["wikipedia-pontiac-firebird"],
+  "hero": {
+    "src": "/images/cars/pontiac-firebird/hero.webp",
+    "alt": "Black Pontiac Firebird Trans Am coupe seen from the front left, parked on a town street beside other American classics.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1980 Pontiac Firebird Trans Am.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1980 Pontiac Firebird Trans Am V8",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52604642510",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

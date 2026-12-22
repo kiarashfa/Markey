@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-kia-ceed"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/kia-ceed/hero.webp",
+    "alt": "Dark grey Kia hatchback seen from the front right, parked on a brick paved street under green trees.",
+    "width": 1023,
+    "height": 689,
+    "caption": "A 2008 Kia cee'd 1.6.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2008 Kia cee’d 1.6 from Ukraine",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52106070994",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

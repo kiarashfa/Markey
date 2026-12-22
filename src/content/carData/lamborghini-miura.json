@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-miura"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-miura/hero.webp",
+    "alt": "Orange Lamborghini Miura seen from the front right on a blue exhibition floor, with a large moon photograph behind it.",
+    "width": 1024,
+    "height": 684,
+    "caption": "A 1969 Lamborghini Miura S on display.",
+    "credit": {
+      "author": "JiBs Media - 3,180,000 Views!",
+      "title": "1969 Lamborghini MIURA S",
+      "sourceUrl": "https://www.flickr.com/photos/10584612@N06/51755622891",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

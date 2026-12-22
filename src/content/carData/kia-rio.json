@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-kia-rio"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/kia-rio/hero.webp",
+    "alt": "Blue Kia four-door sedan seen from the front left, parked on a sandy shore with rocks and breaking waves behind.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2007 Kia Rio sedan of the JB generation.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Kia Rio JB 1.4 EX 2007",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/16148998905",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

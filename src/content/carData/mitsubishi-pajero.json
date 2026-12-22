@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-mitsubishi-pajero"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-pajero/hero.webp",
+    "alt": "Dark green three-door Mitsubishi Pajero seen from the front right, parked on a gravelly yard beside a shed and trees.",
+    "width": 1023,
+    "height": 646,
+    "caption": "A three-door Mitsubishi Pajero.",
+    "credit": {
+      "author": "crash71100",
+      "title": "Mitsubishi Pajero",
+      "sourceUrl": "https://www.flickr.com/photos/152930510@N02/51949494028",
+      "licenseType": "cc0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
 }

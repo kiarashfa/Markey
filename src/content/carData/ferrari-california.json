@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-ferrari-california"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/ferrari-california/hero.webp",
+    "alt": "Red two-door coupe with a wide chrome-barred grille, seen from the front, parked between other cars.",
+    "width": 1024,
+    "height": 736,
+    "caption": "A Ferrari California with its roof up in a car park.",
+    "credit": {
+      "author": "Andrew Bone (Weymouth)",
+      "title": "Ferrari California",
+      "sourceUrl": "https://www.flickr.com/photos/65344061@N06/52329661106",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

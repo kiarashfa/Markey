@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-beetle"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-beetle/overview.webp",
+    "alt": "Grey-blue Volkswagen Beetle seen from the front left, parked on grass at an outdoor show with older cars behind",
+    "width": 870,
+    "height": 653,
+    "caption": "A 1954 Volkswagen Beetle.",
+    "credit": {
+      "author": "dave_7",
+      "title": "1954 Volkswagen Beetle",
+      "sourceUrl": "https://www.flickr.com/photos/21612624@N00/52471414789",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -12,5 +12,20 @@
   "trims": [],
   "lastVerified": "2026-09-24",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-chevrolet-camaro-first-generation", "wikipedia-chevrolet-camaro-sixth-generation"]
+  "references": ["wikipedia-chevrolet-camaro-first-generation", "wikipedia-chevrolet-camaro-sixth-generation"],
+  "hero": {
+    "src": "/images/cars/chevrolet-camaro/hero.webp",
+    "alt": "Blue Chevrolet Camaro convertible with its black roof raised, seen from the front right outside a brick house.",
+    "width": 1024,
+    "height": 657,
+    "caption": "A 2019 Chevrolet Camaro SS Convertible.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2019 Chevrolet Camaro Convertible SS 6.2 V8",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/51702331118",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

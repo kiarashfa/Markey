@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-nissan-leaf"]
+  "references": ["wikipedia-nissan-leaf"],
+  "hero": {
+    "src": "/images/cars/nissan-leaf/hero.webp",
+    "alt": "White Nissan Leaf five-door hatchback with a black roof seen from the front left side, parked at a kerb beside a fence.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A 2020 Nissan Leaf.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Nissan Leaf 2020",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/52683514428",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

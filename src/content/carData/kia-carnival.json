@@ -1,0 +1,35 @@
+{
+  "id": "kia-carnival",
+  "name": "Kia Carnival",
+  "fullName": "Kia Carnival, 1998–present",
+  "kind": "model",
+  "parent": null,
+  "brandRef": "kia",
+  "productionYears": {
+    "start": 1998,
+    "end": null
+  },
+  "segment": "mpv",
+  "positioning": "mainstream",
+  "trims": [],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-carnival"
+  ],
+  "hero": {
+    "src": "/images/cars/kia-carnival/hero.webp",
+    "alt": "Dark red people carrier with a wide grille and roof bars, seen from the front left, parked among other cars.",
+    "width": 1024,
+    "height": 661,
+    "caption": "A 2021 Kia Carnival.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Kia Carnival V6 Limited 2021",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/54460318959",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
+}

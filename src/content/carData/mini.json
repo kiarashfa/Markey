@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-08-19",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-mini"]
+  "references": ["wikipedia-mini"],
+  "hero": {
+    "src": "/images/cars/mini/overview.webp",
+    "alt": "Small white two-door Mini with round headlights seen from the front right, parked before a tall green hedge behind a red post.",
+    "width": 1024,
+    "height": 725,
+    "caption": "A 1987 Mini 1000 Advantage.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1987 Mini 1000 Advantage",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52374259165",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

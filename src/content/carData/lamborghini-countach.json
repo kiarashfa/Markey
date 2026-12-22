@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-countach"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-countach/hero.webp",
+    "alt": "Red Lamborghini Countach with a large rear wing seen from the front left, parked on grass beside a white event tent.",
+    "width": 1024,
+    "height": 681,
+    "caption": "A 1984 Lamborghini Countach.",
+    "credit": {
+      "author": "Dave Hamster",
+      "title": "1984 Lamborghini Countach",
+      "sourceUrl": "https://www.flickr.com/photos/14265068@N00/51353612359",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

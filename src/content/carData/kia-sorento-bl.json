@@ -1,0 +1,207 @@
+{
+  "id": "kia-sorento-bl",
+  "name": "Kia Sorento",
+  "fullName": "Kia Sorento (BL), 2002–2011",
+  "kind": "generation",
+  "parent": "kia-sorento",
+  "brandRef": "kia",
+  "generationCode": "BL",
+  "productionYears": {
+    "start": 2002,
+    "end": 2011
+  },
+  "bodyStyles": [
+    "suv"
+  ],
+  "powertrains": [
+    "petrol",
+    "diesel"
+  ],
+  "drivetrains": [
+    "rwd",
+    "4wd"
+  ],
+  "segment": "suv-compact",
+  "positioning": "mainstream",
+  "assembly": [
+    "Hwaseong, South Korea (Hwaseong Plant)",
+    "Gurun, Malaysia (Naza)",
+    "Izhevsk, Russia (Izh Auto)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4570,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "The infobox gives a range of 4,570–4,590 mm, and the lower figure is stored."
+    },
+    "width": {
+      "value": 1865,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "The infobox gives a range of 1,865–1,885 mm, and the lower figure is stored."
+    },
+    "height": {
+      "value": 1731,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "The infobox gives a range of 1,731–1,810 mm, and the lower figure is stored."
+    },
+    "wheelbase": {
+      "value": 2710,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "Infobox figure, given once for the generation."
+    }
+  },
+  "trims": [
+    {
+      "id": "v6-3-5-sigma",
+      "name": "3.5 V6 (Sigma)",
+      "productionYears": {
+        "start": 2002,
+        "end": 2006
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "transmission": "5-speed manual, or 4-speed or 5-speed automatic",
+      "engine": {
+        "configuration": "V6, 24-valve DOHC",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 3.5 L, a rounded litre figure. 3,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 143.174375424,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 192 hp at 5,500 rpm without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS (1 PS = 0.73549875 kW) the figure would be 141.22 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 294,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "The article gives 217 lb·ft. Converted at 1 lb·ft = 1.3558179 N·m, which gives 294.21 N·m, rounded to 294 N·m."
+      }
+    },
+    {
+      "id": "v6-3-3-lambda",
+      "name": "3.3 V6 (Lambda)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2011
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3300,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 3.3 L, a rounded litre figure. 3,300 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 175.23946992,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 235 hp for the 2007 upgrade without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS the figure would be 172.84 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 306,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "The article gives 226 lb·ft. Converted at 1 lb·ft = 1.3558179 N·m, which gives 306.41 N·m, rounded to 306 N·m."
+      }
+    },
+    {
+      "id": "v6-3-8-lambda",
+      "name": "3.8 V6 (Lambda)",
+      "productionYears": {
+        "start": 2007,
+        "end": 2011
+      },
+      "drivetrain": "rwd",
+      "powertrain": "petrol",
+      "engine": {
+        "configuration": "V6",
+        "cylinders": 6,
+        "displacement": {
+          "value": 3800,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 3.8 L, a rounded litre figure. 3,800 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 196.119066336,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The article gives 263 hp for the 2007 upgrade without saying mechanical or metric horsepower. This is the reading its own conversion template applies, mechanical hp at 1 hp = 0.745699872 kW. Read as metric PS the figure would be 193.44 kW, about 1.4% lower."
+      },
+      "torque": {
+        "value": 348,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "The article gives 257 lb·ft. Converted at 1 lb·ft = 1.3558179 N·m, which gives 348.45 N·m, rounded to 348 N·m."
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sorento"
+  ],
+  "hero": {
+    "src": "/images/cars/kia-sorento-bl/hero.webp",
+    "alt": "Silver first-generation Kia Sorento XS photographed from the front three-quarter angle, with a roof rack, a slatted grille with the Kia badge and a side step below the doors",
+    "width": 1600,
+    "height": 868,
+    "caption": "The pre-facelift Sorento, a body-on-frame SUV with a traditional truck-based chassis.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2005 Kia Sorento CRDi XS Automatic 2.5 Front.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005_Kia_Sorento_CRDi_XS_Automatic_2.5_Front.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/kia-sorento-bl/gallery-1.webp",
+      "alt": "Silver first-generation Kia Sorento seen from the rear three-quarter angle, with a roof rack, the Sorento lettering on the tailgate and a yellow registration plate",
+      "width": 1200,
+      "height": 696,
+      "caption": "The rear of the pre-facelift XS, with its roof rack and the Sorento name on the tailgate.",
+      "credit": {
+        "author": "Vauxford",
+        "title": "File:2005 Kia Sorento CRDi XS Automatic 2.5 Rear.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005_Kia_Sorento_CRDi_XS_Automatic_2.5_Rear.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ]
+}

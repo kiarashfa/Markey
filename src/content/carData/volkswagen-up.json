@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-volkswagen-up"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/volkswagen-up/hero.webp",
+    "alt": "Red three-door Volkswagen Up seen from the front left, parked on a sloping tree-lined street",
+    "width": 1024,
+    "height": 768,
+    "caption": "A Volkswagen Up.",
+    "credit": {
+      "author": "zombieite",
+      "title": "Volkswagen Up!",
+      "sourceUrl": "https://www.flickr.com/photos/78593866@N00/51354441678",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

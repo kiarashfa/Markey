@@ -14,5 +14,20 @@
   "trims": [],
   "lastVerified": "2026-09-04",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ferrari-f40"]
+  "references": ["wikipedia-ferrari-f40"],
+  "hero": {
+    "src": "/images/cars/ferrari-f40/overview.webp",
+    "alt": "Red coupe with a tall rear wing, seen from the front left on grass at an outdoor car show.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A Ferrari F40 at an outdoor car show.",
+    "credit": {
+      "author": "denniselzinga",
+      "title": "Ferrari F40",
+      "sourceUrl": "https://www.flickr.com/photos/97202111@N03/52322764603",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -1,0 +1,113 @@
+{
+  "id": "hyundai-santa-fe-mx5",
+  "name": "Hyundai Santa Fe",
+  "fullName": "Hyundai Santa Fe (MX5), 2023–present",
+  "kind": "generation",
+  "parent": "hyundai-santa-fe",
+  "brandRef": "hyundai",
+  "generationCode": "MX5",
+  "productionYears": {
+    "start": 2023,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "phev"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-mid",
+  "positioning": "mainstream",
+  "designer": "SangYup Lee",
+  "assembly": [
+    "Ulsan, South Korea",
+    "Montgomery, Alabama, USA (HMMA)",
+    "Beijing, China (Beijing Hyundai)",
+    "Ninh Bình, Vietnam (HTMV)",
+    "Almaty, Kazakhstan"
+  ],
+  "dimensions": {
+    "wheelbase": {
+      "value": 2815,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the fifth generation."
+    },
+    "length": {
+      "value": 4830,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the fifth generation."
+    },
+    "width": {
+      "value": 1900,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "Infobox figure for the fifth generation."
+    },
+    "height": {
+      "value": 1720,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-hyundai-santa-fe",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+      "sourceNote": "The infobox gives a range of 1720–1795 mm for the generation and does not say which version each height belongs to. The lower figure is stored, as the source states it."
+    },
+    "kerbWeight": {
+      "value": 1845,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1845–2295 kg for the generation and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [],
+  "hero": {
+    "src": "/images/cars/hyundai-santa-fe-mx5/hero.webp",
+    "alt": "Grey 2024 Hyundai Santa Fe Luxury AWD photographed from the front three-quarter angle, showing the boxy front with the light bar across the grille",
+    "width": 1600,
+    "height": 976,
+    "caption": "The fifth generation's boxy body, shown in Luxury AWD trim.",
+    "credit": {
+      "author": "Elise240SX",
+      "title": "File:2024 Hyundai Santa Fe Luxury AWD in Hampton Grey, front left, 2024-06-30.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Luxury_AWD_in_Hampton_Grey,_front_left,_2024-06-30.jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/hyundai-santa-fe-mx5/gallery-1.webp",
+      "alt": "Olive-green 2024 Hyundai Santa Fe seen from the rear three-quarter angle, with the SANTA FE lettering across the tailgate and the tail lamps set low beneath it",
+      "width": 1200,
+      "height": 778,
+      "caption": "The tail lamps sit low on the tailgate, under the strut, which the designer said was a deliberate choice.",
+      "credit": {
+        "author": "Mr.choppers",
+        "title": "File:2024 Hyundai Santa Fe Calligraphy AWD in Rockwood Green Pearl, rear right.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl,_rear_right.jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-hyundai-santa-fe"
+  ]
+}

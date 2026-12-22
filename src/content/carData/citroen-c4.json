@@ -15,5 +15,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-citroen-c4"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/citroen-c4/hero.webp",
+    "alt": "Silver Citroën C4 three door hatchback, seen from the front left, parked on grass with trees behind.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A first generation Citroën C4 three door.",
+    "credit": {
+      "author": "Pabo5",
+      "title": "Citro Classica 2025 173",
+      "sourceUrl": "https://www.flickr.com/photos/55001154@N03/54499468160",
+      "licenseType": "public-domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
 }

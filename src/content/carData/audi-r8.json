@@ -13,5 +13,20 @@
   "trims": [],
   "lastVerified": "2026-09-03",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-audi-r8"]
+  "references": ["wikipedia-audi-r8"],
+  "hero": {
+    "src": "/images/cars/audi-r8/hero.webp",
+    "alt": "White Audi R8 open top sports car with dark wheels, seen from the front left on a cobbled city street.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 2011 Audi R8 Spyder 5.2 V10.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "2011 Audi R8 Spyder 5.2 V10",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/52408683797",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

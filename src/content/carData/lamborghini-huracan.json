@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-lamborghini-huracan"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/lamborghini-huracan/overview.webp",
+    "alt": "Matte blue Lamborghini Huracán open-top model with a black soft roof seen from the front left in a car park.",
+    "width": 1024,
+    "height": 576,
+    "caption": "A Lamborghini Huracán Performante Spyder.",
+    "credit": {
+      "author": "More Cars",
+      "title": "Lamborghini Huracán LP640-4 Performante Spyder",
+      "sourceUrl": "https://www.flickr.com/photos/146538874@N06/51492457821",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

@@ -14,5 +14,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-mitsubishi-lancer-evolution"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/mitsubishi-lancer-evolution/hero.webp",
+    "alt": "White Mitsubishi Lancer Evolution saloon with red and grey side stripes seen from the front left at an outdoor gathering.",
+    "width": 1024,
+    "height": 724,
+    "caption": "A 1999 Mitsubishi Lancer Evolution VI Tommi Mäkinen Edition.",
+    "credit": {
+      "author": "Rutger van der Maar",
+      "title": "1999 Mitsubishi Lancer Evolution VI 2.0 Turbo Tommi Mäkinen Edition",
+      "sourceUrl": "https://www.flickr.com/photos/83468718@N06/54092897869",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

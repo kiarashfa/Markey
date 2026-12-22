@@ -1,0 +1,330 @@
+{
+  "id": "kia-sorento-mq4",
+  "name": "Kia Sorento",
+  "fullName": "Kia Sorento (MQ4), 2020–present",
+  "kind": "generation",
+  "parent": "kia-sorento",
+  "brandRef": "kia",
+  "generationCode": "MQ4",
+  "productionYears": {
+    "start": 2020,
+    "end": null
+  },
+  "bodyStyles": [
+    "crossover"
+  ],
+  "powertrains": [
+    "petrol",
+    "hybrid",
+    "phev",
+    "diesel"
+  ],
+  "drivetrains": [
+    "fwd",
+    "awd"
+  ],
+  "segment": "suv-mid",
+  "positioning": "mainstream",
+  "designer": "Karim Habib and Seo Je-Won",
+  "assembly": [
+    "Hwaseong, South Korea (Autoland Hwasung)",
+    "West Point, Georgia, USA (KMMG)",
+    "Chu Lai, Vietnam (THACO Kia)",
+    "Kulim, Malaysia (Inokom)"
+  ],
+  "dimensions": {
+    "length": {
+      "value": 4810,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "width": {
+      "value": 1900,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "height": {
+      "value": 1695,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "The infobox gives a range of 1,695–1,700 mm, and the lower figure is stored."
+    },
+    "wheelbase": {
+      "value": 2815,
+      "unit": "mm",
+      "status": "verified",
+      "source": "wikipedia-kia-sorento",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+      "sourceNote": "Infobox figure, given once for the generation."
+    },
+    "kerbWeight": {
+      "value": 1685,
+      "unit": "kg",
+      "status": "estimated",
+      "sourceNote": "The infobox gives a range of 1,685–2,099 kg and does not say whether it is kerb or dry weight. The lower bound is stored because it is the figure the source states, and it is marked estimated because the basis is unstated."
+    }
+  },
+  "trims": [
+    {
+      "id": "t-gdi-2-5-fwd",
+      "name": "2.5 T-GDi FWD",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "petrol",
+      "transmission": "8-speed dual-clutch",
+      "gears": 8,
+      "engine": {
+        "code": "G4KP",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.5 L, a rounded litre figure. 2,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 209.61714375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table gives 285 PS at 5,800 rpm. Converted at 1 PS = 0.73549875 kW. The table gives one power figure for this engine, which applies to both drivetrains."
+      },
+      "torque": {
+        "value": 422,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table gives 43 kgf·m between 1,700 and 4,000 rpm. Converted at 1 kgf·m = 9.80665 N·m, which gives 421.69 N·m, rounded to 422 N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 7.4,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, official 0–100 km/h figure for the front-wheel-drive car."
+      },
+      "topSpeed": {
+        "value": 211,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, 211 km/h."
+      }
+    },
+    {
+      "id": "t-gdi-2-5-awd",
+      "name": "2.5 T-GDi AWD",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "petrol",
+      "transmission": "8-speed dual-clutch",
+      "gears": 8,
+      "engine": {
+        "code": "G4KP",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 2500,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 2.5 L, a rounded litre figure. 2,500 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 209.61714375,
+        "unit": "kW",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table gives 285 PS at 5,800 rpm. Converted at 1 PS = 0.73549875 kW. The table gives one power figure for this engine, which applies to both drivetrains."
+      },
+      "torque": {
+        "value": 422,
+        "unit": "Nm",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table gives 43 kgf·m between 1,700 and 4,000 rpm. Converted at 1 kgf·m = 9.80665 N·m, which gives 421.69 N·m, rounded to 422 N·m."
+      },
+      "zeroToHundredKph": {
+        "value": 7.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, official 0–100 km/h figure for the all-wheel-drive car."
+      },
+      "topSpeed": {
+        "value": 211,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, 211 km/h. The table gives one top speed for this engine."
+      }
+    },
+    {
+      "id": "t-gdi-hybrid-1-6-fwd",
+      "name": "1.6 T-GDi Hybrid FWD",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "fwd",
+      "powertrain": "hybrid",
+      "transmission": "6-speed automatic",
+      "gears": 6,
+      "engine": {
+        "code": "G4FT",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1600,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 1.6 L, a rounded litre figure. 1,600 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 169.1647125,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The powertrain table gives 230 PS for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 PS = 0.73549875 kW. The article's prose gives 227 hp, which is about the same figure on the mechanical horsepower reading (227 hp = 230 PS). The basis is unstated, so the figure is marked estimated."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "estimated",
+        "sourceNote": "The powertrain table gives 35.7 kgf·m for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 kgf·m = 9.80665 N·m, which gives 350.10 N·m, rounded to 350 N·m. The basis is unstated, so the figure is marked estimated."
+      },
+      "zeroToHundredKph": {
+        "value": 8.6,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, official 0–100 km/h figure for the front-wheel-drive hybrid."
+      },
+      "topSpeed": {
+        "value": 193,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, 193 km/h."
+      }
+    },
+    {
+      "id": "t-gdi-hybrid-1-6-awd",
+      "name": "1.6 T-GDi Hybrid AWD",
+      "productionYears": {
+        "start": 2020,
+        "end": null
+      },
+      "drivetrain": "awd",
+      "powertrain": "hybrid",
+      "transmission": "6-speed automatic",
+      "gears": 6,
+      "engine": {
+        "code": "G4FT",
+        "configuration": "inline-4, turbocharged",
+        "cylinders": 4,
+        "aspiration": "turbocharged",
+        "displacement": {
+          "value": 1600,
+          "unit": "cc",
+          "status": "estimated",
+          "sourceNote": "The article states 1.6 L, a rounded litre figure. 1,600 cc is that figure in cubic centimetres, not a published exact displacement."
+        }
+      },
+      "power": {
+        "value": 169.1647125,
+        "unit": "kW",
+        "status": "estimated",
+        "sourceNote": "The powertrain table gives 230 PS for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 PS = 0.73549875 kW. The article's prose gives 227 hp, which is about the same figure on the mechanical horsepower reading (227 hp = 230 PS). The basis is unstated, so the figure is marked estimated."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "status": "estimated",
+        "sourceNote": "The powertrain table gives 35.7 kgf·m for the hybrid without saying whether it is the engine alone or the combined system output. Converted at 1 kgf·m = 9.80665 N·m, which gives 350.10 N·m, rounded to 350 N·m. The basis is unstated, so the figure is marked estimated."
+      },
+      "zeroToHundredKph": {
+        "value": 9,
+        "unit": "s",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, official 0–100 km/h figure for the all-wheel-drive hybrid."
+      },
+      "topSpeed": {
+        "value": 193,
+        "unit": "km/h",
+        "status": "verified",
+        "source": "wikipedia-kia-sorento",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kia_Sorento",
+        "sourceNote": "Powertrain table, 193 km/h."
+      }
+    }
+  ],
+  "hero": {
+    "src": "/images/cars/kia-sorento-mq4/hero.webp",
+    "alt": "White fourth-generation Kia Sorento hybrid photographed from the front three-quarter angle, showing the hexagonal grille with the Kia badge and the sculpted lamps",
+    "width": 1600,
+    "height": 948,
+    "caption": "The hybrid, before the 2023 facelift, which changed the front lamps.",
+    "credit": {
+      "author": "Vauxford",
+      "title": "File:2020 Kia Sorento 4 HEV AWD Automatic 1.6 Front (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kia_Sorento_4_HEV_AWD_Automatic_1.6_Front_(1).jpg",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/cars/kia-sorento-mq4/gallery-1.webp",
+      "alt": "White Kia Sorento hybrid seen from the rear three-quarter angle, with the tail lamps joined by a light bar across the tailgate",
+      "width": 1200,
+      "height": 725,
+      "caption": "The rear of the pre-facelift hybrid, with its tail lamps joined by a light bar.",
+      "credit": {
+        "author": "Vauxford",
+        "title": "File:2020 Kia Sorento 4 HEV AWD Automatic 1.6 Rear (1).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Kia_Sorento_4_HEV_AWD_Automatic_1.6_Rear_(1).jpg",
+        "licenseType": "cc-by-sa",
+        "licenseVersion": "4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "lastVerified": "2026-12-22",
+  "reviewStatus": "agent-populated",
+  "references": [
+    "wikipedia-kia-sorento"
+  ]
+}

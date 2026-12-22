@@ -17,5 +17,20 @@
   "trims": [],
   "lastVerified": "2026-12-15",
   "reviewStatus": "agent-populated",
-  "references": ["wikipedia-ferrari-288-gto"]
+  "references": ["wikipedia-ferrari-288-gto"],
+  "hero": {
+    "src": "/images/cars/ferrari-288-gto/hero.webp",
+    "alt": "Red low two-seat coupe seen from the front left, parked on grass in front of a white barrier.",
+    "width": 1024,
+    "height": 683,
+    "caption": "A 1986 Ferrari 288 GTO at an outdoor display.",
+    "credit": {
+      "author": "usf1fan2",
+      "title": "Ferrari 288 GTO (1986)",
+      "sourceUrl": "https://www.flickr.com/photos/43494963@N03/52339835431",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }

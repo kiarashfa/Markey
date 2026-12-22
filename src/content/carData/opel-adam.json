@@ -12,5 +12,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-opel-adam"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/opel-adam/hero.webp",
+    "alt": "Black Opel Adam three-door hatchback with white mirrors and window pillars seen from the front left in an outdoor car display.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A 2015 Opel Adam Glam.",
+    "credit": {
+      "author": "RL GNZLZ",
+      "title": "Opel Adam 1.4 Glam 2015",
+      "sourceUrl": "https://www.flickr.com/photos/37691369@N08/16336454889",
+      "licenseType": "cc-by-sa",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  }
 }

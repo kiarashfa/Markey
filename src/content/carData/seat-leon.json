@@ -16,5 +16,20 @@
   "reviewStatus": "agent-populated",
   "references": [
     "wikipedia-seat-leon"
-  ]
+  ],
+  "hero": {
+    "src": "/images/cars/seat-leon/hero.webp",
+    "alt": "Red five-door SEAT León hatchback seen side on with its driver at the open window, below an ivy covered bank.",
+    "width": 1024,
+    "height": 768,
+    "caption": "A first-generation SEAT León FR TDI.",
+    "credit": {
+      "author": "Georgio",
+      "title": "Seat Leon FR TDI",
+      "sourceUrl": "https://www.flickr.com/photos/62653960@N00/6135899",
+      "licenseType": "cc-by",
+      "licenseVersion": "2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  }
 }
